@@ -1,0 +1,23 @@
+Google Sans and Noto Sans font files were downloaded unchanged from the official Google Fonts service. They are used under SIL Open Font License 1.1; notices are included in this directory.
+
+CSS request:
+https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&family=Noto+Sans:wght@400..700&display=swap
+
+Official license sources:
+https://github.com/google/fonts/blob/main/ofl/googlesans/OFL.txt
+https://github.com/google/fonts/blob/main/ofl/googlesans/TRADEMARKS.md
+https://github.com/google/fonts/blob/main/ofl/notosans/OFL.txt
+
+Original font URLs:
+google-sans-greek.woff2
+https://fonts.gstatic.com/s/googlesans/v76/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjEUvbQoi-Entw.woff2
+google-sans-latin-ext.woff2
+https://fonts.gstatic.com/s/googlesans/v76/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjwUvbQoi-Entw.woff2
+google-sans-latin.woff2
+https://fonts.gstatic.com/s/googlesans/v76/4UasrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iqcsih3SAyH6cAwhX9RPjIUvbQoi-E.woff2
+noto-sans-greek.woff2
+https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a3du3mhPy1Fig.woff2
+noto-sans-latin-ext.woff2
+https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5aDdu3mhPy1Fig.woff2
+noto-sans-latin.woff2
+https://fonts.gstatic.com/s/notosans/v42/o-0bIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjc5a7du3mhPy0.woff2
