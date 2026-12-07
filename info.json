@@ -457,6 +457,39 @@
       }
     },
     {
+      "title": "Structure Before Geometry: Hyperbolic Mixture of Biometrics for Video Person Re-Identification",
+      "authors": "Huy Nguyen, Kien Nguyen, Feng Liu, Clinton Fookes, Sridha Sridharan",
+      "venue": "In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
+      "year": 2027,
+      "type": "published",
+      "keywords": [
+        "Biometrics",
+        "Person Re-Identification"
+      ],
+      "links": {
+        "project": "",
+        "pdf": "https://openreview.net/pdf?id=MTxGkedXNp",
+        "arxiv": "",
+        "code": ""
+      }
+    },
+    {
+      "title": "Isolating Perception for Multi-View Planning under Occlusion-Induced Partial Observability",
+      "authors": "Kevin Nguyen, Ceyhun Efe Kayan, Feng Liu, Li Zhang",
+      "venue": "In Proceedings of the Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+      "year": 2027,
+      "type": "published",
+      "keywords": [
+        "Embodied AI"
+      ],
+      "links": {
+        "project": "",
+        "pdf": "https://openreview.net/pdf?id=3EfpQdhDjm",
+        "arxiv": "",
+        "code": ""
+      }
+    },
+    {
       "title": "IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition",
       "authors": "Yuyang Ji, Yixuan Shen, Kien Nguyen, Lifeng Zhou, and Feng Liu",
       "venue": "In Proceedings of IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
