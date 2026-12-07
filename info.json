@@ -343,6 +343,7 @@
       "title": "Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning",
       "authors": "Yuyang Ji, Yixuan Shen, Anil Jain, Xiaoming Liu, and Feng Liu",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS 2026), Oral, accept rate = 112/30709",
+      "badge": "NeurIPS Oral",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -359,6 +360,7 @@
       "title": "Language-Conditioned World Modeling for Visual Navigation",
       "authors": "Yifei Dong, Fengyi Wu, Yilong Dai, Lingdong Kong, Guangyu Chen, Xu Zhu, Qiyu Hu, Tianyu Wang, Johnalbert Garnica, Feng Liu, Siyu Huang, Qi Dai, Zhi-Qi Cheng",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS 2026), Oral, accept rate = 112/30709",
+      "badge": "NeurIPS Oral",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -376,6 +378,7 @@
       "title": "SapiensID 2.0: Aligning Human Recognition Foundation Models with Human Perception",
       "authors": "Yiyang Su, Jie Zhu, Feng Liu, Anil K. Jain, Xiaoming Liu",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS)",
+      "badge": "NeurIPS",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -392,6 +395,7 @@
       "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
       "authors": "Yixuan Shen, Yuyang Ji, Ren Wang, Kaidi Xu, Feng Liu",
       "venue": "In Proceedings of ACM SIGGRAPH Asia",
+      "badge": "SIGGRAPH Asia",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -409,6 +413,7 @@
       "title": "What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations",
       "authors": "Samuel Pagon, Yixuan Shen, Vishal Asnani, Feng Liu",
       "venue": "arXiv preprint",
+      "badge": "arXiv",
       "year": 2026,
       "type": "preprint",
       "keywords": [
@@ -425,6 +430,7 @@
       "title": "CleanCodec: Efficient and Robust Speech Tokenization via Perceptually Guided Encoding",
       "authors": "Eugene Kwek, Feng Liu, Rui Zhang, Wenpeng Yin",
       "venue": "arXiv preprint",
+      "badge": "arXiv",
       "year": 2026,
       "type": "preprint",
       "keywords": [
@@ -441,6 +447,7 @@
       "title": "Person Recognition at Altitude and Range: Fusion of Face, Body Shape and Gait",
       "authors": "Feng Liu, Nicholas Chimitt, Lanqing Guo, Jitesh Jain, Aditya Kane, Minchul Kim, Wes Robbins, Yiyang Su, Dingqiang Ye, Xingguang Zhang, Jie Zhu, Siddharth Satyakam, Christopher Perry, Stanley Chan, Arun Ross, Humphrey Shi, Zhangyang Wang, Anil Jain, and Xiaoming Liu",
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI 2027), to appear",
+      "badge": "TPAMI",
       "year": 2027,
       "type": "published",
       "keywords": [
@@ -460,6 +467,7 @@
       "title": "Structure Before Geometry: Hyperbolic Mixture of Biometrics for Video Person Re-Identification",
       "authors": "Huy Nguyen, Kien Nguyen, Feng Liu, Clinton Fookes, Sridha Sridharan",
       "venue": "In Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
+      "badge": "AAAI",
       "year": 2027,
       "type": "published",
       "keywords": [
@@ -477,6 +485,7 @@
       "title": "Isolating Perception for Multi-View Planning under Occlusion-Induced Partial Observability",
       "authors": "Kevin Nguyen, Ceyhun Efe Kayan, Feng Liu, Li Zhang",
       "venue": "In Proceedings of the Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+      "badge": "EACL",
       "year": 2027,
       "type": "published",
       "keywords": [
@@ -493,6 +502,7 @@
       "title": "IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition",
       "authors": "Yuyang Ji, Yixuan Shen, Kien Nguyen, Lifeng Zhou, and Feng Liu",
       "venue": "In Proceedings of IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+      "badge": "WACV",
       "year": 2027,
       "type": "published",
       "keywords": [
@@ -510,6 +520,7 @@
       "title": "LocalScore: Local Density-Aware Similarity Scoring for Biometrics",
       "authors": "Yiyang Su, Minchul Kim, Jie Zhu, Christopher Perry, Feng Liu, Anil Jain, and Xiaoming Liu",
       "venue": "arXiv preprint",
+      "badge": "arXiv",
       "year": 2026,
       "type": "preprint",
       "keywords": [
@@ -526,6 +537,7 @@
       "title": "BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment",
       "authors": "Erdong Chen*, Yuyang Ji*, Jacob K. Greenberg, Benjamin Steel, Faraz Arkam, Abigail Lewis, Pranay Singh, and Feng Liu",
       "venue": "In Proceedings of International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)",
+      "badge": "MICCAI",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -545,6 +557,7 @@
       "title": "ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement",
       "authors": "Zijian An, Augustus Sroka, Ran Yang, Bill Cai, Satoru Eto, Brian Poon, Kelvin Cai, Shijie Geng, Feng Liu, Yiming Feng, Lifeng Zhou",
       "venue": "In Proceedings of IEEE International Conference on Automation Science and Engineering (CASE)",
+      "badge": "CASE",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -561,6 +574,7 @@
       "title": "DrawSim-PD: Simulating Student Science Drawings to Support NGSS-Aligned Teacher Diagnostic Reasoning",
       "authors": "Arijit Chakma, Peng He, Zeyuan Wang, Honglu Liu, Tingting Li, Tiffany D. Do, and Feng Liu",
       "venue": "In Proceedings of International Conference on Artificial Intelligence in Education (AIED)",
+      "badge": "AIED",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -578,6 +592,7 @@
       "title": "Can Multimodal LLMs \"See\" Science Instruction? Benchmarking Pedagogical Reasoning in K-12 Classroom Videos",
       "authors": "Yixuan Shen*, Peng He*, Honglu Liu, Jinxuan Fan, Yuyang Ji, Tingting Li, Tianlong Chen, Kaidi Xu, and Feng Liu",
       "venue": "In Proceedings of International Conference on Artificial Intelligence in Education (AIED)",
+      "badge": "AIED",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -595,6 +610,7 @@
       "title": "From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching",
       "authors": "Yuyang Ji, Yixuan Shen, Shengjie Zhu, Yu Kong, Feng Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -614,6 +630,7 @@
       "title": "Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization",
       "authors": "Mingbo Hong, Feng Liu, Caroline Gevaert, George Vosselman, Hao Cheng",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2026,
       "type": "published",
       "keywords": [],
@@ -628,6 +645,7 @@
       "title": "OrgFlow: Generative Modeling of Organic Crystal Structures from Molecular Graphs",
       "authors": "Mohammadmahdi Vahediahmar, Matthew A. McDonald, and Feng Liu",
       "venue": "arXiv preprint",
+      "badge": "arXiv",
       "year": 2026,
       "type": "preprint",
       "keywords": [
@@ -645,6 +663,7 @@
       "title": "EdgeDiffusion: Latency-Optimized Diffusion Models for Real-Time On-Device Visual Anonymization",
       "authors": "Zihao Han, Xueyan Gong, Fengyi Wu, Yifei Dong, Jingqi Xu, Jingdong Sun, Feng Liu, Siyu Huang, and Zhi-Qi Cheng",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "badge": "CVPRW",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -661,6 +680,7 @@
       "title": "HAMoBE: Hierarchical and Adaptive Mixture of Biometric Experts for Video-based Person ReID",
       "authors": "Yiyang Su*, Yunping Shi*, Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "badge": "ICCV",
       "year": 2025,
       "type": "published",
       "keywords": [
@@ -678,6 +698,7 @@
       "title": "Vision Language Models Cannot Plan, but Can They Formalize?",
       "authors": "Muyu He, Yuxi Zheng, Yuchen Liu, Zijian An, Bill Cai, Jiani Huang, Lifeng Zhou, Feng Liu, Ziyang Li, Li Zhang",
       "venue": "In Proceedings of the WMEAI Workshop at ECCV 2026, Oral, Best Paper Award",
+      "badge": "ECCVW Oral",
       "year": 2026,
       "type": "published",
       "keywords": [
@@ -694,6 +715,7 @@
       "title": "Could AI Trace and Explain the Origins of AI-Generated Images and Text?",
       "authors": "Hongchao Fang, Yixin Liu, Jiangshu Du, Can Qin, Ran Xu, Feng Liu, Lichao Sun, Dongwon Lee, Lifu Huang, Wenpeng Yin",
       "venue": "arXiv preprint",
+      "badge": "arXiv",
       "year": 2025,
       "type": "preprint",
       "keywords": [
@@ -710,6 +732,7 @@
       "title": "AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification",
       "authors": "Huy Nguyen, Kien Nguyen, Akila Pemasiri, Feng Liu, Sridha Sridharan, and Clinton Fookes",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2025,
       "type": "published",
       "keywords": [
@@ -727,6 +750,7 @@
       "title": "SapiensID: Foundation for Human Recognition",
       "authors": "Minchul Kim, Dingqiang Ye, Yiyang Su, Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2025,
       "type": "published",
       "keywords": [
@@ -743,6 +767,7 @@
       "title": "Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions",
       "authors": "Yifei Dong, Fengyi Wu, Sanjian Zhang, Guangyu Chen, Yuzhi Hu, Masumi Yano, Jingdong Sun, Siyu Huang, Feng Liu, Qi Dai, and Zhi-Qi Cheng",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2025,
       "type": "published",
       "keywords": [
@@ -759,6 +784,7 @@
       "title": "Open-Set Biometrics: Beyond Good Closed-Set Models",
       "authors": "Yiyang Su, Minchul Kim, Feng Liu, Anil Jain, and Xiaoming Liu",
       "venue": "In Proceedings of European Conference on Computer Vision (ECCV)",
+      "badge": "ECCV",
       "year": 2024,
       "type": "published",
       "keywords": [
@@ -776,6 +802,7 @@
       "title": "Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation",
       "authors": "Feng Liu, Minchul Kim, Zhiyuan Ren, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2024,
       "type": "published",
       "keywords": [
@@ -793,6 +820,7 @@
       "title": "KeyPoint Relative Position Encoding for Face Recognition",
       "authors": "Minchul Kim, Yiyang Su, Feng Liu, Anil Jain, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2024,
       "type": "published",
       "keywords": [
@@ -809,6 +837,7 @@
       "title": "TIGER: Time-Varying Denoising Model for 3D Point Cloud Generation with Diffusion Process",
       "authors": "Zhiyuan Ren, Minchul Kim, Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2024,
       "type": "published",
       "keywords": [
@@ -826,6 +855,7 @@
       "title": "FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude",
       "authors": "Feng Liu, Ryan Ashbaugh, Nicholas Chimitt, Najmul Hassan, Ali Hassani, Ajay Jaiswal, Minchul Kim, Zhiyuan Mao, Christopher Perry, Zhiyuan Ren, Yiyang Su, Pegah Varghaei, Kai Wang, Xingguang Zhang, Stanley Chan, Arun Ross, Humphrey Shi, Zhangyang Wang, Anil Jain, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)",
+      "badge": "WACV",
       "year": 2024,
       "type": "published",
       "keywords": [
@@ -843,6 +873,7 @@
       "title": "Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification",
       "authors": "Feng Liu, Minchul Kim, Ziang Gu, Anil Jain, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "badge": "ICCV",
       "year": 2023,
       "type": "published",
       "keywords": [
@@ -860,6 +891,7 @@
       "title": "DCFace: Synthetic Face Generation with Dual Condition Diffusion Model",
       "authors": "Minchul Kim, Feng Liu, Anil Jain, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2023,
       "type": "published",
       "keywords": [
@@ -877,6 +909,7 @@
       "title": "Learning Implicit Functions for Dense 3D Shape Correspondence of Generic Objects",
       "authors": "Feng Liu, and Xiaoming Liu",
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+      "badge": "TPAMI",
       "year": 2023,
       "type": "published",
       "keywords": [
@@ -893,6 +926,7 @@
       "title": "AG-ReID 2023: Aerial-Ground Person Re-identification Challenge Results",
       "authors": "Kien Nguyen, Clinton Fookes, Sridha Sridharan, Feng Liu, Xiaoming Liu, Arun Ross, Dana Michalski, Huy Nguyen, Debayan Deb, Mahak Kothari, Manisha Saini, Dawei Du, Scott McCloskey, Gabriel Bertocco, Fernanda Andal´o, E. Terrance Boult, Anderson Rocha, Haidong Zhu, Zhaoheng Zheng, Ram Nevatia, Zaigham Randhawa, Sinan Sabri, and Gianfranco Doretto",
       "venue": "In Proceedings of IEEE International Joint Conference on Biometrics (IJCB)",
+      "badge": "IJCB",
       "year": 2023,
       "type": "published",
       "keywords": [
@@ -910,6 +944,7 @@
       "title": "Cluster and Aggregate: Face Recognition with Large Probe Set",
       "authors": "Minchul Kim, Feng Liu, Anil K Jain, and Xiaoming Liu",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS)",
+      "badge": "NeurIPS",
       "year": 2022,
       "type": "published",
       "keywords": [
@@ -926,6 +961,7 @@
       "title": "2D GANs Meet Unsupervised Single-View 3D Reconstruction",
       "authors": "Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of European Conference on Computer Vision (ECCV)",
+      "badge": "ECCV",
       "year": 2022,
       "type": "published",
       "keywords": [
@@ -943,6 +979,7 @@
       "title": "Controllable and Guided Face Synthesis for Unconstrained Face Recognition",
       "authors": "Feng Liu, Minchul Kim, Anil Jain, and Xiaoming Liu",
       "venue": "In Proceedings of European Conference on Computer Vision (ECCV)",
+      "badge": "ECCV",
       "year": 2022,
       "type": "published",
       "keywords": [
@@ -960,6 +997,7 @@
       "title": "On Learning Disentangled Representations for Gait Recognition",
       "authors": "Ziyuan Zhang, Luan Tran, Feng Liu, and Xiaoming Liu",
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+      "badge": "TPAMI",
       "year": 2022,
       "type": "published",
       "keywords": [
@@ -976,6 +1014,7 @@
       "title": "Shape My Face: Registering 3D Face Scans by Surface-To-Surface Translation",
       "authors": "Mehdi Bahri, Eimear O’Sullivan, Shunwang Gong, Feng Liu, Xiaoming Liu, Michael M Bronstein, and Stefanos Zafeiriou",
       "venue": "International Journal of Computer Vision (IJCV)",
+      "badge": "IJCV",
       "year": 2021,
       "type": "published",
       "keywords": [
@@ -992,6 +1031,7 @@
       "title": "Voxel-based 3D Detection and Reconstruction of Multiple Objects from a Single Image",
       "authors": "Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS)",
+      "badge": "NeurIPS",
       "year": 2021,
       "type": "published",
       "keywords": [
@@ -1008,6 +1048,7 @@
       "title": "Fully Understanding Generic Objects: Modeling, Segmentation, and Reconstruction",
       "authors": "Feng Liu, Luan Tran, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2021,
       "type": "published",
       "keywords": [
@@ -1024,6 +1065,7 @@
       "title": "Joint Face Alignment and 3D Face Reconstruction with Application to Face Recognition",
       "authors": "Feng Liu, Qijun Zhao, Xiaoming Liu, and Dan Zeng",
       "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+      "badge": "TPAMI",
       "year": 2020,
       "type": "published",
       "keywords": [
@@ -1041,6 +1083,7 @@
       "title": "Learning Implicit Functions for Topology-Varying Dense 3D Shape Correspondence",
       "authors": "Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS Oral)",
+      "badge": "NeurIPS Oral",
       "year": 2020,
       "type": "published",
       "keywords": [
@@ -1057,6 +1100,7 @@
       "title": "On the Detection of Digital Face Manipulation",
       "authors": "Feng Liu*, Hao Dang*, Joel Stehouwer*, Xiaoming Liu, and Anil K Jain",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2020,
       "type": "published",
       "keywords": [
@@ -1073,6 +1117,7 @@
       "title": "3D Face Modeling from Diverse Raw Scan Data",
       "authors": "Feng Liu, Luan Tran, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF International Conference on Computer Vision (ICCV Oral)",
+      "badge": "ICCV Oral",
       "year": 2019,
       "type": "published",
       "keywords": [
@@ -1089,6 +1134,7 @@
       "title": "Towards High-fidelity Nonlinear 3D Face Morphable Model",
       "authors": "Luan Tran, Feng Liu, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2019,
       "type": "published",
       "keywords": [
@@ -1105,6 +1151,7 @@
       "title": "Disentangling Features in 3D Face Shapes for Joint Face Reconstruction and Recognition",
       "authors": "Feng Liu, Ronghang Zhu, Dan Zeng, Qijun Zhao, and Xiaoming Liu",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "badge": "CVPR",
       "year": 2018,
       "type": "published",
       "keywords": [
@@ -1122,6 +1169,7 @@
       "title": "Multi-Dim: A Multi-Dimensional Face Database Towards the Application of 3D Technology in Real-World Scenarios",
       "authors": "Feng Liu, Jun Hu, Jianwei Sun, Yang Wang, and Qijun Zhao",
       "venue": "In Proceedings of IEEE International Joint Conference on Biometrics (IJCB)",
+      "badge": "IJCB",
       "year": 2017,
       "type": "published",
       "keywords": [
@@ -1138,6 +1186,7 @@
       "title": "Joint Face Alignment and 3D Face Reconstruction",
       "authors": "Feng Liu, Dan Zeng, Qijun Zhao, and Xiaoming Liu",
       "venue": "In Proceedings of European Conference on Computer Vision (ECCV Spotlight)",
+      "badge": "ECCV Spotlight",
       "year": 2016,
       "type": "published",
       "keywords": [

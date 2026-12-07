@@ -495,7 +495,13 @@ function loadPublications() {
                 }
             }
 
+            // Venue badge (acronym only, no year), e.g. CVPR, TPAMI, NeurIPS Oral.
+            const badgeHTML = pub.badge
+                ? `<span class="pub-badge">${pub.badge}</span>`
+                : '';
+
             li.innerHTML = `
+                ${badgeHTML}
                 <span class="pub-title">${pub.title}</span>
                 <span class="authors">${linkifyAuthors(pub.authors)}</span>
                 <span class="venue">${venueText}</span>
