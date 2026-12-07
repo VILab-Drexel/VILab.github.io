@@ -501,8 +501,7 @@ function loadPublications() {
                 : '';
 
             li.innerHTML = `
-                ${badgeHTML}
-                <span class="pub-title">${pub.title}</span>
+                <span class="pub-title">${badgeHTML}${pub.title}</span>
                 <span class="authors">${linkifyAuthors(pub.authors)}</span>
                 <span class="venue">${venueText}</span>
                 ${linksHTML}
