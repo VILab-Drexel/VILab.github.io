@@ -46,7 +46,8 @@ function loadContent() {
 
 function loadLabInfo() {
     if (siteData.lab) {
-        document.querySelector('.logo').textContent = siteData.lab.name;
+        const logoText = document.querySelector('.logo-text');
+        if (logoText) logoText.textContent = siteData.lab.name;
         document.querySelector('title').textContent = siteData.lab.name;
         document.querySelector('.intro').textContent = siteData.lab.description;
     }
