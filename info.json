@@ -371,7 +371,7 @@
         "project": "",
         "pdf": "",
         "arxiv": "https://arxiv.org/abs/2603.26741",
-        "code": ""
+        "code": "https://github.com/F1y1113/LCVN"
       }
     },
     {
@@ -404,9 +404,9 @@
       ],
       "links": {
         "project": "project/myoflame/",
-        "pdf": "",
+        "pdf": "https://dl.acm.org/doi/10.1145/3829340.3842189",
         "arxiv": "https://arxiv.org/abs/2612.18467",
-        "code": ""
+        "code": "https://github.com/VILab-Drexel/MyoFLAME"
       }
     },
     {
@@ -494,7 +494,7 @@
       "links": {
         "project": "",
         "pdf": "https://openreview.net/pdf?id=3EfpQdhDjm",
-        "arxiv": "",
+        "arxiv": "https://arxiv.org/abs/2611.19179",
         "code": ""
       }
     },
@@ -621,9 +621,9 @@
       ],
       "links": {
         "project": "project/biocoach/",
-        "pdf": "",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf",
         "arxiv": "https://arxiv.org/abs/2603.26938",
-        "code": ""
+        "code": "https://github.com/VILab-Drexel/BioCoach"
       }
     },
     {
