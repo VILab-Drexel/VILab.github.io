@@ -36,8 +36,25 @@ body {
 }
 
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     font-size: 20px;
     font-weight: 600;
+    color: #ffc600;
+    text-decoration: none;
+}
+
+.logo-img {
+    display: block;
+    height: 40px;
+    width: auto;
+    background: #ffffff;
+    padding: 5px 9px;
+    border-radius: 8px;
+}
+
+.logo-text {
     color: #ffc600;
 }
 
@@ -1540,6 +1557,17 @@ a.research-card:hover {
 
     .logo {
         font-size: 1.1rem;
+        gap: 8px;
+    }
+
+    .logo-img {
+        height: 32px;
+        padding: 4px 7px;
+    }
+
+    /* On phones, show just the logo mark to leave room for the menu button */
+    .logo-text {
+        display: none;
     }
 
     .section h1 {
