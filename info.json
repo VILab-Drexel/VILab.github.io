@@ -350,10 +350,10 @@
         "Biometrics"
       ],
       "links": {
-        "project": "",
+        "project": "project/bip/",
         "pdf": "",
         "arxiv": "https://arxiv.org/abs/2605.18238",
-        "code": ""
+        "code": "https://github.com/VILab-Drexel/BIP"
       }
     },
     {
@@ -405,7 +405,7 @@
       "links": {
         "project": "project/myoflame/",
         "pdf": "",
-        "arxiv": "",
+        "arxiv": "https://arxiv.org/abs/2612.18467",
         "code": ""
       }
     },
@@ -458,7 +458,7 @@
       ],
       "links": {
         "project": "",
-        "pdf": "",
+        "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11793295",
         "arxiv": "https://arxiv.org/abs/2505.04616",
         "code": ""
       }
