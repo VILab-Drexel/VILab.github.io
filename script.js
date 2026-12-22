@@ -262,7 +262,24 @@ function loadTeam() {
                 tdName.textContent = member.name;
             }
 
-            tdDesc.textContent = member.description || '';
+            // Faculty (and anyone with a role/affiliations) get a richer cell:
+            // title, affiliations with links, then research interests.
+            if (member.role || member.affiliations) {
+                let html = '';
+                if (member.role) html += `<div class="member-role">${member.role}</div>`;
+                (member.affiliations || []).forEach(a => {
+                    const txt = a.url
+                        ? `<a href="${a.url}" target="_blank" rel="noopener">${a.text}</a>`
+                        : a.text;
+                    html += `<div class="member-affil">${txt}</div>`;
+                });
+                if (member.description) {
+                    html += `<div class="member-interests"><span class="member-interests-label">Research interests:</span> ${member.description}</div>`;
+                }
+                tdDesc.innerHTML = html;
+            } else {
+                tdDesc.textContent = member.description || '';
+            }
 
             tr.appendChild(tdName);
             tr.appendChild(tdDesc);
