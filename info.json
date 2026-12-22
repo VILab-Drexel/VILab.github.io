@@ -233,12 +233,6 @@
       {
         "name": "Feng Liu",
         "role": "Assistant Professor, Department of Computer Science, Drexel University",
-        "affiliations": [
-          {
-            "text": "Affiliate Member, Penn Center for Musculoskeletal Disorders, University of Pennsylvania",
-            "url": "https://www.med.upenn.edu/pcmd/affiliate-members#l"
-          }
-        ],
         "description": "Computer vision, machine learning, 3D human modeling, computational biomechanics, and biometrics",
         "email": "fl397@drexel.edu",
         "website": "https://liufeng2915.github.io/",
