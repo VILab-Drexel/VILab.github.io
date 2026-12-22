@@ -1090,6 +1090,23 @@ a.research-card:hover {
     text-decoration: underline;
 }
 
+.member-role {
+    font-weight: 600;
+    color: #333;
+}
+
+.member-affil {
+    color: #555;
+}
+
+.member-interests {
+    margin-top: 3px;
+}
+
+.member-interests-label {
+    color: #777;
+}
+
 /* Photos Section */
 .photos-intro {
     font-size: 16px;
