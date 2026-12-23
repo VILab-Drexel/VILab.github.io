@@ -148,6 +148,10 @@
   ],
   "news": [
     {
+      "date": "2026-12-23",
+      "title": "<a href=\"https://physhuman.github.io/\" target=\"_blank\">PhysHuman</a> is returning to CVPR 2027! Stay tuned!"
+    },
+    {
       "date": "2026-11-06",
       "title": "<a href=\"https://arxiv.org/abs/2505.04616\" target=\"_blank\">FarSight 2.0</a> has been accepted at <a href=\"https://www.computer.org/csdl/journal/tp\" target=\"_blank\">IEEE TPAMI</a>! Congratulations to all co-authors!"
     },
