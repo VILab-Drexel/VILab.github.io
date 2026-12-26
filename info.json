@@ -23,7 +23,29 @@
         "human motion"
       ],
       "url": "https://liufeng2915.github.io/research/physical-human-intelligence/",
-      "summary": "3D human shape, motion, biomechanics, and the accuracy of video-based measurements."
+      "summary": "3D human shape, motion, biomechanics, and the accuracy of video-based measurements.",
+      "image": "assets/research/human-motion.webp",
+      "image_size": [
+        1200,
+        800
+      ],
+      "video": "assets/research/human-motion.mp4",
+      "alt": "Three synchronized panels: a person doing squats and punches, the reconstructed 3D skeleton, and a table of joint angles.",
+      "caption": "From video to 3D skeleton to estimated joint angles (BioCoach, CVPR 2026).",
+      "projects": [
+        {
+          "name": "MyoFLAME",
+          "url": "https://vilab-group.com/project/myoflame/"
+        },
+        {
+          "name": "BioCoach",
+          "url": "https://vilab-group.com/project/biocoach/"
+        },
+        {
+          "name": "BioGait-VLM",
+          "url": "https://vilab-group.com/project/biogait-vlm/"
+        }
+      ]
     },
     {
       "title": "Human Recognition and Digital Identity",
@@ -35,7 +57,32 @@
         "media forensics"
       ],
       "url": "https://liufeng2915.github.io/research/biometrics-digital-identity/",
-      "summary": "Face, body, and gait recognition across viewpoints, along with synthetic identities and media authenticity."
+      "summary": "Face, body, and gait recognition across viewpoints, along with synthetic identities and media authenticity.",
+      "image": "assets/research/recognition.webp",
+      "image_size": [
+        1200,
+        800
+      ],
+      "alt": "Photo grid: a person from eight angles, frames of a person walking, and outdoor views from 100 meters to 1000 meters and from a drone.",
+      "caption": "Views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0).",
+      "projects": [
+        {
+          "name": "SapiensID",
+          "url": "https://arxiv.org/abs/2504.04708"
+        },
+        {
+          "name": "SapiensID 2.0",
+          "url": "https://arxiv.org/abs/2608.10497"
+        },
+        {
+          "name": "FarSight 2.0",
+          "url": "https://arxiv.org/abs/2505.04616"
+        },
+        {
+          "name": "BIP",
+          "url": "https://vilab-group.com/project/bip/"
+        }
+      ]
     },
     {
       "title": "Generative AI for the Physical World",
@@ -46,7 +93,29 @@
         "geometric constraints"
       ],
       "url": "https://liufeng2915.github.io/research/generative-multimodal-ai/",
-      "summary": "Generative modeling of 3D objects and molecular packing in organic crystals."
+      "summary": "Generative modeling of 3D objects and molecular packing in organic crystals.",
+      "image": "assets/research/crystal.webp",
+      "image_size": [
+        1200,
+        800
+      ],
+      "video": "assets/research/crystal.mp4",
+      "alt": "Aspirin molecules repeat in every direction around one unit cell, drawn as a slanted gold box. Carbon atoms are blue, oxygen atoms are orange, and hydrogen atoms are white.",
+      "caption": "Aspirin form II · Experimental reference structure, <a href=\"https://www.crystallography.net/cod/2104857.html\" target=\"_blank\" rel=\"noopener\">COD 2104857</a>.",
+      "projects": [
+        {
+          "name": "OrgFlow",
+          "url": "https://arxiv.org/abs/2602.20195"
+        },
+        {
+          "name": "TIGER",
+          "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ren_TIGER_Time-Varying_Denoising_Model_for_3D_Point_Cloud_Generation_with_CVPR_2024_paper.pdf"
+        },
+        {
+          "name": "DCFace",
+          "url": "https://arxiv.org/abs/2304.07060"
+        }
+      ]
     },
     {
       "title": "Multimodal and Embodied AI",
@@ -57,7 +126,32 @@
         "robotic manipulation"
       ],
       "url": "https://liufeng2915.github.io/research/multimodal-embodied-ai/",
-      "summary": "Vision and language for navigation, planning, and robotic manipulation."
+      "summary": "Vision and language for navigation, planning, and robotic manipulation.",
+      "image": "assets/research/robot-grasp.webp",
+      "image_size": [
+        1200,
+        800
+      ],
+      "alt": "Four photos of a robot arm: approaching two tomatoes, grasping one, carrying it, and releasing it upright in a holder.",
+      "caption": "A robot finds, grasps, carries, and places a tomato upright (ROG-Grasp, CASE 2026).",
+      "projects": [
+        {
+          "name": "LCVN",
+          "url": "https://arxiv.org/abs/2603.26741"
+        },
+        {
+          "name": "ROG-Grasp",
+          "url": "https://arxiv.org/abs/2606.00449"
+        },
+        {
+          "name": "VLM Formalization",
+          "url": "https://arxiv.org/abs/2509.21576"
+        },
+        {
+          "name": "BioCoach",
+          "url": "https://vilab-group.com/project/biocoach/"
+        }
+      ]
     }
   ],
   "impact_areas": [
@@ -70,7 +164,24 @@
         "human performance"
       ],
       "url": "https://liufeng2915.github.io/research/ai-health-human-performance/",
-      "summary": "Video-based gait assessment and exercise feedback grounded in human biomechanics."
+      "summary": "Video-based gait assessment and exercise feedback grounded in human biomechanics.",
+      "image": "assets/research/gait-analysis.webp",
+      "image_size": [
+        1200,
+        600
+      ],
+      "alt": "A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person.",
+      "caption": "A 3D body model fitted to a walking video in an outpatient clinic (BioGait-VLM, MICCAI 2026).",
+      "projects": [
+        {
+          "name": "BioGait-VLM",
+          "url": "https://vilab-group.com/project/biogait-vlm/"
+        },
+        {
+          "name": "BioCoach",
+          "url": "https://vilab-group.com/project/biocoach/"
+        }
+      ]
     },
     {
       "title": "AI for Education and Scientific Learning",
@@ -81,7 +192,24 @@
         "teacher development"
       ],
       "url": "https://liufeng2915.github.io/research/ai-education-scientific-learning/",
-      "summary": "Student drawings and classroom videos as evidence of scientific reasoning and teaching practice."
+      "summary": "Student drawings and classroom videos as evidence of scientific reasoning and teaching practice.",
+      "image": "assets/research/education.webp",
+      "image_size": [
+        1200,
+        600
+      ],
+      "alt": "Twelve colorful science drawings of circuits, habitats, cells, photosynthesis, forces, and the carbon cycle.",
+      "caption": "Simulated student science drawings (DrawSim-PD, AIED 2026).",
+      "projects": [
+        {
+          "name": "DrawSim-PD",
+          "url": "https://vilab-group.com/project/drawsim-pd/"
+        },
+        {
+          "name": "SciIBI",
+          "url": "https://vilab-group.com/project/sciibi/"
+        }
+      ]
     }
   ],
   "keyword_order": [
