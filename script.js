@@ -89,10 +89,46 @@ function filterPublications() {
     container.appendChild(result);
 }
 
+// ── Research videos ───────────────────────────────────────────────────────────
+// A clip loads and plays only while it is on screen. With reduced motion it
+// waits for the button.
+function initResearchVideos() {
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    document.querySelectorAll('.research-card video').forEach(video => {
+        const button = video.parentElement.querySelector('.research-pause');
+        let wanted = !still;
+
+        function play() {
+            if (!video.src) video.src = video.dataset.src;
+            video.play().catch(() => { button.textContent = 'Play'; });
+        }
+
+        button.hidden = false;
+        button.textContent = 'Play';
+        video.addEventListener('play', () => { button.textContent = 'Pause'; });
+        button.addEventListener('click', () => {
+            wanted = video.paused;
+            if (wanted) {
+                play();
+            } else {
+                video.pause();
+                button.textContent = 'Play';
+            }
+        });
+
+        new IntersectionObserver(([entry]) => {
+            if (!entry.isIntersecting) video.pause();
+            else if (wanted) play();
+        }, { threshold: 0.25 }).observe(video);
+    });
+}
+
 // Navigation functionality
 document.addEventListener('DOMContentLoaded', function() {
     // Initialise hero image carousel
     initCarousel();
+    initResearchVideos();
     const navLinks = document.querySelectorAll('.nav-link');
     const sections = document.querySelectorAll('.section');
     const hamburger = document.querySelector('.hamburger');

@@ -29,6 +29,27 @@
         .pub-title a:hover { text-decoration: underline; }
         a.highlight-item { color: inherit; text-decoration: none; }
         .intro a { color: #07294d; font-weight: 600; }
+        /* Visitor map in the footer; crops the zoom buttons and the top line of the image */
+        .footer-map { display: inline-block; margin-bottom: 14px; }
+        .footer-map span { display: block; width: 176px; overflow: hidden; }
+        .footer-map img { display: block; width: 200px; max-width: none; height: auto; margin: -5px 0 0 -12px; }
+        .footer-map canvas { display: block; width: 176px; height: 12px; margin-top: 4px; }
+        .footer-map canvas[hidden] { display: none; }
+        /* Research cards with pictures */
+        #research .research-grid { grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); }
+        #research .research-card { display: flex; flex-direction: column; padding: 0 0 20px; overflow: hidden; }
+        #research .research-card > :not(figure) { margin-left: 22px; margin-right: 22px; }
+        #research figure { position: relative; margin: 0 0 14px; }
+        #research figure img, #research figure video { display: block; width: 100%; height: auto; }
+        #research figcaption { padding: 8px 22px 0; font-size: 12px; line-height: 1.45; color: #666; }
+        @media (min-width: 760px) { #research figcaption { min-height: 43px; } }
+        #research h3 a { color: inherit; text-decoration: none; }
+        #research h3 a:hover { text-decoration: underline; }
+        #research .research-projects { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: auto; padding-top: 14px; font-size: 13px; line-height: 1.7; color: #333; }
+        #research .research-projects a { color: #0066cc; text-decoration: none; white-space: nowrap; }
+        #research .research-projects a:hover, #research figcaption a:hover { text-decoration: underline; }
+        #research figcaption a { color: #0066cc; text-decoration: none; }
+        .research-pause { position: absolute; top: 10px; right: 10px; padding: 4px 12px; border: 0; border-radius: 4px; background: rgba(7, 41, 77, 0.85); color: #fff; font-family: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
     </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -136,13 +157,6 @@
                     <!-- build:highlights --><!-- /build -->
                 </div>
             </div>
-
-            <!-- Visitor map -->
-            <div class="visitor-map">
-                <!-- MapMyVisitors Map Widget -->
-                <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=WdxSiA71DtUQQ-FPueXNR2Pt9n3w6mEbDjXEM7u_dfY&cl=ffffff&w=a"></script>
-            </div>
-            <style>.visitor-map img { max-width: 100%; height: auto; }</style>
 
         </div>
     </section>
@@ -350,11 +364,17 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
+            <!-- Visitor map in the footer colors: co = sea, cl = land, ct = caption. Every request for
+                 this image counts as a page view, so the total is copied from its top line. -->
+            <a class="footer-map" href="https://mapmyvisitors.com/" title="Visitor map" target="_blank" rel="noopener">
+                <span><img src="https://mapmyvisitors.com/map.png?d=WdxSiA71DtUQQ-FPueXNR2Pt9n3w6mEbDjXEM7u_dfY&amp;cl=5b7696&amp;co=07294d&amp;ct=dbe5f1&amp;w=600&amp;t=tt" alt="Visitor map with the total number of page views" width="600" height="306" onload="var c=this.parentNode.nextElementSibling;c.getContext('2d').drawImage(this,190,1,220,15,0,0,220,15);c.hidden=false"></span>
+                <canvas width="220" height="15" aria-hidden="true" hidden></canvas>
+            </a>
             <p>&copy; Copyright 2026 Visual Intelligence Lab @ Drexel.</p>
         </div>
     </footer>
 
-    <script src="script.js?v=2026-12-26a"></script>
+    <script src="script.js?v=2026-12-26c"></script>
 </body>
 </html>
 

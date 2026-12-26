@@ -342,12 +342,22 @@ def highlights(info):
 
 def research(info):
     def card(x):
+        w, h = x['image_size']
+        link = f'href="{esc(x["url"])}" target="_blank" rel="noopener"'
+        size = f'width="{w}" height="{h}"'
+        if x.get('video'):  # script.js plays it while it is on screen; the image is its poster
+            media = (f'<video data-src="{esc(x["video"])}" poster="{esc(x["image"])}" {size} muted loop playsinline preload="none" '
+                     f'aria-label="{esc(x["alt"])}"></video>\n<button type="button" class="research-pause" hidden>Pause</button>')
+        else:
+            media = f'<a {link}><img src="{esc(x["image"])}" alt="{esc(x["alt"])}" {size} loading="lazy"></a>'
+        projects = ' '.join(f'<a href="{esc(p["url"])}">{esc(p["name"])}</a>' for p in x['projects'])
         tags = ''.join(f'<span class="research-tag">{esc(t)}</span>' for t in x.get('tags', []))
-        return (f'<a class="research-card" href="{esc(x["url"])}" target="_blank" rel="noopener">\n<h3>{esc(x["title"])}</h3>\n'
-                f'<p>{esc(x["description"])}</p>\n<div class="research-tags">{tags}</div>\n</a>')
-    grid = lambda key, cls: f'<div class="{cls}">\n' + '\n'.join(map(card, info[key])) + '\n</div>'
-    return ('<h2>Research Directions</h2>\n' + grid('research_directions', 'research-grid')
-            + '\n<h2>Impact Areas</h2>\n' + grid('impact_areas', 'research-grid research-grid--impact'))
+        return (f'<article class="research-card">\n<figure>\n{media}\n<figcaption>{x["caption"]}</figcaption>\n</figure>\n'
+                f'<h3><a {link}>{esc(x["title"])}</a></h3>\n<p>{esc(x["description"])}</p>\n<div class="research-tags">{tags}</div>\n'
+                f'<div class="research-projects"><strong>Projects</strong> {projects}</div>\n</article>')
+    grid = lambda key: '<div class="research-grid">\n' + '\n'.join(map(card, info[key])) + '\n</div>'
+    return ('<h2>Research Directions</h2>\n' + grid('research_directions')
+            + '\n<h2>Impact Areas</h2>\n' + grid('impact_areas'))
 
 
 def team(info):
