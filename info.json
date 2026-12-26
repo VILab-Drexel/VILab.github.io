@@ -45,7 +45,8 @@
           "name": "BioGait-VLM",
           "url": "https://vilab-group.com/project/biogait-vlm/"
         }
-      ]
+      ],
+      "icon": "assets/icons/human-model.svg"
     },
     {
       "title": "Human Recognition and Digital Identity",
@@ -82,7 +83,8 @@
           "name": "BIP",
           "url": "https://vilab-group.com/project/bip/"
         }
-      ]
+      ],
+      "icon": "assets/icons/recognition.svg"
     },
     {
       "title": "Generative AI for the Physical World",
@@ -115,7 +117,8 @@
           "name": "DCFace",
           "url": "https://arxiv.org/abs/2304.07060"
         }
-      ]
+      ],
+      "icon": "assets/icons/generative.svg"
     },
     {
       "title": "Multimodal and Embodied AI",
@@ -151,7 +154,8 @@
           "name": "BioCoach",
           "url": "https://vilab-group.com/project/biocoach/"
         }
-      ]
+      ],
+      "icon": "assets/icons/embodied.svg"
     }
   ],
   "impact_areas": [
@@ -181,7 +185,8 @@
           "name": "BioCoach",
           "url": "https://vilab-group.com/project/biocoach/"
         }
-      ]
+      ],
+      "icon": "assets/icons/health.svg"
     },
     {
       "title": "AI for Education and Scientific Learning",
@@ -209,7 +214,8 @@
           "name": "SciIBI",
           "url": "https://vilab-group.com/project/sciibi/"
         }
-      ]
+      ],
+      "icon": "assets/icons/education.svg"
     }
   ],
   "keyword_order": [
@@ -238,7 +244,7 @@
   "news": [
     {
       "date": "2026-12-23",
-      "title": "<a href=\"https://physhuman.github.io/\" target=\"_blank\">PhysHuman</a> workshop is returning to CVPR 2027!"
+      "title": "<a href=\"https://physhuman.org/\" target=\"_blank\">PhysHuman</a> workshop is returning to CVPR 2027!"
     },
     {
       "date": "2026-11-06",
@@ -290,7 +296,7 @@
     },
     {
       "date": "2026-01-10",
-      "title": "We are organizing the First <a href=\"https://physhuman.github.io/\" target=\"_blank\">PhysHuman</a> Workshop @ CVPR 2026 (Denver), focusing on physically grounded human perception, modeling, and generation."
+      "title": "We are organizing the First <a href=\"https://physhuman.org/2026/\" target=\"_blank\">PhysHuman</a> Workshop @ CVPR 2026 (Denver), focusing on physically grounded human perception, modeling, and generation."
     },
     {
       "date": "2026-01-01",

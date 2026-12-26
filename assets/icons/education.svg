@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<style>.gold{stroke:#ffc600}.dot{fill:#ffc600;stroke:none}</style>
+<path d="M24 25c-4-3.500-10.500-4.500-17.500-4v17c7-.5 13.500.5 17.500 4 4-3.500 10.500-4.500 17.500-4V21c-7-.5-13.500.5-17.500 4zM24 25v17"/>
+<g class="gold"><ellipse cx="24" cy="11" rx="9.500" ry="3.500" transform="rotate(32 24 11)"/><ellipse cx="24" cy="11" rx="9.500" ry="3.500" transform="rotate(-32 24 11)"/></g><circle class="dot" cx="24" cy="11" r="2"/>
+</svg>
