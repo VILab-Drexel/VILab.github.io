@@ -226,6 +226,12 @@ def check_page(path):
     return pg, rel, True
 
 
+# A paper with the first keyword belongs under the second one too
+WIDER = {'3D Face Modeling': '3D Human Digitization', **dict.fromkeys(
+    ('Face Recognition', 'Gait Recognition', 'Person Re-Identification',
+     'Aerial-Ground Recognition', 'Open-Set Recognition'), 'Biometrics')}
+
+
 def main(network):
     if not (OUT / 'index.html').exists():
         sys.exit('Run python3 tools/build.py first.')
@@ -244,6 +250,14 @@ def main(network):
         if k in seen:
             bad('info.json', f'"{p["title"]}" is listed twice')
         seen[k] = 1
+        words = p.get('keywords', [])
+        if not words:
+            bad('info.json', f'"{p["title"][:50]}" has no keywords')
+        for w in words:
+            if w not in info['keyword_order']:
+                bad('info.json', f'"{p["title"][:50]}": keyword "{w}" is not in keyword_order')
+            if w in WIDER and WIDER[w] not in words:
+                bad('info.json', f'"{p["title"][:50]}": "{w}" also needs "{WIDER[w]}"')
         for name, u in p['links'].items():
             if u and not re.match(r'https?://|project/', u):
                 bad('info.json', f'"{p["title"][:50]}": {name} link "{u}" is not an address')

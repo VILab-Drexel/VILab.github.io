@@ -236,6 +236,7 @@
     "Gait Recognition",
     "Person Re-Identification",
     "Open-Set Recognition",
+    "Object Detection",
     "Speech",
     "Vision-Language Models",
     "AI for Science",
@@ -507,7 +508,10 @@
       "year": 2026,
       "type": "published",
       "keywords": [
-        "Biometrics"
+        "Generative AI",
+        "Face Synthesis",
+        "Biometrics",
+        "Face Recognition"
       ],
       "links": {
         "project": "project/bip/",
@@ -525,6 +529,7 @@
       "type": "published",
       "keywords": [
         "Embodied AI",
+        "Generative AI",
         "Vision-Language Models"
       ],
       "links": {
@@ -542,7 +547,12 @@
       "year": 2026,
       "type": "published",
       "keywords": [
-        "Biometrics"
+        "Human Motion",
+        "Biometrics",
+        "Face Recognition",
+        "Gait Recognition",
+        "Person Re-Identification",
+        "Vision-Language Models"
       ],
       "links": {
         "project": "",
@@ -559,8 +569,9 @@
       "year": 2026,
       "type": "published",
       "keywords": [
-        "3D Face Modeling",
-        "Biomechanics"
+        "3D Human Digitization",
+        "Biomechanics",
+        "3D Face Modeling"
       ],
       "links": {
         "project": "project/myoflame/",
@@ -614,8 +625,8 @@
       "keywords": [
         "Biometrics",
         "Aerial-Ground Recognition",
-        "Gait Recognition",
-        "Face Recognition"
+        "Face Recognition",
+        "Gait Recognition"
       ],
       "links": {
         "project": "",
@@ -651,7 +662,8 @@
       "year": 2027,
       "type": "published",
       "keywords": [
-        "Embodied AI"
+        "Embodied AI",
+        "Vision-Language Models"
       ],
       "links": {
         "project": "",
@@ -668,8 +680,10 @@
       "year": 2027,
       "type": "published",
       "keywords": [
-        "Person Re-Identification",
-        "Biometrics"
+        "Biometrics",
+        "Face Recognition",
+        "Gait Recognition",
+        "Person Re-Identification"
       ],
       "links": {
         "project": "project/idselect/",
@@ -686,7 +700,8 @@
       "year": 2026,
       "type": "preprint",
       "keywords": [
-        "Biometrics"
+        "Biometrics",
+        "Open-Set Recognition"
       ],
       "links": {
         "project": "",
@@ -704,9 +719,9 @@
       "type": "published",
       "keywords": [
         "Biomechanics",
-        "Gait Recognition",
-        "Vision-Language Models",
-        "AI for Health"
+        "Human Motion",
+        "AI for Health",
+        "Vision-Language Models"
       ],
       "links": {
         "project": "project/biogait-vlm/",
@@ -741,8 +756,8 @@
       "year": 2026,
       "type": "published",
       "keywords": [
-        "AI for Education",
-        "Generative AI"
+        "Generative AI",
+        "AI for Education"
       ],
       "links": {
         "project": "project/drawsim-pd/",
@@ -760,8 +775,8 @@
       "year": 2026,
       "type": "published",
       "keywords": [
-        "AI for Education",
-        "Vision-Language Models"
+        "Vision-Language Models",
+        "AI for Education"
       ],
       "links": {
         "project": "project/sciibi/",
@@ -781,8 +796,8 @@
       "keywords": [
         "Biomechanics",
         "Human Motion",
-        "Vision-Language Models",
-        "AI for Health"
+        "AI for Health",
+        "Vision-Language Models"
       ],
       "links": {
         "project": "project/biocoach/",
@@ -798,7 +813,9 @@
       "badge": "CVPR",
       "year": 2026,
       "type": "published",
-      "keywords": [],
+      "keywords": [
+        "Object Detection"
+      ],
       "links": {
         "project": "https://mingbohong.github.io/Bridge/",
         "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hong_Bridge_Basis-Driven_Causal_Inference_Marries_VFMs_for_Domain_Generalization_CVPR_2026_paper.pdf",
@@ -814,6 +831,7 @@
       "year": 2026,
       "type": "preprint",
       "keywords": [
+        "3D Generation",
         "Generative AI",
         "AI for Science"
       ],
@@ -849,8 +867,9 @@
       "year": 2025,
       "type": "published",
       "keywords": [
-        "Person Re-Identification",
-        "Biometrics"
+        "Biometrics",
+        "Gait Recognition",
+        "Person Re-Identification"
       ],
       "links": {
         "project": "",
@@ -867,6 +886,7 @@
       "year": 2026,
       "type": "published",
       "keywords": [
+        "Embodied AI",
         "Vision-Language Models"
       ],
       "links": {
@@ -884,7 +904,8 @@
       "year": 2025,
       "type": "preprint",
       "keywords": [
-        "Deepfake Detection"
+        "Deepfake Detection",
+        "Vision-Language Models"
       ],
       "links": {
         "project": "",
@@ -901,8 +922,9 @@
       "year": 2025,
       "type": "published",
       "keywords": [
-        "Person Re-Identification",
-        "Aerial-Ground Recognition"
+        "Biometrics",
+        "Aerial-Ground Recognition",
+        "Person Re-Identification"
       ],
       "links": {
         "project": "",
@@ -919,7 +941,9 @@
       "year": 2025,
       "type": "published",
       "keywords": [
-        "Biometrics"
+        "Biometrics",
+        "Face Recognition",
+        "Person Re-Identification"
       ],
       "links": {
         "project": "",
@@ -936,7 +960,7 @@
       "year": 2025,
       "type": "published",
       "keywords": [
-        "Aerial-Ground Recognition"
+        "Object Detection"
       ],
       "links": {
         "project": "",
@@ -954,6 +978,9 @@
       "type": "published",
       "keywords": [
         "Biometrics",
+        "Face Recognition",
+        "Gait Recognition",
+        "Person Re-Identification",
         "Open-Set Recognition"
       ],
       "links": {
@@ -972,7 +999,9 @@
       "year": 2024,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
         "Biometrics",
+        "Person Re-Identification",
         "Vision-Language Models"
       ],
       "links": {
@@ -990,6 +1019,7 @@
       "year": 2024,
       "type": "published",
       "keywords": [
+        "Biometrics",
         "Face Recognition"
       ],
       "links": {
@@ -1026,7 +1056,9 @@
       "type": "published",
       "keywords": [
         "Biometrics",
-        "Aerial-Ground Recognition"
+        "Aerial-Ground Recognition",
+        "Face Recognition",
+        "Gait Recognition"
       ],
       "links": {
         "project": "",
@@ -1043,8 +1075,10 @@
       "year": 2023,
       "type": "published",
       "keywords": [
-        "Person Re-Identification",
-        "3D Human Digitization"
+        "3D Human Digitization",
+        "3D Reconstruction",
+        "Biometrics",
+        "Person Re-Identification"
       ],
       "links": {
         "project": "",
@@ -1061,8 +1095,10 @@
       "year": 2023,
       "type": "published",
       "keywords": [
+        "Generative AI",
         "Face Synthesis",
-        "Generative AI"
+        "Biometrics",
+        "Face Recognition"
       ],
       "links": {
         "project": "",
@@ -1097,8 +1133,9 @@
       "year": 2023,
       "type": "published",
       "keywords": [
-        "Person Re-Identification",
-        "Aerial-Ground Recognition"
+        "Biometrics",
+        "Aerial-Ground Recognition",
+        "Person Re-Identification"
       ],
       "links": {
         "project": "",
@@ -1116,6 +1153,7 @@
       "year": 2022,
       "type": "published",
       "keywords": [
+        "Biometrics",
         "Face Recognition"
       ],
       "links": {
@@ -1134,6 +1172,7 @@
       "type": "published",
       "keywords": [
         "3D Generation",
+        "3D Reconstruction",
         "Generative AI"
       ],
       "links": {
@@ -1151,7 +1190,9 @@
       "year": 2022,
       "type": "published",
       "keywords": [
+        "Generative AI",
         "Face Synthesis",
+        "Biometrics",
         "Face Recognition"
       ],
       "links": {
@@ -1169,6 +1210,8 @@
       "year": 2022,
       "type": "published",
       "keywords": [
+        "Human Motion",
+        "Biometrics",
         "Gait Recognition"
       ],
       "links": {
@@ -1187,6 +1230,7 @@
       "year": 2021,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
         "3D Face Modeling"
       ],
       "links": {
@@ -1205,7 +1249,8 @@
       "year": 2021,
       "type": "published",
       "keywords": [
-        "3D Reconstruction"
+        "3D Reconstruction",
+        "Object Detection"
       ],
       "links": {
         "project": "http://cvlab.cse.msu.edu/project-mdr.html",
@@ -1239,7 +1284,10 @@
       "year": 2020,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
+        "3D Reconstruction",
         "3D Face Modeling",
+        "Biometrics",
         "Face Recognition"
       ],
       "links": {
@@ -1292,6 +1340,8 @@
       "year": 2019,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
+        "3D Reconstruction",
         "3D Face Modeling"
       ],
       "links": {
@@ -1309,6 +1359,8 @@
       "year": 2019,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
+        "3D Reconstruction",
         "3D Face Modeling"
       ],
       "links": {
@@ -1326,7 +1378,10 @@
       "year": 2018,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
+        "3D Reconstruction",
         "3D Face Modeling",
+        "Biometrics",
         "Face Recognition"
       ],
       "links": {
@@ -1344,6 +1399,9 @@
       "year": 2017,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
+        "3D Face Modeling",
+        "Biometrics",
         "Face Recognition"
       ],
       "links": {
@@ -1362,6 +1420,8 @@
       "year": 2016,
       "type": "published",
       "keywords": [
+        "3D Human Digitization",
+        "3D Reconstruction",
         "3D Face Modeling"
       ],
       "links": {
