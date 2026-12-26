@@ -1,0 +1,59 @@
+{
+  "slug": "biocoach",
+  "title": "From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching",
+  "page_title": "BioCoach: Biomechanics-Grounded Vision-Language Coaching | CVPR 2026",
+  "description": "BioCoach combines video and 3D skeletal kinematics to give precise fitness coaching feedback, such as joint angles and corrections. Paper, demo, results, and code. CVPR 2026.",
+  "authors": [
+    {
+      "name": "Yuyang Ji"
+    },
+    {
+      "name": "Yixuan Shen"
+    },
+    {
+      "name": "Shengjie Zhu"
+    },
+    {
+      "name": "Yu Kong"
+    },
+    {
+      "name": "Feng Liu",
+      "corresponding": true
+    }
+  ],
+  "cite": "proceedings",
+  "status": "CVPR 2026",
+  "date": "2026-06",
+  "venue": {
+    "type": "conference",
+    "name": "2026 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "publisher": "IEEE",
+    "pages": [
+      "23353",
+      "23362"
+    ]
+  },
+  "doi": "10.1109/cvpr54509.2026.02193",
+  "publisher_url": "https://doi.org/10.1109/cvpr54509.2026.02193",
+  "fulltext_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf",
+  "arxiv": {
+    "id": "2603.26938",
+    "version": "v1",
+    "date": "2026-03-27"
+  },
+  "code": "https://github.com/VILab-Drexel/BioCoach",
+  "image": "og.jpg",
+  "abstract": "We present BioCoach, a biomechanics-grounded vision-language framework for fitness coaching from streaming video. BioCoach fuses visual appearance and 3D skeletal kinematics, through a novel three-stage pipeline: an exercise-specific degree-of-freedom selector that focuses analysis on salient joints; a structured biomechanical context that pairs individualized morphometrics with cycle and constraint analysis; and a vision-biomechanics conditioned feedback module that applies cross-attention to generate precise, actionable text. Using parameter-efficient training that freezes the vision and language backbones, BioCoach yields transparent, personalized reasoning rather than pattern matching. To enable learning and fair evaluation, we augment QEVD-fit-coach with biomechanics-oriented feedback to create QEVD-bio-fit-coach, and we introduce a biomechanics-aware LLM judge metric. BioCoach delivers clear gains on QEVD-bio-fit-coach across lexical and judgment metrics while maintaining temporal triggering; on the original QEVD-fit-coach, it improves text quality and correctness with near-parity timing, demonstrating that explicit kinematics and constraints are key to accurate, phase-aware coaching.",
+  "abstract_source": "arXiv 2603.26938v1, author manuscript",
+  "bibtex_key": "ji2026biocoach",
+  "topics": [
+    "physical-human-intelligence",
+    "ai-health-human-performance"
+  ],
+  "note": "DOI and pages follow the IEEE record. The open-access copy from the Computer Vision Foundation has its own page numbers.",
+  "sources": [
+    "https://api.crossref.org/works/10.1109/cvpr54509.2026.02193",
+    "https://arxiv.org/abs/2603.26938v1"
+  ],
+  "updated": "2026-12-26"
+}

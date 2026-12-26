@@ -33,15 +33,15 @@ If you find a bug or have a suggestion for improvement:
    - Ensure the website displays correctly on different screen sizes
 
 4. **Test Locally**
-   ```bash
-   # Using Python
-   python -m http.server 8000
 
-   # Or using Node.js
-   npx serve
+   The site is built from `info.json` and `data/` into `_site/`. You only need Python 3.9 or later.
+
+   ```bash
+   python3 tools/build.py && python3 tools/check.py
+   python3 -m http.server 8000 --directory _site
    ```
 
-   Visit `http://localhost:8000` to test your changes
+   Visit `http://localhost:8000` to see your changes. The same check runs before every deployment, and an error stops it.
 
 5. **Commit Your Changes**
    ```bash
@@ -66,10 +66,62 @@ If you find a bug or have a suggestion for improvement:
 
 To update the lab information, news, team members, or publications, edit the `info.json` file:
 
-- **Team Members**: Add to the appropriate section (`faculty`, `phd_students`, `masters_students`, `undergraduate_students`, `former_members`)
-- **Publications**: Add to the `publications` array
+- **Team Members**: Add to the appropriate section (`faculty`, `phd_students`, `masters_students`, `research_interns`, `undergraduate_students`, `star_scholars`, `research_coops`, `former_members`). Spell names as the student does. Do not merge two entries unless you know they are the same person
+- **Publications**: Add to the `publications` array (see "Adding a paper" below)
 - **News**: Add to the `news` array (newest first)
-- **FAQ**: Add to the `faq` array
+
+### Adding a Paper
+
+**A paper without a page on this site** needs only an entry in `publications` in `info.json`. Copy the title and authors from the paper itself, in the same order. Leave a link empty (`""`) if it does not exist. Use:
+
+- `project`: a project page
+- `publisher`: the ACM, Springer, or IEEE page of the paper
+- `pdf`: a PDF file that anyone can open
+- `arxiv`: the arXiv abstract page
+- `code`: a public code repository
+
+**A paper with a page on this site** also needs a record:
+
+1. Run `python3 tools/build.py --new my-paper`. This creates `project/my-paper/index.html` and `data/papers/my-paper.json`.
+2. Fill in the record. Copy the title, authors, and full abstract word for word from the paper.
+3. Add the method, results, and figures to `project/my-paper/index.html`. Leave the `<!-- build:... -->` blocks as they are.
+4. Add `project/my-paper/og.jpg`, a 1200×630 picture for shared links.
+5. Add the paper to `info.json` with `"project": "project/my-paper/"`.
+6. Build and check.
+
+The build then writes the authors with their links, the abstract, the BibTeX, the search title and description, the Google Scholar tags, the structured data, the link to the research pages, and the sitemap entry.
+
+What to put in the record:
+
+| Field | Value |
+|---|---|
+| `cite` | `preprint` until the published version is online, then `proceedings`. One page describes one version. |
+| `date` | For a preprint, the first arXiv date. For a published paper, the publication date. Use only the year or month if the day is unknown. |
+| `status` | Text shown on the page, such as `Accepted to CVPR 2027`. |
+| `venue`, `doi`, `publisher_url` | Only with `proceedings`. Copy them from the publisher's page. |
+| `topics` | Folder names of [the research pages](https://liufeng2915.github.io/research/), such as `biometrics-digital-identity`. |
+| `pdf` | Only if we may host the file. See below. |
+| `sources` | Links to the pages where you confirmed the title, authors, date, and venue. They are not shown on the site. |
+| `updated` | The date you last changed the content of the page. It becomes the date in the sitemap. |
+
+If you cannot confirm a value on the paper, arXiv, or the publisher's page, leave it out. Do not guess.
+
+**Author links** come from `data/authors.json`. Add a home page only if the author confirmed it or you know it is theirs. Authors without one appear as plain text.
+
+**PDF files.** Put a PDF next to the page only if its license allows it (for example CC BY on arXiv) or all authors agree and the publisher permits it. Never upload the publisher's PDF. It must be smaller than 5 MB. Then add to the record:
+
+```json
+"pdf": {
+  "file": "paper.pdf",
+  "version": "Author version, arXiv 2701.01234v1",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/"
+}
+```
+
+**When a preprint is published**, change `cite` to `proceedings`, add `venue`, `doi`, `publisher_url`, and the publication `date`, then change `badge`, `venue`, `type`, and `links` in `info.json`.
+
+To test all outside links, run `python3 tools/check.py --links`. It takes a minute or two and does not contact Google Scholar.
 
 ### Adding Images
 

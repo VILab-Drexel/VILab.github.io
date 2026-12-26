@@ -1,0 +1,63 @@
+{
+  "slug": "myoflame",
+  "title": "MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models",
+  "page_title": "MyoFLAME: Inverse-Physics Muscle Activation for 3D Face Models | SIGGRAPH Asia 2026",
+  "description": "MyoFLAME adds an anatomical layer to any FLAME-fitted face: 42 named muscle activations, a skull, and a matching skin surface. Interactive 3D demo, paper, and code. SIGGRAPH Asia 2026.",
+  "authors": [
+    {
+      "name": "Yixuan Shen"
+    },
+    {
+      "name": "Yuyang Ji"
+    },
+    {
+      "name": "Ren Wang"
+    },
+    {
+      "name": "Kaidi Xu"
+    },
+    {
+      "name": "Feng Liu",
+      "corresponding": true
+    }
+  ],
+  "cite": "proceedings",
+  "status": "SIGGRAPH Asia 2026",
+  "date": "2026-11-30",
+  "venue": {
+    "type": "conference",
+    "name": "Proceedings of the SIGGRAPH Asia 2026 Conference Papers",
+    "publisher": "Association for Computing Machinery",
+    "pages": [
+      "1",
+      "11"
+    ]
+  },
+  "doi": "10.1145/3829340.3842189",
+  "publisher_url": "https://dl.acm.org/doi/10.1145/3829340.3842189",
+  "arxiv": {
+    "id": "2612.18467",
+    "version": "v1",
+    "date": "2026-12-11"
+  },
+  "pdf": {
+    "file": "paper.pdf",
+    "version": "Author version, arXiv 2612.18467v1",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "code": "https://github.com/VILab-Drexel/MyoFLAME",
+  "image": "og.jpg",
+  "abstract": "Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structures explain that deformation: a captured smile carries no information about whether it is best explained by Zygomaticus Major or Risorius, or whether its activation pattern is bilaterally symmetric in muscle space. We introduce MyoFLAME, a drop-in biomechanical companion to FLAME that adds an anatomical interpretation layer to any FLAME-fitted face while preserving the FLAME interface end-to-end. Given any FLAME (β, ψ, pose) input, MyoFLAME produces a coordinated three-layer anatomical output: 42 named muscle activation coordinates, the supporting skull mesh, and the matching skin surface, aligned with FLAME's own output. These coordinates are defined by a constrained inverse-physics projection of FLAME-derived surface displacement onto a jaw-conditioned hybrid muscle-response basis rather than by in vivo measurements of physiological muscle effort. Our approach combines a hybrid physical response basis (linear-elastic finite-element responses for bone-to-skin muscles with analytic ring-contraction responses for sphincters, constructed once from a canonical template and precomputed across a calibrated jaw grid) with closed-form linear maps from FLAME identity coefficients to per-subject skull and muscle-attachment geometry, eliminating the need for a learned identity-to-anatomy module. Per-sample inverse-physics optimization is then amortized into a compact residual surrogate, delivering activation-coordinate inference at interactive rates.",
+  "abstract_source": "arXiv 2612.18467v1, author manuscript",
+  "bibtex_key": "shen2026myoflame",
+  "topics": [
+    "physical-human-intelligence"
+  ],
+  "note": "The PDF on this page is the author version (arXiv 2612.18467v1, CC BY 4.0).",
+  "sources": [
+    "https://api.crossref.org/works/10.1145/3829340.3842189",
+    "https://arxiv.org/abs/2612.18467v1"
+  ],
+  "updated": "2026-12-26"
+}

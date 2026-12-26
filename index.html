@@ -6,10 +6,30 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <title>Visual Intelligence Lab</title>
+    <noscript><style>
+        /* Without scripts, show every section and the menu */
+        .section { display: block !important; }
+        .hamburger { display: none !important; }
+        .navbar, .nav-menu { position: static !important; }
+        .nav-container { flex-wrap: wrap; }
+        .nav-menu { flex-flow: row wrap !important; gap: 4px 16px !important; padding: 8px 0 0 !important; box-shadow: none !important; }
+        .nav-menu li { padding: 0 !important; border: 0 !important; }
+    </style></noscript>
+    <!-- build:head --><title>Visual Intelligence Lab | Drexel University</title><!-- /build -->
     <link rel="icon" type="image/png" href="assets/images/vilab-favicon.png?v=2026-12-22a">
     <link rel="apple-touch-icon" href="assets/images/vilab-favicon.png?v=2026-12-22a">
     <link rel="stylesheet" href="styles.css?v=2026-12-22a">
+    <style>
+        /* Keep the look of the page where the HTML now uses headings and links */
+        .section h1.home-lab-title { font-size: 2rem; margin-bottom: 6px; color: #07294d; }
+        .section h2.tab-title, #publication h2.tab-title { font-size: 36px; margin: 0 0 20px; color: #222; }
+        @media (max-width: 768px) { .section h2.tab-title, #publication h2.tab-title { font-size: 2rem; } }
+        @media (max-width: 480px) { .section h2.tab-title, #publication h2.tab-title { font-size: 1.75rem; } }
+        .pub-title a { color: inherit; text-decoration: none; }
+        .pub-title a:hover { text-decoration: underline; }
+        a.highlight-item { color: inherit; text-decoration: none; }
+        .intro a { color: #07294d; font-weight: 600; }
+    </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -17,7 +37,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <a href="#home" class="logo">
-                <img src="assets/images/vilab-logo.png?v=2026-12-22a" alt="ViLab — Visual Intelligence Lab" class="logo-img">
+                <img src="assets/images/vilab-logo.png?v=2026-12-22a" alt="VILab — Visual Intelligence Lab" class="logo-img">
                 <span class="logo-text">Visual Intelligence Lab @ Drexel</span>
             </a>
             <div class="hamburger">
@@ -28,7 +48,7 @@
             <ul class="nav-menu">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#team" class="nav-link">People</a></li>
-                <li><a href="#vacancies" class="nav-link">Opening</a></li>
+                <li><a href="#vacancies" class="nav-link">Openings</a></li>
                 <li><a href="#publication" class="nav-link">Publications</a></li>
                 <li><a href="#research" class="nav-link">Research</a></li>
                 <li><a href="https://github.com/VILab-Drexel" target="_blank" rel="noopener noreferrer" class="nav-link">Software</a></li>
@@ -47,9 +67,11 @@
 
                 <!-- Left: Lab intro + image carousel -->
                 <div class="home-about">
-                    <div class="home-lab-title">Welcome to the VIL Group</div>
+                    <h1 class="home-lab-title">Welcome to VILab at Drexel</h1>
                     <div class="home-lab-about-us">About us</div>
-                    <p class="intro">Loading...</p>
+                    <p class="intro">
+                    <!-- build:intro --><!-- /build -->
+                    </p>
 
                     <!-- Image carousel -->
                     <div class="hero-carousel">
@@ -66,12 +88,12 @@
                                 <span class="carousel-caption">Drexel University</span>
                             </div>
                             <div class="carousel-slide">
-                                <img src="https://cdn.vev.design/cdn-cgi/image/f=auto,q=82/private/wdG2LOUIzDTnIMUgxImJ1osjCnp2/image/ddLajRZu2I.jpg" alt="College of Computing &amp; Informatics">
-                                <span class="carousel-caption">College of Computing &amp; Informatics</span>
+                                <img src="https://cdn.vev.design/cdn-cgi/image/f=auto,q=82/private/wdG2LOUIzDTnIMUgxImJ1osjCnp2/image/ddLajRZu2I.jpg" alt="Drexel University computing facilities">
+                                <span class="carousel-caption">Drexel University</span>
                             </div>
                             <div class="carousel-slide">
-                                <img src="https://stradallc.com/app/uploads/2024/02/DrexelCCI-Classroom2.jpg" alt="Drexel CCI Classroom">
-                                <span class="carousel-caption">College of Computing &amp; Informatics</span>
+                                <img src="https://stradallc.com/app/uploads/2024/02/DrexelCCI-Classroom2.jpg" alt="Classroom at Drexel University">
+                                <span class="carousel-caption">Drexel University</span>
                             </div>
                             <div class="carousel-slide">
                                 <img src="https://res.klook.com/image/upload/fl_lossy.progressive,q_60/Mobile/City/egryl5rowwktik0we245.jpg" alt="Philadelphia City">
@@ -94,14 +116,14 @@
                             <span class="dot" data-index="5"></span>
                         </div>
                     </div>
-                    <p class="join-text">We always look for passionate students to join the team in terms of RA/externship/internship/visiting students (<a href="https://vilab-group.com/#vacancies">more info</a>)!</p>
+                    <p class="join-text">We welcome inquiries about research assistantships, internships, co-ops, and visiting student opportunities (<a href="https://vilab-group.com/#vacancies">more information</a>).</p>
                 </div>
 
                 <!-- Right: News feed -->
                 <div class="home-news-col">
                     <h2 class="home-section-title"><i class="fas fa-bullhorn"></i>&nbsp; News</h2>
                     <div class="news-list">
-                        <!-- Content loaded from info.json -->
+                        <!-- build:news --><!-- /build -->
                     </div>
                 </div>
 
@@ -111,7 +133,7 @@
             <div class="home-highlights-section">
                 <h2 class="home-section-title">Research Focus</h2>
                 <div class="highlights">
-                    <!-- Content loaded from info.json -->
+                    <!-- build:highlights --><!-- /build -->
                 </div>
             </div>
 
@@ -129,15 +151,15 @@
     <!-- People Section -->
     <section id="team" class="section">
         <div class="container">
-            <h1>People</h1>
-            <!-- Content loaded from info.json -->
+            <h2 class="tab-title">People</h2>
+            <!-- build:team --><!-- /build -->
         </div>
     </section>
 
     <!-- Vacancies Section -->
     <section id="vacancies" class="section">
         <div class="container">
-            <h1>Openings</h1>
+            <h2 class="tab-title">Openings</h2>
             <p class="openings-intro">We regularly have openings for research interns at the Visual Intelligence Lab (VILab), including:</p>
 
             <!-- Intern Type Cards -->
@@ -190,7 +212,7 @@
                 <p>Email <a href="mailto:fl397@drexel.edu" class="openings-email">fl397@drexel.edu</a> with:</p>
                 <ul class="openings-list">
                     <li>CV</li>
-                    <li>Your current program/school and expected timeline (e.g., Summer 2026, 10–12 weeks)</li>
+                    <li>Your current program and institution, preferred start date, and availability</li>
                     <li>1–2 paragraphs describing your interests + relevant experience</li>
                     <li><em>(Recommended)</em> GitHub / paper / project portfolio link</li>
                 </ul>
@@ -206,7 +228,7 @@
                     <h2><i class="fas fa-gift openings-section-icon"></i> What We Offer</h2>
                     <ul class="openings-checklist">
                         <li>Weekly mentoring and structured guidance (regular 1:1 meetings + group meetings)</li>
-                        <li>Research freedom with clear expectations (you lead; I help shape and sharpen)</li>
+                        <li>Opportunities to lead research with regular feedback from your mentor</li>
                         <li>Strong emphasis on publishing in top venues (CVPR/ICCV/ECCV/NeurIPS/ICML/ICLR, T-PAMI/T-BIOM/T-IFS, etc.)</li>
                         <li>Support for career development (internships, networking, collaboration, fellowships/awards)</li>
                         <li>GPU/compute support: access to lab/university GPU resources for training and large-scale experimentation (subject to project needs and resource availability)</li>
@@ -229,8 +251,8 @@
             <!-- About Drexel -->
             <div class="openings-block openings-block--drexel">
                 <h2><i class="fas fa-university openings-section-icon"></i> About Drexel University and Philadelphia</h2>
-                <p>Drexel University is an R1 research university located in Philadelphia, a major hub for technology, healthcare, and higher education. The city offers strong academic and industry connections (universities, hospitals, startups), and excellent access to the Northeast corridor (NYC / DC). Drexel is ranked <strong>#80 in U.S. News (2026)</strong>.</p>
-                <p>Drexel's College of Computing &amp; Informatics (CCI) supports a vibrant research environment across AI, vision, security, and human-centered computing, with frequent seminars and collaboration opportunities.</p>
+                <p>Drexel University is an R1 research university located in Philadelphia, a major hub for technology, healthcare, and higher education. The city offers strong academic and industry connections (universities, hospitals, startups), and excellent access to the Northeast corridor (NYC / DC).</p>
+                <p>VILab is part of the Department of Computer Science at Drexel University’s Nick Howley College of Engineering and Computing.</p>
             </div>
         </div>
     </section>
@@ -238,23 +260,24 @@
     <!-- Publication Section -->
     <section id="publication" class="section">
         <div class="container">
-            <h1>Selected Publications</h1>
-            <!-- Content loaded from info.json -->
+            <h2 class="tab-title">Selected Publications</h2>
+            <!-- build:publications --><!-- /build -->
+            <p><a href="publications/">All publications on one page</a></p>
         </div>
     </section>
 
     <!-- Research Section -->
     <section id="research" class="section">
         <div class="container">
-            <h1>Research</h1>
-            <!-- Content loaded from info.json -->
+            <h2 class="tab-title">Research</h2>
+            <!-- build:research --><!-- /build -->
         </div>
     </section>
 
     <!-- Photos Section -->
     <section id="photos" class="section">
         <div class="container">
-            <h1>Photos</h1>
+            <h2 class="tab-title">Photos</h2>
 
             <div class="event-card">
                 <div class="event-header">
@@ -311,15 +334,15 @@
     <!-- Contact Section -->
     <section id="contact" class="section">
         <div class="container">
-            <h1>Contact</h1>
+            <h2 class="tab-title">Contact</h2>
             
             <div class="contact-info">
-                <!-- Content loaded from info.json -->
+                <!-- build:contact --><!-- /build -->
             </div>
 
             <div class="map-container">
                 <h2>Location</h2>
-                <iframe id="map" title="Map of the lab location" loading="lazy" allowfullscreen></iframe>
+                <!-- build:map --><!-- /build -->
             </div>
         </div>
     </section>

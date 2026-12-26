@@ -42,3 +42,7 @@ desktop.ini
 # Logs
 *.log
 logs/
+
+# Site built by tools/build.py
+_site/
+__pycache__/

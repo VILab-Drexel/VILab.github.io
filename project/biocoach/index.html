@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="BioCoach: A biomechanics-grounded vision-language framework for fitness coaching from fitness video.">
-    <meta name="keywords" content="biomechanics, fitness coaching, vision-language model, 3D pose estimation, streaming video, CVPR 2026">
 
-    <title>BioCoach - Visual Intelligence Lab</title>
+    <!-- build:head --><!-- /build -->
 
     <!-- Bulma CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
@@ -28,7 +26,7 @@
     <nav class="navbar" role="navigation" aria-label="main navigation">
         <div class="container">
             <div class="navbar-brand">
-                <a class="navbar-item" href="../../index.html">
+                <a class="navbar-item" href="https://vilab-group.com/">
                     <span>Visual Intelligence Lab @ Drexel</span>
                 </a>
                 <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
@@ -39,9 +37,12 @@
             </div>
             <div id="navMenu" class="navbar-menu">
                 <div class="navbar-end">
-                    <a class="navbar-item" href="../../index.html">
+                    <a class="navbar-item" href="https://vilab-group.com/">
                         <span class="icon"><i class="fas fa-home"></i></span>
                         <span>Home</span>
+                    </a>
+                    <a class="navbar-item" href="https://vilab-group.com/publications/">
+                        <span>Publications</span>
                     </a>
                 </div>
             </div>
@@ -59,7 +60,7 @@
 
                 <!-- Title with Logo -->
                 <div style="display: flex; align-items: center; justify-content: center; gap: 1rem; margin-bottom: 1.5rem;">
-                    <img src="static/images/logo.png" alt="BioCoach Logo" style="width: 120px; height: 120px; border-radius: 14px;">
+                    <img src="static/images/logo.webp" alt="" width="120" height="120" style="width: 120px; height: 120px; border-radius: 14px;">
                     <h1 class="publication-title" style="margin-bottom: 0;">
                         From 3D Pose to Prose: Biomechanics-Grounded<br>Vision-Language Coaching
                     </h1>
@@ -68,19 +69,19 @@
                 <!-- Authors -->
                 <div class="publication-authors">
                     <span class="author-block">
-                        <a href="#">Yuyang Ji</a><sup>1</sup>,
+                        <a href="https://steins45.github.io/">Yuyang Ji</a><sup>1</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Yixuan Shen</a><sup>1</sup>,
+                        <a href="https://www.yixuanshen.com/">Yixuan Shen</a><sup>1</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Shengjie Zhu</a><sup>2</sup>,
+                        <a href="https://shngjz.github.io/">Shengjie Zhu</a><sup>2</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Yu Kong</a><sup>2</sup>,
+                        <a href="https://www.egr.msu.edu/~yukong/">Yu Kong</a><sup>2</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Feng Liu</a><sup>1*</sup>
+                        <a href="https://liufeng2915.github.io/">Feng Liu</a><sup>1*</sup>
                     </span>
                 </div>
 
@@ -97,18 +98,37 @@
 
                 <!-- Links -->
                 <div class="publication-links">
-                    <a class="button is-medium external-link" href="https://arxiv.org/pdf/2603.26938">
+                    <a class="button is-medium external-link" href="https://doi.org/10.1109/cvpr54509.2026.02193">
+                        <span class="icon"><i class="fas fa-book"></i></span>
+                        <span>Publisher</span>
+                    </a>
+                    <a class="button is-medium external-link" href="https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf">
                         <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                        <span>Paper</span>
+                        <span>PDF</span>
                     </a>
                     <a class="button is-medium external-link" href="https://arxiv.org/abs/2603.26938">
                         <span class="icon"><i class="ai ai-arxiv"></i></span>
                         <span>arXiv</span>
                     </a>
-                    <a class="button is-medium external-link" href="https://github.com/VILab-Drexel/Biocoach">
+                    <a class="button is-medium external-link" href="https://github.com/VILab-Drexel/BioCoach">
                         <span class="icon"><i class="fab fa-github"></i></span>
                         <span>Code</span>
                     </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Abstract Section -->
+    <section class="section">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-10">
+                    <h2 class="title is-3 section-title">Abstract</h2>
+                    <div class="abstract-content">
+                        <p><!-- build:abstract --><!-- /build --></p>
+                        <!-- build:related --><!-- /build -->
+                    </div>
                 </div>
             </div>
         </div>
@@ -121,7 +141,7 @@
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">Demo</h2>
                     <div class="demo-video-container">
-                        <video controls autoplay muted loop playsinline>
+                        <video controls muted loop playsinline preload="none" poster="static/images/demo-poster.webp" width="1920" height="1080">
                             <source src="static/videos/demo.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                         </video>
@@ -140,27 +160,11 @@
             <div class="columns is-centered">
                 <div class="column is-10">
                     <div class="has-text-centered">
-                        <img src="static/images/teaser.png" alt="BioCoach Framework Teaser" class="teaser-image">
+                        <a href="static/images/teaser.png"><img src="static/images/teaser.webp" alt="Comparison on a jumping jack video: earlier vision-language models give generic comments, while BioCoach uses 3D skeletal kinematics to give cues with joint angles." class="teaser-image" width="2000" height="620" loading="lazy"></a>
                     </div>
                     <p class="teaser-caption">
                         <strong>BioCoach</strong> bridges biomechanical analysis and multimodal understanding for fitness coaching. Unlike pixel-only VLMs that produce generic advice, BioCoach constructs explicit, interpretable intermediate representations exposing kinematic properties to the language model, enabling phase-aligned, anatomically-specific feedback grounded in biomechanical principles.
                     </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Abstract Section -->
-    <section class="section">
-        <div class="container">
-            <div class="columns is-centered">
-                <div class="column is-10">
-                    <h2 class="title is-3 section-title">Abstract</h2>
-                    <div class="abstract-content">
-                        <p>
-                            We present BioCoach, a biomechanics-grounded vision-language framework for fitness coaching from fitness video. BioCoach fuses visual appearance and 3D skeletal kinematics through a novel three-stage pipeline: an exercise-specific degree-of-freedom selector that focuses analysis on salient joints; a structured biomechanical context that pairs individualized morphometrics with cycle and constraint analysis; and a vision-biomechanics conditioned feedback module that applies cross-attention to generate precise, actionable text. Using parameter-efficient training that freezes the vision and language backbones, BioCoach yields transparent, personalized reasoning rather than pattern matching. To enable learning and fair evaluation, we augment QEVD-fit-coach with biomechanics-oriented feedback to create QEVD-bio-fit-coach, and we introduce a biomechanics-aware LLM judge metric. BioCoach delivers clear gains on QEVD-bio-fit-coach across lexical and judgment metrics while maintaining temporal triggering; on the original QEVD-fit-coach, it improves text quality and correctness with near-parity timing, demonstrating that explicit kinematics and constraints are key to accurate, phase-aware coaching.
-                        </p>
-                    </div>
                 </div>
             </div>
         </div>
@@ -391,17 +395,13 @@
             <div class="columns is-centered">
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">BibTeX</h2>
+                    <!-- build:citation-note --><!-- /build -->
                     <div class="bibtex-block">
                         <button class="copy-button" onclick="copyBibtex()">
                             <span class="icon"><i class="fas fa-copy"></i></span>
                             <span>Copy</span>
                         </button>
-                        <pre id="bibtex-content">@inproceedings{ji2026biocoach,
-  title={From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching},
-  author={Ji, Yuyang and Shen, Yixuan and Zhu, Shengjie and Kong, Yu and Liu, Feng},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-  year={2026}
-}</pre>
+                        <pre id="bibtex-content"><!-- build:bibtex --><!-- /build --></pre>
                     </div>
                 </div>
             </div>
@@ -413,7 +413,7 @@
         <div class="container">
             <div class="content has-text-centered">
                 <p>
-                    &copy; 2026 <a href="../../index.html">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
+                    &copy; 2026 <a href="https://vilab-group.com/">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
                 </p>
             </div>
         </div>
@@ -435,6 +435,15 @@
                 });
             }
         });
+
+        // Load and play the demo only while it is on screen
+        const demo = document.querySelector('.demo-video-container video');
+        if ('IntersectionObserver' in window) {
+            new IntersectionObserver(([entry]) => {
+                if (entry.isIntersecting) demo.play().catch(() => {});
+                else demo.pause();
+            }, { threshold: 0.25 }).observe(demo);
+        }
 
         // Copy BibTeX to clipboard
         function copyBibtex() {

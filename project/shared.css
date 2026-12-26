@@ -1,0 +1,48 @@
+/* Small blocks that tools/build.py adds to every project page. */
+.related-research,
+.citation-note {
+    margin: 1rem 0 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.related-research a,
+.citation-note a {
+    color: #07294d;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.citation-note {
+    margin: 0 0 1rem;
+    color: #555;
+}
+
+.authors a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: rgba(127, 127, 127, 0.5);
+    text-underline-offset: 3px;
+}
+
+/* BIP: house icon on the first link only */
+.nav-links a:not(:first-child)::before {
+    content: none;
+}
+
+/* DrawSim-PD */
+.venue-label {
+    display: inline-block;
+    margin: 0 0 0.75rem;
+    padding: 0.2rem 0.9rem;
+    border-radius: 4px;
+    background: #1e3a5f;
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.release-note {
+    margin: 0.75rem 0 0;
+    font-size: 0.95rem;
+}

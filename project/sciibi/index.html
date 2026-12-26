@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SciIBI: Benchmarking Pedagogical Reasoning in K-12 Classroom Videos">
-    <meta name="keywords" content="multimodal LLM, science instruction, K-12 education, NGSS, benchmark">
 
-    <title>SciIBI - Visual Intelligence Lab</title>
+    <!-- build:head --><!-- /build -->
 
     <!-- Bulma CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
@@ -28,7 +26,7 @@
     <nav class="navbar" role="navigation" aria-label="main navigation">
         <div class="container">
             <div class="navbar-brand">
-                <a class="navbar-item" href="../../index.html">
+                <a class="navbar-item" href="https://vilab-group.com/">
                     <span>Visual Intelligence Lab @ Drexel</span>
                 </a>
                 <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
@@ -39,9 +37,12 @@
             </div>
             <div id="navMenu" class="navbar-menu">
                 <div class="navbar-end">
-                    <a class="navbar-item" href="../../index.html">
+                    <a class="navbar-item" href="https://vilab-group.com/">
                         <span class="icon"><i class="fas fa-home"></i></span>
                         <span>Home</span>
+                    </a>
+                    <a class="navbar-item" href="https://vilab-group.com/publications/">
+                        <span>Publications</span>
                     </a>
                 </div>
             </div>
@@ -52,40 +53,44 @@
     <section class="hero is-light">
         <div class="hero-body">
             <div class="container has-text-centered">
+                <div class="publication-venue" style="margin-bottom: 1rem;">
+                    <span class="tag"><!-- build:status --><!-- /build --></span>
+                </div>
+
                 <!-- Title -->
                 <h1 class="publication-title">
-                    Can Multimodal LLMs "See" Science Instruction?<br>
-                    Benchmarking Pedagogical Reasoning in K-12 Classroom Videos
+                    Can Multimodal LLMs ‘See’ Science Instruction?<br>
+                    Benchmarking Pedagogical Reasoning in K–12 Classroom Videos
                 </h1>
 
                 <!-- Authors -->
                 <div class="publication-authors">
                     <span class="author-block">
-                        <a href="#">Yixuan Shen</a><sup>1*</sup>,
+                        <a href="https://www.yixuanshen.com/">Yixuan Shen</a><sup>1*</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Peng He</a><sup>2*</sup>,
+                        <a href="https://ceshs.wsu.edu/ceshs-directory/wsu-profile/peng.he/">Peng He</a><sup>2*</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Honglu Liu</a><sup>2,3</sup>,
+                        Honglu Liu<sup>2,3</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Jinxuan Fan</a><sup>1</sup>,
+                        Jinxuan Fan<sup>1</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Yuyang Ji</a><sup>1</sup>,
+                        <a href="https://steins45.github.io/">Yuyang Ji</a><sup>1</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Tingting Li</a><sup>2</sup>,
+                        <a href="https://ceshs.wsu.edu/ceshs-directory/wsu-profile/tingting.li1/">Tingting Li</a><sup>2</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Tianlong Chen</a><sup>4</sup>,
+                        <a href="https://tianlong-chen.github.io/">Tianlong Chen</a><sup>4</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Kaidi Xu</a><sup>5</sup>,
+                        <a href="https://kaidixu.com/">Kaidi Xu</a><sup>5</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Feng Liu</a><sup>1+</sup>
+                        <a href="https://liufeng2915.github.io/">Feng Liu</a><sup>1+</sup>
                     </span>
                 </div>
 
@@ -106,42 +111,22 @@
 
                 <!-- Links -->
                 <div class="publication-links">
+                    <a class="button is-medium external-link" href="https://link.springer.com/chapter/10.1007/978-3-032-29755-6_28">
+                        <span class="icon"><i class="fas fa-book"></i></span>
+                        <span>Publisher</span>
+                    </a>
                     <a class="button is-medium external-link" href="https://arxiv.org/pdf/2602.18466">
                         <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                        <span>Paper</span>
+                        <span>arXiv PDF</span>
                     </a>
                     <a class="button is-medium external-link" href="https://arxiv.org/abs/2602.18466">
                         <span class="icon"><i class="ai ai-arxiv"></i></span>
                         <span>arXiv</span>
                     </a>
-                    <a class="button is-medium external-link" href="https://github.com/VILab-Drexel/SciIBI" target="_blank">
+                    <a class="button is-medium external-link" href="https://github.com/VILab-Drexel/SciIBI">
                         <span class="icon"><i class="fab fa-github"></i></span>
                         <span>Code</span>
                     </a>
-                    <a class="button is-medium external-link is-disabled" href="#">
-                        <span class="icon"><i class="fas fa-database"></i></span>
-                        <span>Data</span>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Teaser Section -->
-    <section class="section teaser">
-        <div class="container">
-            <div class="columns is-centered">
-                <div class="column is-10">
-                    <div class="has-text-centered">
-                        <img src="static/images/figure1.png" alt="Visual Context Impact on CIP Classification" class="teaser-image">
-                    </div>
-                    <p class="teaser-caption">
-                        <strong>Figure 1:</strong> The impact of visual context on instructional practice coding.
-                        <em>Left:</em> Text-only models fail to detect student engagement (e.g., raising hands) from the transcript
-                        alone, misclassifying the clip as a lecture (Big Idea). <em>Right:</em> Multimodal models (Vision+Text)
-                        utilize visual cues to correctly identify "Eliciting Student Ideas" (D1), yielding an average accuracy
-                        improvement of 4.8% across evaluated MLLMs.
-                    </p>
                 </div>
             </div>
         </div>
@@ -154,25 +139,29 @@
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">Abstract</h2>
                     <div class="abstract-content">
-                        <p>
-                            K&ndash;12 science classrooms are rich sites of inquiry where students coordinate phenomena, evidence,
-                            and explanatory models through discourse; yet, the multimodal complexity of these interactions has
-                            made automated analysis elusive. Existing benchmarks for classroom discourse focus primarily on
-                            mathematics and rely solely on transcripts, overlooking the visual artifacts and model-based reasoning
-                            emphasized by the Next Generation Science Standards (NGSS). We address this gap with
-                            <strong>SciIBI</strong> (<strong>Sci</strong>ence <strong>I</strong>nquiry-<strong>B</strong>ased
-                            <strong>I</strong>nstruction), the first video benchmark for analyzing science classroom discourse,
-                            featuring 113 NGSS-aligned clips annotated with Core Instructional Practices (CIP) and sophistication
-                            levels. By evaluating eight state-of-the-art LLMs and Multimodal LLMs, we reveal fundamental
-                            limitations: current models struggle to distinguish pedagogically similar practices, suggesting
-                            that CIP coding requires instructional reasoning beyond surface pattern matching. Furthermore,
-                            adding video input yields inconsistent gains across architectures. Crucially, our evidence-based
-                            evaluation reveals that models often succeed through surface shortcuts rather than genuine
-                            pedagogical understanding. These findings establish science classroom discourse as a challenging
-                            frontier for multimodal AI and point toward human-AI collaboration, where models retrieve evidence
-                            to accelerate expert review rather than replace it.
-                        </p>
+                        <p><!-- build:abstract --><!-- /build --></p>
+                        <!-- build:related --><!-- /build -->
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaser Section -->
+    <section class="section teaser">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-10">
+                    <div class="has-text-centered">
+                        <img src="static/images/figure1.png" width="1176" height="506" alt="A classroom clip that text-only models label as a lecture and models with video correctly label as eliciting student ideas." class="teaser-image">
+                    </div>
+                    <p class="teaser-caption">
+                        <strong>Figure 1:</strong> The impact of visual context on instructional practice coding.
+                        <em>Left:</em> Text-only models fail to detect student engagement (e.g., raising hands) from the transcript
+                        alone, misclassifying the clip as a lecture (Big Idea). <em>Right:</em> Multimodal models (Vision+Text)
+                        utilize visual cues to correctly identify "Eliciting Student Ideas" (D1), yielding an average accuracy
+                        improvement of 4.8% across evaluated MLLMs.
+                    </p>
                 </div>
             </div>
         </div>
@@ -368,7 +357,7 @@
                     </div>
 
                     <div class="has-text-centered" style="margin-top: 2rem;">
-                        <img src="static/images/figure2.png" alt="SciIBI benchmark construction" class="benchmark-figure">
+                        <img src="static/images/figure2.png" width="1458" height="527" loading="lazy" alt="SciIBI benchmark construction" class="benchmark-figure">
                         <p class="figure-caption">
                             Figure 2: SciIBI benchmark construction. NGSS-aligned videos are temporally segmented
                             and annotated by consensus. The 113 clips span four CIP categories and binary sophistication
@@ -734,7 +723,7 @@
                         that current LLMs cannot reliably separate <em>what is said</em> from <em>why it is said</em>.
                     </p>
                     <div class="has-text-centered" style="margin-top: 1.5rem;">
-                        <img src="static/images/figure3.png" alt="Failure analysis: confusion matrix and representative errors" class="method-figure">
+                        <img src="static/images/figure3.png" width="3367" height="1204" loading="lazy" alt="Failure analysis: confusion matrix and representative errors" class="method-figure">
                         <p class="figure-caption">
                             Figure 3: Failure analysis of text-only models. (a) Aggregated confusion matrix reveals
                             systematic D3&rarr;BI and D1&rarr;D3 confusions. (b) Representative errors show models
@@ -765,17 +754,13 @@
             <div class="columns is-centered">
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">BibTeX</h2>
+                    <!-- build:citation-note --><!-- /build -->
                     <div class="bibtex-block">
                         <button class="copy-button" onclick="copyBibtex()">
                             <span class="icon"><i class="fas fa-copy"></i></span>
                             <span>Copy</span>
                         </button>
-                        <pre id="bibtex-content">@inproceedings{shen2026sciibi,
-  title={Can Multimodal LLMs "See" Science Instruction? Benchmarking Pedagogical Reasoning in K-12 Classroom Videos},
-  author={Shen, Yixuan and He, Peng and Liu, Honglu and Fan, Jinxuan and Ji, Yuyang and Li, Tingting and Chen, Tianlong and Xu, Kaidi and Liu, Feng},
-  booktitle={International Conference on Artificial Intelligence in Education (AIED)},
-  year={2026}
-}</pre>
+                        <pre id="bibtex-content"><!-- build:bibtex --><!-- /build --></pre>
                     </div>
                 </div>
             </div>
@@ -787,7 +772,7 @@
         <div class="container">
             <div class="content has-text-centered">
                 <p>
-                    &copy; 2026 <a href="../../index.html">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
+                    &copy; 2026 <a href="https://vilab-group.com/">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
                 </p>
             </div>
         </div>

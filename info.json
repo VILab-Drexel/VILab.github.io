@@ -2,24 +2,10 @@
   "lab": {
     "name": "Visual Intelligence Lab @ Drexel",
     "university": "Drexel University",
-    "description": "We are a research group at Drexel University developing visual intelligence for humans and the physical world — spanning 3D humans, motion, and embodied AI; understanding people in real-world video; trustworthy biometrics and digital identity; and generative and multimodal AI, with impact in health, human performance, and education."
+    "description": "Led by Feng Liu at Drexel University, the Visual Intelligence Lab (VILab) studies how AI can learn about people and the physical world from images, video, and interaction. We develop methods for 3D human modeling and measurement, human recognition, generative modeling, and embodied AI, with applications in health, human performance, and education."
   },
   "about": {
-    "mission": "The Visual Intelligence Lab at Drexel University is dedicated to pioneering research in computer vision, machine learning, and artificial intelligence. Our mission is to develop innovative technologies that advance the state-of-the-art in visual understanding and create meaningful societal impact.",
-    "research_areas": [
-      {
-        "title": "Physical 3D Human Digitization",
-        "description": "We develop methods for reconstructing and modeling humans in 3D from images and video, enabling applications in fitness tracking, healthcare, egocentric perception, and humanoid robotics."
-      },
-      {
-        "title": "Generative AI & Deep Learning",
-        "description": "Our research focuses on building controllable and explainable generative models with applications spanning healthcare diagnostics, educational technology, and creative AI systems."
-      },
-      {
-        "title": "AI for Social Good",
-        "description": "We leverage artificial intelligence to address critical challenges in healthcare, education, accessibility, and other human-centered applications that benefit society."
-      }
-    ],
+    "mission": "Led by Feng Liu at Drexel University, the Visual Intelligence Lab (VILab) studies how AI can learn about people and the physical world from images, video, and interaction. We develop methods for 3D human modeling and measurement, human recognition, generative modeling, and embodied AI, with applications in health, human performance, and education.",
     "values": [
       "Innovation through rigorous scientific research",
       "Collaboration across disciplines and institutions",
@@ -27,100 +13,75 @@
       "Ethical AI development with societal impact in mind"
     ]
   },
-  "highlights": [
-    {
-      "title": "Physical Human Intelligence",
-      "description": "3D humans, motion, biomechanics, and embodied AI—modeling how people move and interact with the physical world."
-    },
-    {
-      "title": "Understanding People in Long, Real-World Video",
-      "description": "Identity, activity, and evidence across long, multi-camera footage."
-    },
-    {
-      "title": "Trustworthy Biometrics & Digital Identity",
-      "description": "Recognition, deepfake detection, and synthetic identity in a world of AI-generated media."
-    },
-    {
-      "title": "Generative & Multimodal AI for the Physical World",
-      "description": "3D generation, vision-language models, simulation, and domain generalization."
-    },
-    {
-      "title": "AI for Health & Human Performance",
-      "description": "Interpretable, video-based digital biomarkers for how people move, change over time, and respond to intervention."
-    },
-    {
-      "title": "AI for Education & Scientific Learning",
-      "description": "Multimodal AI that reasons about student thinking, instructional practice, and the evidence educators use."
-    }
-  ],
   "research_directions": [
     {
-      "title": "Physical Human Intelligence",
-      "description": "Modeling, understanding, and generating the human body, motion, and its interaction with the physical world, from images and video.",
+      "title": "3D Human Modeling and Measurement",
+      "description": "We reconstruct human shape and motion from images and video and study how accurately these models capture changes in physical function.",
       "tags": [
-        "3D human",
+        "3D reconstruction",
         "biomechanics",
-        "motion & skill",
-        "embodied AI"
+        "human motion"
       ],
-      "url": "https://liufeng2915.github.io/research/physical-human-intelligence/"
+      "url": "https://liufeng2915.github.io/research/physical-human-intelligence/",
+      "summary": "3D human shape, motion, biomechanics, and the accuracy of video-based measurements."
     },
     {
-      "title": "Understanding People in Long, Real-World Video",
-      "description": "Persistently understanding who a person is, what they do, and how they change across long, multi-camera, real-world video.",
+      "title": "Human Recognition and Digital Identity",
+      "description": "We study how face, body shape, and gait support recognition across cameras and distances, and how to distinguish and protect digital identities.",
       "tags": [
-        "video Re-ID",
-        "temporal reasoning",
-        "aerial-ground",
-        "anomaly discovery"
+        "biometrics",
+        "person re-identification",
+        "synthetic identities",
+        "media forensics"
       ],
-      "url": "https://liufeng2915.github.io/research/person-centric-video/"
+      "url": "https://liufeng2915.github.io/research/biometrics-digital-identity/",
+      "summary": "Face, body, and gait recognition across viewpoints, along with synthetic identities and media authenticity."
     },
     {
-      "title": "Trustworthy Biometrics and Digital Identity",
-      "description": "Creating, recognizing, and protecting human identity in a world increasingly populated by synthetic people, avatars, and AI-generated media.",
-      "tags": [
-        "face / body / gait",
-        "deepfake detection",
-        "synthetic identity",
-        "open-set"
-      ],
-      "url": "https://liufeng2915.github.io/research/biometrics-digital-identity/"
-    },
-    {
-      "title": "Generative and Multimodal AI for the Physical World",
-      "description": "Geometry-consistent, physically plausible, and controllable generation and multimodal reasoning over 3D, video, and language.",
+      "title": "Generative AI for the Physical World",
+      "description": "We develop generative models for 3D structures, from the arrangement of molecules in organic crystals to the geometry of everyday objects.",
       "tags": [
         "3D generation",
-        "VLMs",
-        "simulation",
-        "domain generalization"
+        "crystal structure prediction",
+        "geometric constraints"
       ],
-      "url": "https://liufeng2915.github.io/research/generative-multimodal-ai/"
+      "url": "https://liufeng2915.github.io/research/generative-multimodal-ai/",
+      "summary": "Generative modeling of 3D objects and molecular packing in organic crystals."
+    },
+    {
+      "title": "Multimodal and Embodied AI",
+      "description": "We study how AI systems combine vision, language, and physical knowledge to navigate, plan, and manipulate objects.",
+      "tags": [
+        "multimodal learning",
+        "visual navigation",
+        "robotic manipulation"
+      ],
+      "url": "https://liufeng2915.github.io/research/multimodal-embodied-ai/",
+      "summary": "Vision and language for navigation, planning, and robotic manipulation."
     }
   ],
   "impact_areas": [
     {
       "title": "AI for Health and Human Performance",
-      "description": "Interpretable, video-based digital biomarkers that quantify how a person moves, changes over time, and responds to intervention.",
+      "description": "We study how clinicians and coaches can use video to assess gait, track changes in physical function, and provide feedback on exercise technique.",
       "tags": [
-        "clinical gait",
-        "rehabilitation",
-        "coaching",
-        "remote assessment"
+        "clinical gait analysis",
+        "exercise coaching",
+        "human performance"
       ],
-      "url": "https://liufeng2915.github.io/research/ai-health-human-performance/"
+      "url": "https://liufeng2915.github.io/research/ai-health-human-performance/",
+      "summary": "Video-based gait assessment and exercise feedback grounded in human biomechanics."
     },
     {
       "title": "AI for Education and Scientific Learning",
-      "description": "Multimodal AI that reasons about student thinking, instructional practice, and the evidence educators use to make decisions.",
+      "description": "We study how student drawings and classroom videos can help educators examine scientific reasoning and instructional practice.",
       "tags": [
+        "science drawings",
         "classroom video",
-        "student drawings",
-        "teacher feedback",
-        "pedagogical reasoning"
+        "teacher development"
       ],
-      "url": "https://liufeng2915.github.io/research/ai-education-scientific-learning/"
+      "url": "https://liufeng2915.github.io/research/ai-education-scientific-learning/",
+      "summary": "Student drawings and classroom videos as evidence of scientific reasoning and teaching practice."
     }
   ],
   "keyword_order": [
@@ -161,11 +122,11 @@
     },
     {
       "date": "2026-09-25",
-      "title": "<a href=\"https://arxiv.org/abs/2605.18238\" target=\"_blank\">BIP</a> paper has been accepted at <a href=\"https://neurips.cc/\" target=\"_blank\">NeurIPS 2026</a> Main Track as an Oral presentation (oral rate 112/30709 ≈ 0.36%)! Congratulations to Yuyang!"
+      "title": "<a href=\"https://vilab-group.com/project/bip/\">BIP</a> and <a href=\"https://arxiv.org/abs/2603.26741\">Language-Conditioned World Modeling for Visual Navigation</a> were selected for oral presentations at NeurIPS 2026. <a href=\"https://arxiv.org/abs/2608.10497\">SapiensID 2.0</a> was also accepted. Congratulations to all authors!"
     },
     {
       "date": "2026-07-18",
-      "title": "One paper has been accepted at <a href=\"https://asia.siggraph.org/2026/\" target=\"_blank\">SIGGRAPH Asia 2026</a>! Congratulations to Yixuan and all co-authors!"
+      "title": "<a href=\"https://vilab-group.com/project/myoflame/\">MyoFLAME</a> was accepted at SIGGRAPH Asia 2026. Congratulations to Yixuan and all co-authors!"
     },
     {
       "date": "2026-07-17",
@@ -177,15 +138,15 @@
     },
     {
       "date": "2026-05-08",
-      "title": "Our paper \"BioGait-VLM\" has been provisionally accepted at <a href=\"https://conferences.miccai.org/2026/en/\" target=\"_blank\">MICCAI 2026</a> (Acceptance rate: 9%). Congratulations to Anthony, Yuyang, and all co-authors!"
+      "title": "<a href=\"https://vilab-group.com/project/biogait-vlm/\">BioGait-VLM</a> received provisional acceptance at MICCAI 2026. The <a href=\"https://papers.miccai.org/miccai-2026/0110-Paper1613.html\">final paper</a> is now available."
     },
     {
       "date": "2026-04-27",
-      "title": "Members of the VIL group attended <a href=\"https://cs.nyu.edu/~fouhey/NYCVision2026/\" target=\"_blank\">NYC Computer Vision Day 2026</a> and presented a poster showcasing our latest research."
+      "title": "Members of VILab attended <a href=\"https://cs.nyu.edu/~fouhey/NYCVision2026/\" target=\"_blank\">NYC Computer Vision Day 2026</a> and presented a poster showcasing our latest research."
     },
     {
       "date": "2026-03-23",
-      "title": "Two papers have been accepted at <a href=\"https://www.aied-conference.org/2026\">AIED 2026</a>. Congratulations to Arijit, Yixuan and all co-authors (<strong>2x AIED</strong>)!"
+      "title": "<a href=\"https://vilab-group.com/project/drawsim-pd/\">DrawSim-PD</a> and <a href=\"https://vilab-group.com/project/sciibi/\">SciIBI</a> were accepted at AIED 2026. Congratulations to Arijit, Yixuan, and all co-authors!"
     },
     {
       "date": "2026-03-06",
@@ -193,7 +154,7 @@
     },
     {
       "date": "2026-02-20",
-      "title": "Two papers have been accepted at <a href=\"https://cvpr.thecvf.com/\" target=\"_blank\">CVPR 2026</a>. Congratulations to Yuyang and all co-authors!"
+      "title": "<a href=\"https://vilab-group.com/project/biocoach/\">BioCoach</a> and <a href=\"https://mingbohong.github.io/Bridge/\">Bridge</a> were accepted at CVPR 2026. Congratulations to all co-authors!"
     },
     {
       "date": "2026-02-06",
@@ -240,105 +201,166 @@
         "description": "Computer vision, machine learning, 3D human modeling, computational biomechanics, and biometrics",
         "email": "fl397@drexel.edu",
         "website": "https://liufeng2915.github.io/",
-        "google_scholar": "https://scholar.google.com/citations?user=8Y9iUz0AAAAJ&hl",
+        "google_scholar": "https://scholar.google.com/citations?user=8Y9iUz0AAAAJ",
         "linkedin": "https://www.linkedin.com/in/feng-liu-4b5563187/",
         "image": "assets/faculty/fengliu.jpg"
       }
     ],
     "phd_students": [
       {
-        "name": "Yuyang Ji (Fall 2025 -)",
+        "name": "Yuyang Ji",
         "website": "https://steins45.github.io/",
         "description": "Computer vision, physical 3D human perception and modeling, AI + science",
         "email": "yj428@drexel.edu",
         "image": "assets/students/Yuyang_pic.jpg",
         "school": "Fall 2025 -, Drexel University",
-        "start_quarter": "2025 Fall"
+        "start_quarter": "2025 Fall",
+        "period": "Since Fall 2025"
       },
       {
-        "name": "Yixuan Shen (Spring 2026 -)",
+        "name": "Yixuan Shen",
         "website": "https://www.yixuanshen.com/",
         "description": "Computer vision, physical 3D human perception and modeling, Deepfake detection",
         "image": "assets/students/Yixuan.jpg",
         "school": "Spring 2026 -, Drexel University",
         "email": "ys844@drexel.edu",
-        "start_quarter": "Spring 2026"
+        "start_quarter": "Spring 2026",
+        "period": "Since Spring 2026"
       }
     ],
     "masters_students": [
       {
         "name": "Samuel Pagon",
-        "description": "Deepfake detection (image, audio, and video)"
-      },
+        "description": "Deepfake detection in images, audio, and video",
+        "period": "Since 2025",
+        "school": "Drexel University"
+      }
+    ],
+    "research_interns": [
       {
         "name": "Anthony Chen",
-        "description": "Gait clinic",
-        "school": "WashU"
+        "description": "Clinical gait analysis",
+        "school": "WashU",
+        "period": "Since 2025",
+        "degree": "Master’s student"
       },
       {
         "name": "Pengxiao Han",
-        "description": "4D rigging",
-        "school": "Australian National University"
+        "description": "4D human rigging",
+        "school": "Australian National University",
+        "period": "Since 2025",
+        "degree": "Master’s student"
       },
       {
         "name": "Abhinay Belde",
-        "description": "3D modeling"
+        "description": "3D shoe modeling",
+        "period": "Since 2026",
+        "school": "Purdue University",
+        "degree": "Master’s student"
       },
       {
         "name": "Yi Lu",
-        "description": "Articulated 3D Generation"
+        "description": "Articulated 3D object generation",
+        "school": "Johns Hopkins University",
+        "degree": "Master’s student"
       }
     ],
     "undergraduate_students": [
       {
         "name": "Arijit Chakma",
-        "description": "Controllable Image Generation",
+        "description": "Controllable image generation",
         "email": "ac4393@drexel.edu",
         "school": "Drexel University",
         "image": "assets/students/Ariji.jpg",
         "linkedin": "https://www.linkedin.com/in/arijitchakma/",
-        "website": "https://arijitchakma.com/"
+        "website": "https://arijitchakma.com/",
+        "period": "Since March 2025"
       },
       {
         "name": "Safa Obuz",
         "description": "Egocentric 3D reconstruction",
         "email": "seo52@drexel.edu",
         "school": "Drexel University",
-        "image": "assets/students/Safa_pic.jpg"
+        "image": "assets/students/Safa_pic.jpg",
+        "period": "Since November 2024"
       }
     ],
     "former_members": [
       {
         "name": "Rui Xia",
-        "description": "Fall 2024-Spring 2025"
+        "description": "University of Pennsylvania · Fall 2024 – Spring 2025"
       },
       {
         "name": "Ziang Gu",
-        "description": "Fall 2024-Spring 2025"
+        "description": "Michigan State University · Fall 2024 – Spring 2025"
       },
       {
         "name": "Shengyang Dong",
-        "description": "Fall 2024-Fall 2025"
+        "description": "Drexel University · Fall 2024 – Fall 2025"
       },
       {
         "name": "Behafarin Emam",
-        "description": "MS (Fall 2024-Fall 2025)"
+        "description": "Drexel University · MS (Fall 2024 – Fall 2025)"
       },
       {
         "name": "Channacy Un",
-        "description": "Spring 2025-Fall 2025"
+        "description": "Drexel University · Spring 2025 – Fall 2025"
       },
       {
         "name": "Lucas Hathaway",
-        "description": "Summer 2025"
+        "description": "Princeton University · Summer 2025"
+      },
+      {
+        "name": "Tasmia Rahman",
+        "description": "Drexel University · Summer 2025"
+      },
+      {
+        "name": "Helen Fan",
+        "description": "University of California, Berkeley · Summer 2025"
+      }
+    ],
+    "star_scholars": [
+      {
+        "name": "Giovanni Iervolino",
+        "description": "Summer 2026"
       },
       {
         "name": "Tasmia Rahman",
         "description": "Summer 2025"
+      }
+    ],
+    "research_coops": [
+      {
+        "name": "Henry Nguyen",
+        "description": "Spring 2026"
       },
       {
-        "name": "Helen Fan",
+        "name": "Daniel C. Ting",
+        "description": "Spring 2026"
+      },
+      {
+        "name": "Jiajie Zhang",
+        "description": "Spring 2026"
+      },
+      {
+        "name": "Leo Li",
         "description": "Summer 2025"
+      },
+      {
+        "name": "Arijit Chakma",
+        "description": "Spring 2025"
+      },
+      {
+        "name": "Safa Obuz",
+        "description": "Spring 2025"
+      },
+      {
+        "name": "Channacy Un",
+        "description": "Spring 2025"
+      },
+      {
+        "name": "Kiran U. Shidruk",
+        "description": "Winter 2025"
       }
     ]
   },
@@ -362,7 +384,7 @@
     },
     {
       "title": "Language-Conditioned World Modeling for Visual Navigation",
-      "authors": "Yifei Dong, Fengyi Wu, Yilong Dai, Lingdong Kong, Guangyu Chen, Xu Zhu, Qiyu Hu, Tianyu Wang, Johnalbert Garnica, Feng Liu, Siyu Huang, Qi Dai, Zhi-Qi Cheng",
+      "authors": "Yifei Dong*, Fengyi Wu*, Yilong Dai, Lingdong Kong, Guangyu Chen, Yetong Sha, Qiyu Hu, Feng Liu, Siyu Huang, Qi Dai, Zhi-Qi Cheng",
       "venue": "In Proceedings of Advances in Neural Information Processing Systems (NeurIPS 2026), Oral, accept rate = 112/30709",
       "badge": "NeurIPS Oral",
       "year": 2026,
@@ -375,7 +397,7 @@
         "project": "",
         "pdf": "",
         "arxiv": "https://arxiv.org/abs/2603.26741",
-        "code": "https://github.com/F1y1113/LCVN"
+        "code": "https://github.com/UWMILab/LCVN"
       }
     },
     {
@@ -408,7 +430,8 @@
       ],
       "links": {
         "project": "project/myoflame/",
-        "pdf": "https://dl.acm.org/doi/10.1145/3829340.3842189",
+        "publisher": "https://dl.acm.org/doi/10.1145/3829340.3842189",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2612.18467",
         "code": "https://github.com/VILab-Drexel/MyoFLAME"
       }
@@ -462,7 +485,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11793295",
+        "publisher": "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11793295",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2505.04616",
         "code": ""
       }
@@ -552,6 +576,7 @@
       ],
       "links": {
         "project": "project/biogait-vlm/",
+        "publisher": "https://link.springer.com/chapter/10.1007/978-3-032-38079-1_3",
         "pdf": "",
         "arxiv": "https://arxiv.org/abs/2603.08564",
         "code": ""
@@ -587,13 +612,14 @@
       ],
       "links": {
         "project": "project/drawsim-pd/",
-        "pdf": "https://link.springer.com/chapter/10.1007/978-3-032-29744-0_2",
+        "publisher": "https://link.springer.com/chapter/10.1007/978-3-032-29744-0_2",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2602.01578",
-        "code": "https://github.com/VILab-Drexel/DrawSim-PD"
+        "code": ""
       }
     },
     {
-      "title": "Can Multimodal LLMs \"See\" Science Instruction? Benchmarking Pedagogical Reasoning in K-12 Classroom Videos",
+      "title": "Can Multimodal LLMs ‘See’ Science Instruction? Benchmarking Pedagogical Reasoning in K–12 Classroom Videos",
       "authors": "Yixuan Shen*, Peng He*, Honglu Liu, Jinxuan Fan, Yuyang Ji, Tingting Li, Tianlong Chen, Kaidi Xu, and Feng Liu",
       "venue": "In Proceedings of International Conference on Artificial Intelligence in Education (AIED)",
       "badge": "AIED",
@@ -605,7 +631,8 @@
       ],
       "links": {
         "project": "project/sciibi/",
-        "pdf": "https://link.springer.com/chapter/10.1007/978-3-032-29755-6_28",
+        "publisher": "https://link.springer.com/chapter/10.1007/978-3-032-29755-6_28",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2602.18466",
         "code": "https://github.com/VILab-Drexel/SciIBI"
       }
@@ -642,7 +669,7 @@
         "project": "https://mingbohong.github.io/Bridge/",
         "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hong_Bridge_Basis-Driven_Causal_Inference_Marries_VFMs_for_Domain_Generalization_CVPR_2026_paper.pdf",
         "arxiv": "https://arxiv.org/abs/2604.26820",
-        "code": ""
+        "code": "https://github.com/MingboHong/Domain-Generlization-Bridge"
       }
     },
     {
@@ -744,10 +771,10 @@
         "Aerial-Ground Recognition"
       ],
       "links": {
-        "project": "https://github.com/agvpreid25/AG-VPReID-Net",
+        "project": "",
         "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Nguyen_AG-VPReID_A_Challenging_Large-Scale_Benchmark_for_Aerial-Ground_Video-based_Person_Re-Identification_CVPR_2025_paper.pdf",
         "arxiv": "https://arxiv.org/abs/2503.08121",
-        "code": ""
+        "code": "https://github.com/agvpreid25/AG-VPReID-Net"
       }
     },
     {
@@ -797,7 +824,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://link.springer.com/chapter/10.1007/978-3-031-73033-7_14",
+        "publisher": "https://link.springer.com/chapter/10.1007/978-3-031-73033-7_14",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2407.16133",
         "code": "https://github.com/prevso1088/open-set-biometrics"
       }
@@ -921,14 +949,15 @@
       ],
       "links": {
         "project": "http://cvlab.cse.msu.edu/project-implicit-dense-correspondence.html",
-        "pdf": "https://ieeexplore.ieee.org/document/10004641/",
+        "publisher": "https://ieeexplore.ieee.org/document/10004641/",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2212.14276",
         "code": ""
       }
     },
     {
       "title": "AG-ReID 2023: Aerial-Ground Person Re-identification Challenge Results",
-      "authors": "Kien Nguyen, Clinton Fookes, Sridha Sridharan, Feng Liu, Xiaoming Liu, Arun Ross, Dana Michalski, Huy Nguyen, Debayan Deb, Mahak Kothari, Manisha Saini, Dawei Du, Scott McCloskey, Gabriel Bertocco, Fernanda Andal´o, E. Terrance Boult, Anderson Rocha, Haidong Zhu, Zhaoheng Zheng, Ram Nevatia, Zaigham Randhawa, Sinan Sabri, and Gianfranco Doretto",
+      "authors": "Kien Nguyen, Clinton Fookes, Sridha Sridharan, Feng Liu, Xiaoming Liu, Arun Ross, Dana Michalski, Huy Nguyen, Debayan Deb, Mahak Kothari, Manisha Saini, Dawei Du, Scott McCloskey, Gabriel Bertocco, Fernanda Andaló, E. Terrance Boult, Anderson Rocha, Haidong Zhu, Zhaoheng Zheng, Ram Nevatia, Zaigham Randhawa, Sinan Sabri, and Gianfranco Doretto",
       "venue": "In Proceedings of IEEE International Joint Conference on Biometrics (IJCB)",
       "badge": "IJCB",
       "year": 2023,
@@ -939,7 +968,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://ieeexplore.ieee.org/document/10448780/",
+        "publisher": "https://ieeexplore.ieee.org/document/10448780/",
+        "pdf": "",
         "arxiv": "",
         "code": ""
       }
@@ -1009,7 +1039,8 @@
       ],
       "links": {
         "project": "http://cvlab.cse.msu.edu/project-gaitnet.html",
-        "pdf": "https://ieeexplore.ieee.org/iel7/34/4359286/09154576.pdf",
+        "publisher": "https://ieeexplore.ieee.org/iel7/34/4359286/09154576.pdf",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/1909.03051",
         "code": "https://github.com/ziyuanzhangtony/GaitNet-CVPR2019"
       }
@@ -1026,7 +1057,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://link.springer.com/article/10.1007/s11263-021-01494-4",
+        "publisher": "https://link.springer.com/article/10.1007/s11263-021-01494-4",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/2012.09235",
         "code": "https://github.com/mbahri/smf"
       }
@@ -1078,7 +1110,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://ieeexplore.ieee.org/document/8571265/",
+        "publisher": "https://ieeexplore.ieee.org/document/8571265/",
+        "pdf": "",
         "arxiv": "https://arxiv.org/abs/1708.02734",
         "code": ""
       }
@@ -1102,7 +1135,7 @@
     },
     {
       "title": "On the Detection of Digital Face Manipulation",
-      "authors": "Feng Liu*, Hao Dang*, Joel Stehouwer*, Xiaoming Liu, and Anil K Jain",
+      "authors": "Hao Dang*, Feng Liu*, Joel Stehouwer*, Xiaoming Liu, and Anil K Jain",
       "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "badge": "CVPR",
       "year": 2020,
@@ -1181,7 +1214,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://ieeexplore.ieee.org/document/8272716",
+        "publisher": "https://ieeexplore.ieee.org/document/8272716",
+        "pdf": "",
         "arxiv": "",
         "code": ""
       }
@@ -1198,7 +1232,8 @@
       ],
       "links": {
         "project": "",
-        "pdf": "https://link.springer.com/chapter/10.1007/978-3-319-46454-1_33",
+        "publisher": "https://link.springer.com/chapter/10.1007/978-3-319-46454-1_33",
+        "pdf": "",
         "arxiv": "",
         "code": ""
       }
@@ -1256,7 +1291,7 @@
   "contact": {
     "name": "Dr. Feng Liu",
     "address": {
-      "department": "College of Computing & Informatics",
+      "department": "Department of Computer Science",
       "university": "Drexel University",
       "building": "Room 916",
       "street": "3675 Market Street",

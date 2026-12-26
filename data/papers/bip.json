@@ -1,0 +1,44 @@
+{
+  "slug": "bip",
+  "title": "Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning",
+  "page_title": "BIP: Non-Colliding Biometric Identities | NeurIPS 2026",
+  "description": "Biometric Identity Provisioning (BIP) allocates virtual identities in a shared face-embedding space and renders them as high-resolution portraits with GapGen. NeurIPS 2026 Oral Presentation.",
+  "authors": [
+    {
+      "name": "Yuyang Ji"
+    },
+    {
+      "name": "Yixuan Shen"
+    },
+    {
+      "name": "Anil Jain"
+    },
+    {
+      "name": "Xiaoming Liu"
+    },
+    {
+      "name": "Feng Liu"
+    }
+  ],
+  "cite": "preprint",
+  "status": "Accepted to NeurIPS 2026 (Oral)",
+  "date": "2026-05-18",
+  "arxiv": {
+    "id": "2605.18238",
+    "version": "v2",
+    "date": "2026-05-18"
+  },
+  "code": "https://github.com/VILab-Drexel/BIP",
+  "image": "static/images/portraits-20.webp",
+  "abstract": "Digital entities such as AI agents and humanoid robots increasingly operate alongside real humans, yet their identity infrastructure is based on credentials rather than embodied biometric identity. We introduce Biometric Identity Provisioning (BIP), a new problem and solution framework that addresses: given an enrollment gallery of real human identities, provision virtual identities that are non-colliding with every enrolled identity, maintain sufficient inter-class separability, and are realizable as high-fidelity face images. The key geometric insight is that real face identities occupy a low-dimensional subspace of the embedding hypersphere, leaving no residual subspace for virtual identities. Hence, virtual identities must instead be allocated to unclaimed gaps within the real face manifold itself. BIP is therefore a constrained packing problem: available gaps vastly exceed any foreseeable enrollment scale, and provisioned identities are long-lived and lifecycle-managed, with rare conflicts under continued enrollment resolved by revocation and reassignment. Grounded in this geometry, our repulsion-based allocation is not bounded by any fixed provisioning count; we demonstrate 10M non-colliding virtual identity embeddings against a gallery of 360K real identities. Realizing these embeddings as face images requires a generator that operates outside the training distribution of real face images; we introduce GapGen, a gap-aware generator trained with a curriculum that progressively extends synthesis into non-colliding regions, validated at 1M photorealistic virtual face images. We further construct v-LFW, a virtual counterpart to the LFW face dataset, with protocols for virtual face verification, cross-reality matching, real-vs-virtual detection, and unified recognition and detection.",
+  "abstract_source": "arXiv 2605.18238v2, author manuscript",
+  "bibtex_key": "ji2026noncolliding",
+  "topics": [
+    "biometrics-digital-identity"
+  ],
+  "note": "The citation refers to arXiv version 2.",
+  "sources": [
+    "https://arxiv.org/abs/2605.18238v2"
+  ],
+  "updated": "2026-12-26"
+}
