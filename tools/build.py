@@ -363,7 +363,7 @@ def team(info):
 
     def about(m, key):
         if not (m.get('role') or m.get('affiliations')):
-            school = ', '.join(filter(None, [m.get('degree'), m.get('school')])) if key in ('masters_students', 'research_interns') else ''
+            school = ', '.join(filter(None, [m.get('degree'), m.get('school')])) if key == 'research_interns' else ''
             return esc(' · '.join(filter(None, [m.get('description'), school, m.get('period')])))
         h = f'<div class="member-role">{esc(m["role"])}</div>' if m.get('role') else ''
         for a in m.get('affiliations', []):
@@ -375,7 +375,7 @@ def team(info):
                   f' · <a href="#publication?author={slugify(m["name"])}">Publications in this lab</a></div>')
         return h
 
-    for key, label in (('faculty', 'Faculty'), ('phd_students', 'PhD Students'), ('masters_students', 'Master’s Students'), ('research_interns', 'Research Interns'),
+    for key, label in (('faculty', 'Faculty'), ('phd_students', 'PhD Students'), ('research_interns', 'Research Interns'),
                        ('undergraduate_students', 'Undergraduate Students at Drexel'),
                        ('star_scholars', 'STAR Scholars at Drexel'), ('research_coops', 'Research Co-op Students at Drexel')):
         if t.get(key):
