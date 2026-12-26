@@ -72,7 +72,7 @@ To update the lab information, news, team members, or publications, edit the `in
 
 ### Adding a Paper
 
-**A paper without a page on this site** needs only an entry in `publications` in `info.json`. Copy the title and authors from the paper itself, in the same order. Leave a link empty (`""`) if it does not exist. Use:
+**A paper without a page on this site** needs only an entry in `publications` in `info.json`. Copy the title and authors from the paper itself, in the same order. Leave a link empty (`""`) if it does not exist. Give every paper all the keywords from `keyword_order` that its abstract supports: a face, gait, or person recognition paper is also `Biometrics`, and a 3D face paper is also `3D Human Digitization`. Use:
 
 - `project`: a project page
 - `publisher`: the ACM, Springer, or IEEE page of the paper
