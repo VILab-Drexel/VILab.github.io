@@ -291,7 +291,7 @@
     ],
     "undergraduate_students": [
       {
-        "name": "Ariji Chakma",
+        "name": "Arijit Chakma",
         "description": "Controllable Image Generation",
         "email": "ac4393@drexel.edu",
         "school": "Drexel University",
@@ -770,8 +770,8 @@
     {
       "title": "Securing the Skies: A Comprehensive Survey on Anti-UAV Methods, Benchmarking, and Future Directions",
       "authors": "Yifei Dong, Fengyi Wu, Sanjian Zhang, Guangyu Chen, Yuzhi Hu, Masumi Yano, Jingdong Sun, Siyu Huang, Feng Liu, Qi Dai, and Zhi-Qi Cheng",
-      "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
-      "badge": "CVPR",
+      "venue": "In Proceedings of IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "badge": "CVPRW",
       "year": 2025,
       "type": "published",
       "keywords": [
