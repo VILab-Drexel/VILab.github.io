@@ -228,15 +228,14 @@
         "period": "Since Spring 2026"
       }
     ],
-    "masters_students": [
+    "research_interns": [
       {
         "name": "Samuel Pagon",
         "description": "Deepfake detection in images, audio, and video",
         "period": "Since 2025",
-        "school": "Drexel University"
-      }
-    ],
-    "research_interns": [
+        "school": "Drexel University",
+        "degree": "Master’s student"
+      },
       {
         "name": "Anthony Chen",
         "description": "Clinical gait analysis",
@@ -262,7 +261,8 @@
         "name": "Yi Lu",
         "description": "Articulated 3D object generation",
         "school": "Johns Hopkins University",
-        "degree": "Master’s student"
+        "degree": "Master’s student",
+        "period": "Since 2026"
       }
     ],
     "undergraduate_students": [

@@ -66,7 +66,7 @@ If you find a bug or have a suggestion for improvement:
 
 To update the lab information, news, team members, or publications, edit the `info.json` file:
 
-- **Team Members**: Add to the appropriate section (`faculty`, `phd_students`, `masters_students`, `research_interns`, `undergraduate_students`, `star_scholars`, `research_coops`, `former_members`). Spell names as the student does. Do not merge two entries unless you know they are the same person
+- **Team Members**: Add to the appropriate section (`faculty`, `phd_students`, `research_interns`, `undergraduate_students`, `star_scholars`, `research_coops`, `former_members`). Spell names as the student does. Do not merge two entries unless you know they are the same person
 - **Publications**: Add to the `publications` array (see "Adding a paper" below)
 - **News**: Add to the `news` array (newest first)
 
