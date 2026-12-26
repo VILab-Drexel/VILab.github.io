@@ -1,17 +1,12 @@
 // Load data from info.json
 let siteData = {};
-let isDataLoaded = false;
-let isGoogleMapsLoaded = false;
 
 // Fetch and load data with cache-busting parameter
 fetch('info.json?v=' + new Date().getTime())
     .then(response => response.json())
     .then(data => {
         siteData = data;
-        isDataLoaded = true;
         loadContent();
-        // Try to initialize map if Google Maps is already loaded
-        tryInitMap();
     })
     .catch(error => console.error('Error loading data:', error));
 
@@ -42,6 +37,7 @@ function loadContent() {
 
     // Load contact
     loadContact();
+    loadMap();
 }
 
 function loadLabInfo() {
@@ -158,9 +154,10 @@ function loadNews() {
             const div = document.createElement('div');
             div.className = 'news-item';
 
-            // Format date as "Oct 2025"
+            // Format date as "Oct 2025". "YYYY-MM-DD" parses as UTC midnight, so format
+            // in UTC too; otherwise the 1st of a month shows as the previous month in the US.
             const date = new Date(item.date);
-            const formattedDate = date.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+            const formattedDate = date.toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
             div.innerHTML = `
                 <span class="news-date">${formattedDate}</span>
@@ -789,70 +786,18 @@ function loadContact() {
     }
 }
 
-// Called by Google Maps API when it's ready
-function initMap() {
-    isGoogleMapsLoaded = true;
-    tryInitMap();
-}
-
-// Try to initialize the map only when both data and Google Maps are loaded
-function tryInitMap() {
-    if (!isDataLoaded || !isGoogleMapsLoaded) {
-        return; // Wait for both to be ready
-    }
-
-    if (!siteData.contact || !siteData.contact.map) {
-        return;
-    }
-
+// Embed a Google map of the lab address (keyless embed, no API key or billing).
+function loadMap() {
     const mapElement = document.getElementById('map');
-    if (!mapElement) {
-        return;
-    }
+    if (!mapElement || !siteData.contact || !siteData.contact.map) return;
 
-    const mapData = siteData.contact.map;
-    const location = {
-        lat: mapData.latitude,
-        lng: mapData.longitude
-    };
-
-    const map = new google.maps.Map(mapElement, {
-        zoom: mapData.zoom || 16,
-        center: location,
-        styles: [
-            {
-                featureType: 'poi',
-                elementType: 'labels',
-                stylers: [{ visibility: 'on' }]
-            }
-        ]
+    const { latitude, longitude, zoom } = siteData.contact.map;
+    const params = new URLSearchParams({
+        q: `${latitude},${longitude}`,
+        z: zoom || 16,
+        output: 'embed'
     });
-
-    // Add marker
-    const marker = new google.maps.Marker({
-        position: location,
-        map: map,
-        title: siteData.lab.name || 'Visual Intelligence Lab',
-        animation: google.maps.Animation.DROP
-    });
-
-    // Add info window
-    const infoWindow = new google.maps.InfoWindow({
-        content: `
-            <div style="padding: 10px;">
-                <h3 style="margin: 0 0 10px 0; color: #07294d;">${siteData.lab.name || 'Visual Intelligence Lab'}</h3>
-                <p style="margin: 0; color: #666;">
-                    ${siteData.contact.address.building}<br>
-                    ${siteData.contact.address.street}<br>
-                    ${siteData.contact.address.city}
-                </p>
-            </div>
-        `
-    });
-
-    marker.addListener('click', function() {
-        infoWindow.open(map, marker);
-    });
+    mapElement.src = `https://www.google.com/maps?${params}`;
 }
 
 // Navigation functionality
@@ -914,8 +859,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Handle initial hash on page load
     function handleHashChange() {
-        const raw = window.location.hash.substring(1);
-        if (!raw) return;
+        // No hash means Home (e.g. going back to the bare URL)
+        const raw = window.location.hash.substring(1) || 'home';
 
         // Hash may carry a query, e.g. "publication?author=yuyang-ji"
         const sec = raw.split('?')[0];
@@ -926,7 +871,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         // Add active class to matching section and nav link
         const targetSection = document.getElementById(sec);
-        const targetLink = document.querySelector(`a[href="#${sec}"]`);
+        const targetLink = document.querySelector(`.nav-link[href="#${sec}"]`);
 
         if (targetSection) {
             targetSection.classList.add('active');
