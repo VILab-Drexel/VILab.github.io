@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<style>.gold{stroke:#ffc600}.dot{fill:#ffc600;stroke:none}</style>
+<path d="M4 43h21M7.500 43v-4a7 7 0 0 1 14 0v4"/>
+<path d="M15 31.500 17.500 15M21.500 10.500h10.500" stroke-width="3.4"/>
+<circle cx="18" cy="10.500" r="4"/><circle cx="35.500" cy="10.500" r="4"/>
+<path d="M35.500 14.500v5.500M28.500 31.500v-6.500l7-5 7 5v6.500"/>
+<g class="dot"><circle cx="14.500" cy="38.500" r="2.500"/><circle cx="35.500" cy="33.500" r="4.800"/></g>
+</svg>

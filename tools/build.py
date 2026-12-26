@@ -336,7 +336,8 @@ def news(info):
 
 
 def highlights(info):
-    return '\n'.join(f'<a class="highlight-item" href="{esc(h["url"])}">\n<h3>{esc(h["title"])}</h3>\n'
+    return '\n'.join(f'<a class="highlight-item" href="{esc(h["url"])}">\n<div class="highlight-head"><img src="{esc(h["icon"])}" alt="" width="46" height="46">'
+                     f'<h3>{esc(h["title"])}</h3></div>\n'
                      f'<p>{esc(h["summary"])}</p>\n</a>' for h in info['research_directions'] + info['impact_areas'])
 
 
