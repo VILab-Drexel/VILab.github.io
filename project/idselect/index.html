@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition">
-    <meta name="keywords" content="reinforcement learning, person recognition, video understanding, multi-modal, cost-aware">
 
-    <title>IDSelect - Visual Intelligence Lab</title>
+    <!-- build:head --><!-- /build -->
 
     <!-- Bulma CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
@@ -28,7 +26,7 @@
     <nav class="navbar" role="navigation" aria-label="main navigation">
         <div class="container">
             <div class="navbar-brand">
-                <a class="navbar-item" href="../../index.html">
+                <a class="navbar-item" href="https://vilab-group.com/">
                     <span>Visual Intelligence Lab @ Drexel</span>
                 </a>
                 <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
@@ -39,9 +37,12 @@
             </div>
             <div id="navMenu" class="navbar-menu">
                 <div class="navbar-end">
-                    <a class="navbar-item" href="../../index.html">
+                    <a class="navbar-item" href="https://vilab-group.com/">
                         <span class="icon"><i class="fas fa-home"></i></span>
                         <span>Home</span>
+                    </a>
+                    <a class="navbar-item" href="https://vilab-group.com/publications/">
+                        <span>Publications</span>
                     </a>
                 </div>
             </div>
@@ -52,6 +53,10 @@
     <section class="hero is-light">
         <div class="hero-body">
             <div class="container has-text-centered">
+                <div class="publication-venue" style="margin-bottom: 1rem;">
+                    <span class="tag"><!-- build:status --><!-- /build --></span>
+                </div>
+
                 <!-- Title -->
                 <h1 class="publication-title">
                     IDSelect: An RL-based Cost-Aware Selection Agent<br>
@@ -61,19 +66,19 @@
                 <!-- Authors -->
                 <div class="publication-authors">
                     <span class="author-block">
-                        <a href="#">Yuyang Ji</a><sup>1</sup>,
+                        <a href="https://steins45.github.io/">Yuyang Ji</a><sup>1</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Yixuan Shen</a><sup>1</sup>,
+                        <a href="https://www.yixuanshen.com/">Yixuan Shen</a><sup>1</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Kien Nguyen</a><sup>3</sup>,
+                        <a href="https://research.qut.edu.au/saivt/staff/kien-nguyen-thanh/">Kien Nguyen</a><sup>3</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Lifeng Zhou</a><sup>2</sup>,
+                        <a href="https://lfzhou917.github.io/">Lifeng Zhou</a><sup>2</sup>,
                     </span>
                     <span class="author-block">
-                        <a href="#">Feng Liu</a><sup>1+</sup>
+                        <a href="https://liufeng2915.github.io/">Feng Liu</a><sup>1+</sup>
                     </span>
                 </div>
 
@@ -93,33 +98,16 @@
                 <div class="publication-links">
                     <a class="button is-medium external-link" href="https://arxiv.org/pdf/2602.18990">
                         <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                        <span>Paper</span>
+                        <span>arXiv PDF</span>
                     </a>
                     <a class="button is-medium external-link" href="https://arxiv.org/abs/2602.18990">
                         <span class="icon"><i class="ai ai-arxiv"></i></span>
                         <span>arXiv</span>
                     </a>
-                    <a class="button is-medium external-link" href="https://github.com/VILab-Drexel/IDSelect" target="_blank">
+                    <a class="button is-medium external-link" href="https://github.com/VILab-Drexel/IDSelect">
                         <span class="icon"><i class="fab fa-github"></i></span>
                         <span>Code</span>
                     </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Teaser Section -->
-    <section class="section teaser">
-        <div class="container">
-            <div class="columns is-centered">
-                <div class="column is-10">
-                    <div class="has-text-centered">
-                        <img src="static/images/teaser.png" alt="IDSelect Framework Overview" class="teaser-image">
-                    </div>
-                    <p class="teaser-caption">
-                        <strong>Top:</strong> Traditional multi-modal person recognition methods (e.g., QME) use fixed model combinations for all inputs, while our IDSelect employs an RL-based cost-aware agent to adaptively select complementary models from diverse pools based on input characteristics.
-                        <strong>Bottom:</strong> Accuracy vs. computational cost on CCVID dataset. Our method achieves superior accuracy (95.9%, +1.8%) with 92.4% fewer FLOPs than QME.
-                    </p>
                 </div>
             </div>
         </div>
@@ -132,10 +120,26 @@
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">Abstract</h2>
                     <div class="abstract-content">
-                        <p>
-                            Video-based person recognition achieves robust identification by integrating face, body, and gait. However, current systems waste computational resources by processing all modalities with fixed heavyweight ensembles regardless of input complexity. To address these limitations, we propose IDSelect, a reinforcement learning-based cost-aware selector that chooses one pre-trained model per modality per-sequence to optimize the accuracy-efficiency trade-off. Our key insight is that an input-conditioned selector can discover complementary model choices that surpass fixed ensembles while using substantially fewer resources. IDSelect trains a lightweight agent end-to-end using actor-critic reinforcement learning with budget-aware optimization. The reward balances recognition accuracy with computational cost, while entropy regularization prevents premature convergence. At inference, the policy selects the most probable model per modality and fuses modality-specific similarities for the final score. Extensive experiments on challenging video-based datasets demonstrate IDSelect's superior efficiency: on CCVID, it achieves 95.9% Rank-1 accuracy with 92.4% less computation than strong baselines while improving accuracy by 1.8%; on MEVID, it reduces computation by 41.3% while maintaining competitive performance.
-                        </p>
+                        <p><!-- build:abstract --><!-- /build --></p>
+                        <!-- build:related --><!-- /build -->
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaser Section -->
+    <section class="section teaser">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-10">
+                    <div class="has-text-centered">
+                        <img src="static/images/teaser.png" width="1520" height="1291" alt="Top: a fixed set of face, body, and gait models compared with IDSelect, which picks one model per input. Bottom: accuracy against computation on CCVID." class="teaser-image">
+                    </div>
+                    <p class="teaser-caption">
+                        <strong>Top:</strong> Traditional multi-modal person recognition methods (e.g., QME) use fixed model combinations for all inputs, while our IDSelect employs an RL-based cost-aware agent to adaptively select complementary models from diverse pools based on input characteristics.
+                        <strong>Bottom:</strong> Accuracy vs. computational cost on CCVID dataset. Our method achieves superior accuracy (95.9%, +1.8%) with 92.4% fewer FLOPs than QME.
+                    </p>
                 </div>
             </div>
         </div>
@@ -209,7 +213,7 @@
                     <h2 class="title is-3 section-title">Results</h2>
 
                     <div class="has-text-centered">
-                        <img src="static/images/results.png" alt="Selection Frequency Analysis" class="benchmark-figure">
+                        <img src="static/images/results.png" width="3309" height="1274" loading="lazy" alt="Bar charts of how often IDSelect picks each face, gait, and body model on CCVID." class="benchmark-figure">
                     </div>
                     <p class="figure-caption">Selection frequency of each model across face, gait, and body modalities on the CCVID dataset. IDSelect learns to select complementary models across modalities, demonstrating input-adaptive selection behavior.</p>
                 </div>
@@ -223,17 +227,13 @@
             <div class="columns is-centered">
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">BibTeX</h2>
+                    <!-- build:citation-note --><!-- /build -->
                     <div class="bibtex-block">
                         <button class="copy-button" onclick="copyBibtex()">
                             <span class="icon"><i class="fas fa-copy"></i></span>
                             <span>Copy</span>
                         </button>
-                        <pre id="bibtex-content">@article{ji2026idselect,
-  title={IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition},
-  author={Ji, Yuyang and Shen, Yixuan and Nguyen, Kien and Zhou, Lifeng and Liu, Feng},
-  journal={arXiv preprint},
-  year={2026}
-}</pre>
+                        <pre id="bibtex-content"><!-- build:bibtex --><!-- /build --></pre>
                     </div>
                 </div>
             </div>
@@ -245,7 +245,7 @@
         <div class="container">
             <div class="content has-text-centered">
                 <p>
-                    &copy; 2026 <a href="../../index.html">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
+                    &copy; 2026 <a href="https://vilab-group.com/">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
                 </p>
             </div>
         </div>

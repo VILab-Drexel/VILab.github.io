@@ -3,10 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models. A drop-in biomechanical companion to FLAME.">
-    <meta name="keywords" content="FLAME, facial muscles, inverse physics, 3D face model, facial anatomy, SIGGRAPH Asia 2026">
 
-    <title>MyoFLAME - Visual Intelligence Lab</title>
+    <!-- build:head --><!-- /build -->
 
     <!-- Bulma CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
@@ -28,7 +26,7 @@
     <nav class="navbar" role="navigation" aria-label="main navigation">
         <div class="container">
             <div class="navbar-brand">
-                <a class="navbar-item" href="../../index.html">
+                <a class="navbar-item" href="https://vilab-group.com/">
                     <span>Visual Intelligence Lab @ Drexel</span>
                 </a>
                 <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navMenu">
@@ -39,9 +37,12 @@
             </div>
             <div id="navMenu" class="navbar-menu">
                 <div class="navbar-end">
-                    <a class="navbar-item" href="../../index.html">
+                    <a class="navbar-item" href="https://vilab-group.com/">
                         <span class="icon"><i class="fas fa-home"></i></span>
                         <span>Home</span>
+                    </a>
+                    <a class="navbar-item" href="https://vilab-group.com/publications/">
+                        <span>Publications</span>
                     </a>
                 </div>
             </div>
@@ -61,11 +62,11 @@
                 </h1>
 
                 <div class="publication-authors">
-                    <span class="author-block">Yixuan Shen<sup>1</sup>,</span>
-                    <span class="author-block">Yuyang Ji<sup>1</sup>,</span>
-                    <span class="author-block">Ren Wang<sup>2</sup>,</span>
-                    <span class="author-block">Kaidi Xu<sup>3</sup>,</span>
-                    <span class="author-block">Feng Liu<sup>1*</sup></span>
+                    <span class="author-block"><a href="https://www.yixuanshen.com/">Yixuan Shen</a><sup>1</sup>,</span>
+                    <span class="author-block"><a href="https://steins45.github.io/">Yuyang Ji</a><sup>1</sup>,</span>
+                    <span class="author-block"><a href="https://wangren09.github.io/">Ren Wang</a><sup>2</sup>,</span>
+                    <span class="author-block"><a href="https://kaidixu.com/">Kaidi Xu</a><sup>3</sup>,</span>
+                    <span class="author-block"><a href="https://liufeng2915.github.io/">Feng Liu</a><sup>1*</sup></span>
                 </div>
 
                 <div class="author-notes">
@@ -80,8 +81,12 @@
 
                 <div class="publication-links">
                     <a class="button is-medium external-link" href="https://dl.acm.org/doi/10.1145/3829340.3842189">
+                        <span class="icon"><i class="fas fa-book"></i></span>
+                        <span>Publisher</span>
+                    </a>
+                    <a class="button is-medium external-link" href="paper.pdf">
                         <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                        <span>Paper</span>
+                        <span>PDF</span>
                     </a>
                     <a class="button is-medium external-link" href="https://arxiv.org/abs/2612.18467">
                         <span class="icon"><i class="ai ai-arxiv"></i></span>
@@ -96,22 +101,6 @@
         </div>
     </section>
 
-    <!-- Teaser Section -->
-    <section class="section teaser">
-        <div class="container">
-            <div class="columns is-centered">
-                <div class="column is-10">
-                    <div class="has-text-centered">
-                        <img src="static/images/teaser.png" alt="MyoFLAME: skin, skull and muscle layers of a FLAME-fitted face" class="teaser-image">
-                    </div>
-                    <p class="teaser-caption">
-                        <strong>MyoFLAME</strong> is a drop-in anatomical companion to statistical 3D face models. Given any FLAME-fitted face, it returns a coordinated three-layer anatomical output: a per-identity skull derived from the FLAME identity coefficients, a muscle layer of named muscle activations, and a skin surface aligned with FLAME's own output. Existing FLAME-based workflows run unchanged while gaining an anatomical interpretation of every captured expression.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Abstract Section -->
     <section class="section">
         <div class="container">
@@ -119,10 +108,25 @@
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">Abstract</h2>
                     <div class="abstract-content">
-                        <p>
-                            Parametric 3D face models such as FLAME have become a common interface for monocular face regression, performance capture, facial animation, and avatar systems. While compact and widely adopted, these models describe how the facial surface deforms but not which anatomical structures explain that deformation: a captured smile carries no information about whether it is best explained by Zygomaticus Major or Risorius, or whether its activation pattern is bilaterally symmetric in muscle space. We introduce <strong>MyoFLAME</strong>, a drop-in biomechanical companion to FLAME that adds an anatomical interpretation layer to any FLAME-fitted face while preserving the FLAME interface end-to-end. Given any FLAME (&beta;, &psi;, pose) input, MyoFLAME produces a coordinated three-layer anatomical output: 42 named muscle activation coordinates, the supporting skull mesh, and the matching skin surface, aligned with FLAME's own output. These coordinates are defined by a constrained inverse-physics projection of FLAME-derived surface displacement onto a jaw-conditioned hybrid muscle-response basis rather than by in vivo measurements of physiological muscle effort. Our approach combines a hybrid physical response basis (linear-elastic finite-element responses for bone-to-skin muscles with analytic ring-contraction responses for sphincters, constructed once from a canonical template and precomputed across a calibrated jaw grid) with closed-form linear maps from FLAME identity coefficients to per-subject skull and muscle-attachment geometry, eliminating the need for a learned identity-to-anatomy module. Per-sample inverse-physics optimization is then amortized into a compact residual surrogate, delivering activation-coordinate inference at interactive rates.
-                        </p>
+                        <p><!-- build:abstract --><!-- /build --></p>
+                        <!-- build:related --><!-- /build -->
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teaser Section -->
+    <section class="section teaser">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-10">
+                    <div class="has-text-centered">
+                        <img src="static/images/teaser.webp" width="2000" height="562" alt="MyoFLAME: skin, skull and muscle layers of a FLAME-fitted face" class="teaser-image">
+                    </div>
+                    <p class="teaser-caption">
+                        <strong>MyoFLAME</strong> is a drop-in anatomical companion to statistical 3D face models. Given any FLAME-fitted face, it returns a coordinated three-layer anatomical output: a per-identity skull derived from the FLAME identity coefficients, a muscle layer of named muscle activations, and a skin surface aligned with FLAME's own output. Existing FLAME-based workflows run unchanged while gaining an anatomical interpretation of every captured expression.
+                    </p>
                 </div>
             </div>
         </div>
@@ -150,7 +154,7 @@
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">Method Overview</h2>
                     <div class="has-text-centered">
-                        <img src="static/images/pipeline.png" alt="MyoFLAME pipeline: canonical template, inverse physics, neural surrogate and the unified forward model" class="teaser-image">
+                        <img src="static/images/pipeline.png" width="2400" height="713" loading="lazy" alt="MyoFLAME pipeline: canonical template, inverse physics, neural surrogate and the unified forward model" class="teaser-image">
                     </div>
                     <div class="method-content">
                         <p>
@@ -171,18 +175,13 @@
             <div class="columns is-centered">
                 <div class="column is-10">
                     <h2 class="title is-3 section-title">BibTeX</h2>
+                    <!-- build:citation-note --><!-- /build -->
                     <div class="bibtex-block">
                         <button class="copy-button" onclick="copyBibtex()">
                             <span class="icon"><i class="fas fa-copy"></i></span>
                             <span>Copy</span>
                         </button>
-                        <pre id="bibtex-content">@inproceedings{shen2026myoflame,
-  title = {MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models},
-  author = {Shen, Yixuan and Ji, Yuyang and Wang, Ren and Xu, Kaidi and Liu, Feng},
-  booktitle = {ACM SIGGRAPH Asia Conference on Computer Graphics and Interactive Techniques (SIGGRAPH Asia)},
-  year = {2026},
-  doi = {10.1145/3829340.3842189},
-}</pre>
+                        <pre id="bibtex-content"><!-- build:bibtex --><!-- /build --></pre>
                     </div>
                 </div>
             </div>
@@ -194,7 +193,7 @@
         <div class="container">
             <div class="content has-text-centered">
                 <p>
-                    &copy; 2026 <a href="../../index.html">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
+                    &copy; 2026 <a href="https://vilab-group.com/">Visual Intelligence Lab @ Drexel University</a>. All rights reserved.
                 </p>
                 <p class="is-size-7">
                     MyoFLAME builds on <a href="https://flame.is.tue.mpg.de">FLAME</a> (Li et al., SIGGRAPH Asia 2017), which is subject to its own license.

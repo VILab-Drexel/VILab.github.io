@@ -1,0 +1,70 @@
+{
+  "slug": "biogait-vlm",
+  "title": "BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment",
+  "page_title": "BioGait-VLM: Interpretable Clinical Gait Assessment | MICCAI 2026",
+  "description": "BioGait-VLM combines video, timing, and 3D joint kinematics to classify clinical gait patterns and explain the evidence in words. Abstract, method, and results. MICCAI 2026.",
+  "authors": [
+    {
+      "name": "Erdong Chen",
+      "equal_contribution": true
+    },
+    {
+      "name": "Yuyang Ji",
+      "equal_contribution": true
+    },
+    {
+      "name": "Jacob K. Greenberg"
+    },
+    {
+      "name": "Benjamin Steel"
+    },
+    {
+      "name": "Faraz Arkam"
+    },
+    {
+      "name": "Abigail Lewis"
+    },
+    {
+      "name": "Pranay Singh"
+    },
+    {
+      "name": "Feng Liu",
+      "corresponding": true
+    }
+  ],
+  "cite": "proceedings",
+  "status": "MICCAI 2026",
+  "date": "2026-09-26",
+  "venue": {
+    "type": "conference",
+    "name": "Medical Image Computing and Computer Assisted Intervention – MICCAI 2026",
+    "series": "Lecture Notes in Computer Science",
+    "publisher": "Springer",
+    "isbn": "9783032380791",
+    "pages": [
+      "25",
+      "34"
+    ]
+  },
+  "doi": "10.1007/978-3-032-38079-1_3",
+  "publisher_url": "https://link.springer.com/chapter/10.1007/978-3-032-38079-1_3",
+  "arxiv": {
+    "id": "2603.08564",
+    "version": "v1",
+    "date": "2026-03-09"
+  },
+  "image": "og.jpg",
+  "abstract": "Video-based Clinical Gait Analysis often suffers from poor generalization as models overfit environmental biases instead of capturing pathological motion. To address this, we propose BioGait-VLM, a tri-modal Vision-Language-Biomechanics framework for interpretable clinical gait assessment. Unlike standard video encoders, our architecture incorporates a Temporal Evidence Distillation branch to capture rhythmic dynamics and a Biomechanical Tokenization branch that projects 3D skeleton sequences into language-aligned semantic tokens. This enables the model to explicitly reason about joint mechanics independent of visual shortcuts. To ensure rigorous benchmarking, we augment the public GAVD dataset with a high-fidelity Degenerative Cervical Myelopathy (DCM) cohort to form a unified 8-class taxonomy, establishing a strict subject-disjoint protocol to prevent data leakage. Under this setting, BioGait-VLM achieves state-of-the-art recognition accuracy. Furthermore, a blinded expert study confirms that biomechanical tokens significantly improve clinical plausibility and evidence grounding, offering a path toward transparent, privacy-enhanced gait assessment.",
+  "abstract_source": "arXiv 2603.08564v1, author manuscript",
+  "bibtex_key": "chen2026biogait",
+  "topics": [
+    "ai-health-human-performance",
+    "physical-human-intelligence"
+  ],
+  "note": "The citation refers to the published chapter. The abstract and results on this page come from the arXiv version (v1).",
+  "sources": [
+    "https://api.crossref.org/works/10.1007/978-3-032-38079-1_3",
+    "https://arxiv.org/abs/2603.08564v1"
+  ],
+  "updated": "2026-12-26"
+}

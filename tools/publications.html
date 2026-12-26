@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- build:head --><!-- /build -->
+    <link rel="icon" type="image/png" href="../assets/images/vilab-favicon.png?v=2026-12-22a">
+    <link rel="stylesheet" href="../styles.css">
+    <style>
+        .pub-title a { color: inherit; text-decoration: none; }
+        .pub-title a:hover { text-decoration: underline; }
+        .footer a { color: #ffc600; }
+    </style>
+</head>
+<body>
+    <!-- build:nav --><!-- /build -->
+
+    <main id="publication" class="section active">
+        <div class="container">
+            <h1>Selected Publications</h1>
+            <p class="page-note">Papers by members of the <a href="../">Visual Intelligence Lab</a> at Drexel University. You can also <a href="../#publication">filter them by author or topic</a>.</p>
+            <!-- build:publications --><!-- /build -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; Copyright 2026 <a href="../">Visual Intelligence Lab @ Drexel</a>.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.hamburger').addEventListener('click', function () {
+            this.classList.toggle('active');
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

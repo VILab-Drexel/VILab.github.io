@@ -1,0 +1,22 @@
+{
+  "slug": "SLUG",
+  "title": "TODO exact paper title",
+  "page_title": "TODO short name: plain-language title | VENUE YEAR",
+  "description": "TODO one or two plain sentences, 120 to 200 characters",
+  "authors": [
+    {"name": "TODO First Author", "equal_contribution": true},
+    {"name": "Feng Liu", "corresponding": true}
+  ],
+  "cite": "preprint",
+  "status": "TODO for example: Accepted to CVPR 2027",
+  "date": "TODO first arXiv date, YYYY-MM-DD",
+  "arxiv": {"id": "TODO", "version": "v1", "date": "TODO"},
+  "abstract": "TODO full abstract, word for word from the paper",
+  "abstract_source": "TODO for example: arXiv 2701.01234v1",
+  "bibtex_key": "TODO",
+  "topics": [],
+  "note": "",
+  "sources": ["TODO pages where you confirmed the title, authors, date, and venue"],
+  "image": "og.jpg",
+  "updated": "TODO YYYY-MM-DD"
+}

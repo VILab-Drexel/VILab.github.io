@@ -6,6 +6,9 @@ on:
   push:
     branches: ["main"]
 
+  # Build and check pull requests without deploying them
+  pull_request:
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -18,23 +21,28 @@ permissions:
 # Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
 # However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
   cancel-in-progress: false
 
 jobs:
-  # Build job: checks out the repo and uploads it as the Pages artifact.
+  # Build job: builds _site/ and checks it. A failed check stops the deployment.
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Build site
+        run: python3 tools/build.py
+      - name: Check site
+        run: python3 tools/check.py
       - name: Setup Pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
       - name: Upload artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          path: _site
 
   # Deploy job: runs only after the artifact is fully registered (needs: build).
   # Splitting upload and deploy into separate jobs avoids the intermittent
@@ -42,6 +50,7 @@ jobs:
   # (see actions/deploy-pages#451), which can occur when both run in one job.
   deploy:
     needs: build
+    if: github.event_name != 'pull_request'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

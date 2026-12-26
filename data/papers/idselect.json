@@ -1,0 +1,46 @@
+{
+  "slug": "idselect",
+  "title": "IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition",
+  "page_title": "IDSelect: Cost-Aware Model Selection for Person Recognition | WACV 2027",
+  "description": "IDSelect uses reinforcement learning to choose one face, gait, and body model per video, matching strong ensembles with far less computation. Paper, results, and code. WACV 2027.",
+  "authors": [
+    {
+      "name": "Yuyang Ji"
+    },
+    {
+      "name": "Yixuan Shen"
+    },
+    {
+      "name": "Kien Nguyen"
+    },
+    {
+      "name": "Lifeng Zhou"
+    },
+    {
+      "name": "Feng Liu",
+      "corresponding": true
+    }
+  ],
+  "cite": "preprint",
+  "status": "Accepted to WACV 2027",
+  "date": "2026-02-22",
+  "arxiv": {
+    "id": "2602.18990",
+    "version": "v3",
+    "date": "2026-02-22",
+    "listing_title": "IDSelect: A RL-Based Cost-Aware Selection Agent for Video-based Multi-Modal Person Recognition"
+  },
+  "code": "https://github.com/VILab-Drexel/IDSelect",
+  "image": "og.jpg",
+  "abstract": "Video-based person recognition achieves robust identification by integrating face, body, and gait. However, current systems waste computational resources by processing all modalities with fixed heavyweight ensembles regardless of input complexity. To address these limitations, we propose IDSelect, a reinforcement learning-based cost-aware selector that chooses one pre-trained model per modality per-sequence to optimize the accuracy-efficiency trade-off. Our key insight is that input-conditioned selection discovers complementary model choices that surpass fixed ensembles with fewer resources. IDSelect trains a lightweight agent end-to-end using actor-critic reinforcement learning with budget-aware optimization. The reward balances recognition accuracy with computational cost, while entropy regularization prevents premature convergence. At inference, the policy selects the most probable model per modality and fuses modality-specific similarities for the final score. Extensive experiments on challenging video-based datasets demonstrate IDSelect's superior efficiency: on CCVID, it achieves 95.9% Rank-1 accuracy with 92.4% less computation than strong baselines while improving accuracy by 1.8%; on MEVID, it reduces computation by 41.3% while maintaining comparable Rank-1 accuracy.",
+  "abstract_source": "arXiv 2602.18990v3, author manuscript",
+  "bibtex_key": "ji2026idselect",
+  "topics": [
+    "biometrics-digital-identity"
+  ],
+  "note": "The WACV 2027 proceedings are not out yet, so the citation refers to arXiv version 3, whose PDF carries the title shown here. The arXiv listing still shows an earlier title.",
+  "sources": [
+    "https://arxiv.org/abs/2602.18990v3"
+  ],
+  "updated": "2026-12-26"
+}

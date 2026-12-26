@@ -1,0 +1,73 @@
+{
+  "slug": "sciibi",
+  "title": "Can Multimodal LLMs ‘See’ Science Instruction? Benchmarking Pedagogical Reasoning in K–12 Classroom Videos",
+  "page_title": "SciIBI: Benchmarking Multimodal AI for Science Instruction | AIED 2026",
+  "description": "SciIBI is a video benchmark of 113 NGSS-aligned science classroom clips that tests whether multimodal LLMs can recognize instructional practices. Paper, results, and code. AIED 2026.",
+  "authors": [
+    {
+      "name": "Yixuan Shen",
+      "equal_contribution": true
+    },
+    {
+      "name": "Peng He",
+      "equal_contribution": true
+    },
+    {
+      "name": "Honglu Liu"
+    },
+    {
+      "name": "Jinxuan Fan"
+    },
+    {
+      "name": "Yuyang Ji"
+    },
+    {
+      "name": "Tingting Li"
+    },
+    {
+      "name": "Tianlong Chen"
+    },
+    {
+      "name": "Kaidi Xu"
+    },
+    {
+      "name": "Feng Liu",
+      "corresponding": true
+    }
+  ],
+  "cite": "proceedings",
+  "status": "AIED 2026",
+  "date": "2026-06-25",
+  "venue": {
+    "type": "conference",
+    "name": "Artificial Intelligence in Education",
+    "series": "Lecture Notes in Computer Science",
+    "publisher": "Springer",
+    "pages": [
+      "414",
+      "423"
+    ],
+    "isbn": "9783032297556"
+  },
+  "doi": "10.1007/978-3-032-29755-6_28",
+  "publisher_url": "https://link.springer.com/chapter/10.1007/978-3-032-29755-6_28",
+  "arxiv": {
+    "id": "2602.18466",
+    "version": "v2",
+    "date": "2026-02-08"
+  },
+  "code": "https://github.com/VILab-Drexel/SciIBI",
+  "image": "og.jpg",
+  "abstract": "K–12 science classrooms are rich sites of inquiry where students coordinate phenomena, evidence, and explanatory models through discourse; yet, the multimodal complexity of these interactions has made automated analysis elusive. Existing benchmarks for classroom discourse focus primarily on mathematics and rely solely on transcripts, overlooking the visual artifacts and model-based reasoning emphasized by the Next Generation Science Standards (NGSS). We address this gap with SciIBI, the first video benchmark for analyzing science classroom discourse, featuring 113 NGSS-aligned clips annotated with Core Instructional Practices (CIP) and sophistication levels. By evaluating eight state-of-the-art LLMs and Multimodal LLMs, we reveal fundamental limitations: current models struggle to distinguish pedagogically similar practices, suggesting that CIP coding requires instructional reasoning beyond surface pattern matching. Furthermore, adding video input yields inconsistent gains across architectures. Crucially, our evidence-based evaluation reveals that models often succeed through surface shortcuts rather than genuine pedagogical understanding. These findings establish science classroom discourse as a challenging frontier for multimodal AI and point toward human-AI collaboration, where models retrieve evidence to accelerate expert review rather than replace it.",
+  "abstract_source": "arXiv 2602.18466v2 PDF, author manuscript",
+  "bibtex_key": "shen2026sciibi",
+  "topics": [
+    "ai-education-scientific-learning"
+  ],
+  "note": "The arXiv preprint (v2) has the same title and author list and is longer than the published chapter.",
+  "sources": [
+    "https://api.crossref.org/works/10.1007/978-3-032-29755-6_28",
+    "https://arxiv.org/abs/2602.18466v2"
+  ],
+  "updated": "2026-12-26"
+}

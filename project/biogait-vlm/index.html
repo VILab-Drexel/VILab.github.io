@@ -3,9 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment">
-    <meta name="keywords" content="gait assessment, vision-language model, biomechanics, clinical, interpretable, MICCAI 2026">
-    <title>BioGait-VLM - Visual Intelligence Lab</title>
+    <!-- build:head --><!-- /build -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
@@ -35,8 +33,8 @@
         }
         .authors { font-size: 17px; color: #333; margin-bottom: 6px; }
         .authors .corr { color: #07294d; }
-        .venue { color: #888; font-style: italic; margin-bottom: 10px; }
-        .eq-note { color: #999; font-size: 13px; margin-bottom: 24px; }
+        .venue { color: #666; font-style: italic; margin-bottom: 10px; }
+        .eq-note { color: #666; font-size: 13px; margin-bottom: 24px; }
 
         .action-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
         .btn {
@@ -55,37 +53,40 @@
             display: inline-block; margin-bottom: 16px;
         }
         .abstract { color: #444; }
-        .soon {
-            display: inline-block; color: #07294d; background: #eef2f7;
-            border-radius: 999px; padding: 6px 16px; font-size: 13px; font-weight: 600;
-        }
+        .content p + p { margin-top: 12px; }
+        .content ul { padding-left: 22px; color: #444; }
+        .content li + li { margin-top: 8px; }
+        .authors a { text-decoration: underline; text-decoration-color: #b8c2cf; text-underline-offset: 3px; }
+        .table-wrap { overflow-x: auto; margin: 16px 0; }
+        table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+        caption { text-align: left; color: #555; padding-bottom: 8px; }
+        th, td { padding: 7px 10px; border-bottom: 1px solid #e6e9ee; text-align: right; }
+        th:first-child, td:first-child { text-align: left; font-weight: 500; }
+        thead th { color: #07294d; border-bottom: 2px solid #07294d; }
+        tr.ours td { font-weight: 700; color: #07294d; background: #f4f7fb; }
         .bibtex pre {
             background: #f6f8fa; border: 1px solid #e6e9ee; border-radius: 8px;
             padding: 16px; overflow-x: auto; font-size: 13px; line-height: 1.5; color: #333;
         }
-        footer { border-top: 1px solid #eee; padding: 24px 0; text-align: center; color: #999; font-size: 13px; }
+        footer { border-top: 1px solid #eee; padding: 24px 0; text-align: center; color: #666; font-size: 13px; }
     </style>
 </head>
 <body>
     <nav class="top-bar">
         <div class="top-bar-inner">
-            <a href="https://vilab-group.com/#home">Visual Intelligence Lab @ Drexel</a>
-            <a href="https://vilab-group.com/#publication"><i class="fas fa-arrow-left"></i> Publications</a>
+            <a href="https://vilab-group.com/">Visual Intelligence Lab @ Drexel</a>
+            <a href="https://vilab-group.com/publications/"><i class="fas fa-arrow-left"></i> Publications</a>
         </div>
     </nav>
 
     <header class="hero">
         <div class="container">
-            <h1 class="title">BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h1>
-            <p class="authors">
-                Erdong Chen<sup>*</sup>, Yuyang Ji<sup>*</sup>, Jacob K. Greenberg, Benjamin Steel,
-                Faraz Arkam, Abigail Lewis, Pranay Singh, Feng Liu<sup class="corr">&#9993;</sup>
-            </p>
+            <h1 class="title"><!-- build:title --><!-- /build --></h1>
+            <p class="authors"><!-- build:authors --><!-- /build --></p>
             <p class="eq-note"><sup>*</sup> Equal contribution &nbsp;&nbsp; <span class="corr">&#9993;</span> Corresponding author</p>
-            <p class="venue">MICCAI 2026</p>
+            <p class="venue"><!-- build:status --><!-- /build --></p>
             <div class="action-buttons">
-                <a href="https://arxiv.org/abs/2603.08564" class="btn" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> Paper</a>
-                <a href="https://arxiv.org/abs/2603.08564" class="btn" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> arXiv</a>
+                <!-- build:resources --><!-- /build -->
             </div>
         </div>
     </header>
@@ -94,26 +95,73 @@
         <div class="container">
             <section class="section">
                 <h2 class="section-heading">Abstract</h2>
-                <p class="abstract"><span class="soon">Full abstract, figures, and results coming soon.</span></p>
+                <p class="abstract"><!-- build:abstract --><!-- /build --></p>
+                <!-- build:related --><!-- /build -->
+            </section>
+
+            <section class="section">
+                <h2 class="section-heading">Method</h2>
+                <p>The model reads a gait video in three ways and combines them before it predicts a class and writes a rationale.</p>
+                <ul>
+                    <li><strong>Visual encoding.</strong> A frozen vision encoder extracts appearance features from the frames.</li>
+                    <li><strong>Temporal evidence distillation.</strong> A query-based decoder compresses the frame features into a few descriptors of how the movement changes over time.</li>
+                    <li><strong>Biomechanical tokenization.</strong> 3D joint angles estimated from the video are written as text tokens, so the language model can reason about joint mechanics separately from appearance.</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2 class="section-heading">Benchmark</h2>
+                <p>The benchmark combines the public GAVD dataset with a new clinical cohort of 30 patients with Degenerative Cervical Myelopathy (DCM). It has 1,181 clips in 8 gait classes. No person appears in both the 915 training clips and the 266 test clips.</p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-heading">Results</h2>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Classification on the 8-class benchmark (percent).</caption>
+                        <thead><tr><th scope="col">Method</th><th scope="col">Accuracy</th><th scope="col">Macro F1</th></tr></thead>
+                        <tbody>
+                            <tr><td>SlowFast</td><td>32.2</td><td>31.1</td></tr>
+                            <tr><td>TSN</td><td>37.1</td><td>35.9</td></tr>
+                            <tr><td>Qwen3-VL-2B (zero-shot)</td><td>21.9</td><td>7.8</td></tr>
+                            <tr><td>InternVL3.5-1B (zero-shot)</td><td>32.5</td><td>9.6</td></tr>
+                            <tr><td>BioGait-VLM without temporal branch</td><td>63.8</td><td>42.4</td></tr>
+                            <tr><td>BioGait-VLM without biomechanical branch</td><td>64.3</td><td>43.8</td></tr>
+                            <tr><td>BioGait-VLM without both</td><td>60.0</td><td>44.2</td></tr>
+                            <tr class="ours"><td>BioGait-VLM (full)</td><td>68.1</td><td>52.9</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>The test classes are imbalanced, so F1 on the small classes varies more. Per-class results are in Table 1 of the arXiv version.</p>
+                <div class="table-wrap">
+                    <table>
+                        <caption>Blinded expert ratings of the written rationales (1 to 5, higher is better).</caption>
+                        <thead><tr><th scope="col">Model</th><th scope="col">Grounding</th><th scope="col">Explainability</th><th scope="col">Usefulness</th><th scope="col">Consistency</th></tr></thead>
+                        <tbody>
+                            <tr><td>InternVL3.5-1B (zero-shot)</td><td>2.31</td><td>2.98</td><td>2.46</td><td>3.85</td></tr>
+                            <tr><td>BioGait-VLM without biomechanical branch</td><td>1.98</td><td>2.12</td><td>1.83</td><td>2.13</td></tr>
+                            <tr class="ours"><td>BioGait-VLM (full)</td><td>4.23</td><td>3.98</td><td>3.69</td><td>4.15</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>The experts chose the full model as the best of the three in 36 of 52 cases (69.2%).</p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-heading">Limitations</h2>
+                <p>Joint angles are estimated from a single camera, so depth ambiguity and loose clothing can affect them. The model uses joint angles only, not forces or moments. The DCM cohort is still small.</p>
             </section>
 
             <section class="section bibtex">
                 <h2 class="section-heading">BibTeX</h2>
-                <pre>@inproceedings{biogaitvlm2026,
-  title     = {BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework
-               for Interpretable Clinical Gait Assessment},
-  author    = {Chen, Erdong and Ji, Yuyang and Greenberg, Jacob K. and Steel, Benjamin
-               and Arkam, Faraz and Lewis, Abigail and Singh, Pranay and Liu, Feng},
-  booktitle = {International Conference on Medical Image Computing and
-               Computer Assisted Intervention (MICCAI)},
-  year      = {2026}
-}</pre>
+                <!-- build:citation-note --><!-- /build -->
+                <pre><!-- build:bibtex --><!-- /build --></pre>
             </section>
         </div>
     </main>
 
     <footer>
-        &copy; Visual Intelligence Lab @ Drexel University
+        &copy; <a href="https://vilab-group.com/">Visual Intelligence Lab</a> @ Drexel University
     </footer>
 </body>
 </html>
