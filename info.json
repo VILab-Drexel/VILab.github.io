@@ -244,6 +244,10 @@
   ],
   "news": [
     {
+      "date": "2027-01-01",
+      "title": "Our survey <a href=\"https://vilab-group.com/project/cv4edu/\">Computer Vision for Education in the Era of Multimodal Foundation Models</a> is now on <a href=\"https://arxiv.org/abs/2612.49915\" target=\"_blank\">arXiv</a>. It reviews 308 studies and asks when advances in computer vision lead to better teaching and learning. Congratulations to Yixuan and all co-authors!"
+    },
+    {
       "date": "2026-12-23",
       "title": "<a href=\"https://physhuman.org/\" target=\"_blank\">PhysHuman</a> workshop is returning to CVPR 2027!"
     },
@@ -586,7 +590,7 @@
       "authors": "Yixuan Shen, Peng He, Tianlong Chen, Kaidi Xu, Bodong Chen, Feng Liu",
       "venue": "arXiv preprint",
       "badge": "arXiv",
-      "year": 2026,
+      "year": 2027,
       "type": "preprint",
       "keywords": [
         "Vision-Language Models",
@@ -596,7 +600,8 @@
         "project": "project/cv4edu/",
         "pdf": "",
         "arxiv": "https://arxiv.org/abs/2612.49915",
-        "code": ""
+        "code": "https://github.com/VILab-Drexel/CV4Edu_Survey",
+        "data": "https://doi.org/10.5281/zenodo.25844234"
       }
     },
     {

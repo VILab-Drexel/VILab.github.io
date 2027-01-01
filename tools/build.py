@@ -264,7 +264,8 @@ def venue_text(p):
     return v[:m.start()] + f'({inner})'
 
 
-LINKS = (('project', 'Project'), ('publisher', 'Publisher'), ('pdf', 'PDF'), ('arxiv', 'arXiv'), ('code', 'Code'))
+LINKS = (('project', 'Project'), ('publisher', 'Publisher'), ('pdf', 'PDF'), ('arxiv', 'arXiv'), ('code', 'Code'),
+         ('data', 'Dataset'))
 
 
 def pub_item(p, base, filters):
