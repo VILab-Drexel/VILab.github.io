@@ -582,6 +582,24 @@
       }
     },
     {
+      "title": "Computer Vision for Education in the Era of Multimodal Foundation Models",
+      "authors": "Yixuan Shen, Peng He, Tianlong Chen, Kaidi Xu, Bodong Chen, Feng Liu",
+      "venue": "arXiv preprint",
+      "badge": "arXiv",
+      "year": 2026,
+      "type": "preprint",
+      "keywords": [
+        "Vision-Language Models",
+        "AI for Education"
+      ],
+      "links": {
+        "project": "project/cv4edu/",
+        "pdf": "",
+        "arxiv": "https://arxiv.org/abs/2612.49915",
+        "code": ""
+      }
+    },
+    {
       "title": "What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations",
       "authors": "Samuel Pagon, Yixuan Shen, Vishal Asnani, Feng Liu",
       "venue": "arXiv preprint",

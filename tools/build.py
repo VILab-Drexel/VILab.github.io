@@ -30,7 +30,7 @@ PUBS_DESC = ('Selected publications of the Visual Intelligence Lab at Drexel Uni
 # Not published: build inputs and repository files.
 SKIP = {'.git', '.github', '_site', 'tools', 'data', '.env', '.gitignore', '__pycache__'}
 # Pages under project/ that have no paper record. They stay out of the sitemap.
-NOT_PAPERS = {'cv4edu': 'placeholder without content yet'}
+NOT_PAPERS = {}
 
 esc = lambda s: html.escape(str(s), quote=True)
 plain = lambda s: html.unescape(re.sub(r'<[^>]+>', '', s))
