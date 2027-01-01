@@ -91,16 +91,82 @@
         .map .l3, .key .l3 { background: #7ba6d1; }
         .map .l4, .key .l4 { background: #1f4e80; }
         .map .l4 { color: #fff; }
-        .map td[data-tip]:hover { outline: 2px solid #07294d; }
         .key { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: #555; }
         .key i { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; }
-        #tip { position: fixed; z-index: 9; pointer-events: none; max-width: 280px; background: #07294d; color: #fff; font-size: 13px; line-height: 1.4; padding: 6px 10px; border-radius: 6px; }
         .findings { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin: 18px 0; }
         .findings div { background: #f4f7fb; border-radius: 8px; padding: 18px 20px; }
         .findings strong { display: block; font-size: 26px; line-height: 1.3; color: #07294d; }
         .findings p { font-size: 15px; color: #444; }
         .scope { font-size: 14px; color: #555; }
         .copy { float: right; font: inherit; font-size: 13px; color: #07294d; background: #fff; border: 1px solid #b8c2cf; border-radius: 999px; padding: 4px 14px; cursor: pointer; }
+        .authors { font-size: 19px; line-height: 1.6; }
+        .affil { font-size: 15px; }
+        h3 { font-size: 16px; line-height: 1.4; color: #07294d; }
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 36px; text-align: center; }
+        .stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 4px 12px; }
+        .stats div + div { border-left: 1px solid #dde2e9; }
+        .stats dd { font-size: 40px; line-height: 1.2; font-weight: 700; color: #07294d; }
+        .stats dt { font-size: 14px; line-height: 1.4; color: #555; }
+        .abstract .item { padding-left: 16px; border-left: 3px solid #e3ecf6; }
+        .map td button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+        .map td:has(button) { position: relative; }
+        .map td button::after { content: ''; position: absolute; inset: 0; border-radius: 4px; }
+        .map td button:hover::after { box-shadow: 0 0 0 2px #07294d; }
+        .map td button[aria-pressed="true"]::after { box-shadow: 0 0 0 2px #07294d, inset 0 0 0 3px #ffc600; }
+        .map small { font-size: 13px; font-weight: 400; }
+        .papers { margin-top: 18px; border: 1px solid #dde2e9; border-radius: 8px; padding: 18px 20px; scroll-margin-top: 16px; }
+        .papers-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+        .papers-head h3:focus { outline: none; }
+        .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 12px 0; font-size: 14px; color: #555; }
+        .filters input, .filters select { font: inherit; color: #2b2b2b; background: #fff; padding: 7px 10px; border: 1px solid #b8c2cf; border-radius: 6px; }
+        .filters input { flex: 1 1 200px; min-width: 0; }
+        #papers-list { list-style: none; max-height: 420px; overflow-y: auto; }
+        #papers-list li { padding: 10px 2px; border-top: 1px solid #eceff3; font-size: 15px; line-height: 1.45; }
+        #papers-list small { display: block; font-size: 13px; color: #555; margin-top: 2px; }
+        .more { margin-top: 14px; font-size: 15px; }
+        .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin: 18px 0; }
+        .case { margin: 0; }
+        .case h3 { margin-bottom: 8px; }
+        .case img { aspect-ratio: 5 / 2; object-fit: contain; }
+        .case .src { display: block; font-size: 13px; }
+        .callout { background: #f4f7fb; border-left: 4px solid #ffc600; padding: 16px 20px; margin: 22px 0 16px; color: #444; }
+        .callout > strong { font-size: 20px; color: #07294d; }
+        .charts h3, .sub { margin-bottom: 10px; }
+        .sub { margin-top: 28px; }
+        .stack { display: flex; gap: 2px; height: 34px; margin-bottom: 10px; }
+        .stack span { display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; }
+        .stack span:first-child { border-radius: 4px 0 0 4px; }
+        .stack span:last-child { border-radius: 0 4px 4px 0; }
+        .sup { background: #2a78d6; color: #fff; }
+        .mix { background: #e0a100; color: #111; }
+        .cha { background: #c2453d; color: #fff; }
+        .inc { background: #8a93a0; color: #111; }
+        .bars { font-size: 14px; }
+        .bars th, .bars td { border: 0; padding: 4px 0; text-align: left; font-weight: 500; }
+        .bars th { width: 122px; }
+        .bars td:nth-child(2) { padding: 4px 10px 4px 0; }
+        .bars td:last-child { width: 24px; font-weight: 600; }
+        .bars i { display: block; height: 16px; background: #1f4e80; border-radius: 0 4px 4px 0; }
+        .toggle { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+        .toggle[hidden] { display: none; }
+        .toggle button { font: inherit; font-size: 14px; color: #07294d; background: #fff; border: 1px solid #b8c2cf; border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+        .toggle button[aria-pressed="true"] { background: #07294d; color: #fff; border-color: #07294d; }
+        .agenda > div { border-top: 3px solid #ffc600; padding-top: 12px; color: #444; }
+        .agenda h3 span { color: #656d78; margin-right: 4px; }
+        .agenda > div > p { margin: 6px 0 8px; }
+        .agenda summary { cursor: pointer; color: #07294d; font-size: 14.5px; font-weight: 500; }
+        .agenda details p { font-size: 14.5px; margin-top: 8px; }
+        .links a { border-top: 3px solid #07294d; padding-top: 10px; text-decoration: none; }
+        .links a:hover h3 { text-decoration: underline; }
+        :is(a, button, summary, input, select, [tabindex="0"]):focus-visible { outline: 2px solid #1f6fd0; outline-offset: 2px; }
+        @media (min-width: 1160px) { .wide { margin-left: -70px; margin-right: -70px; } }
+        @media (max-width: 720px) {
+            .grid { grid-template-columns: 1fr; }
+            .stats { grid-template-columns: 1fr 1fr; gap: 20px 0; }
+            .stats div:nth-child(3) { border-left: 0; }
+            .stats dd { font-size: 32px; }
+            .authors { font-size: 17px; }
+        }
         @media (max-width: 720px) {
             .axes, .findings { grid-template-columns: 1fr; }
             .title { font-size: 25px; }
@@ -125,14 +191,23 @@
             <p class="venue"><!-- build:status --><!-- /build --></p>
             <div class="action-buttons">
                 <!-- build:resources --><!-- /build -->
+                <a href="https://github.com/VILab-Drexel/CV4Edu_Survey" class="btn"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                <a href="#citation" class="btn"><i class="fas fa-quote-right" aria-hidden="true"></i> BibTeX</a>
             </div>
         </div>
     </header>
 
     <main class="content">
         <div class="container">
+            <dl class="stats">
+                <div><dt>studies reviewed</dt><dd>308</dd></div>
+                <div><dt>educational contexts</dt><dd>7</dd></div>
+                <div><dt>educational functions</dt><dd>7</dd></div>
+                <div><dt>evaluations mapped</dt><dd>48</dd></div>
+            </dl>
+
             <section class="section">
-                <figure>
+                <figure class="wide">
                     <a href="static/overview.webp"><img src="static/overview.webp" alt="Overview figure. Top: task-specific models, pretrained vision encoders, and multimodal foundation models. Bottom: what perception, interpretation, assessment, and feedback look like for a scientific drawing, a basketball shot, and a lesson recording, with the claim each one makes and the evidence it needs." width="1800" height="1354"></a>
                     <figcaption>As a system moves from observing to giving feedback, it makes a different claim at each step, and each claim needs its own evidence. Select a figure to enlarge it.</figcaption>
                 </figure>
@@ -140,7 +215,13 @@
 
             <section class="section">
                 <h2 class="section-heading">Abstract</h2>
-                <p class="abstract"><!-- build:abstract --><!-- /build --></p>
+                <div class="abstract">
+                    <p>Visual information plays a central role in education, both as a medium of instruction and as a source of evidence about how people learn. Multimodal foundation models (MFMs) bring these roles together, enabling a single system to interpret learners’ work, inform assessment, and guide subsequent instruction. When do advances in computer vision translate into better teaching and learning? Drawing on a structured narrative review of 308 studies, we make three contributions.</p>
+                    <p class="item">(i) We introduce a three-axis taxonomy that organizes research by educational context, visual information, and educational function, revealing shared computational challenges across traditionally distinct research domains.</p>
+                    <p class="item">(ii) We characterize the capability–validity gap between the educational claims suggested by technical performance and those warranted by the available evidence. Comparing model families within each educational function, we identify three recurring challenges in preserving task-relevant visual evidence, applying educational criteria, and aligning generated feedback and materials with learning goals.</p>
+                    <p class="item">(iii) We construct a quantitative evidence map of educational validity and learning outcomes across five educational contexts. Among the evaluations mapped, most assessments of MFM validity relied on expert judgments of generated outputs, whereas most learning comparisons evaluated entire interventions. The specific contribution of vision to learning therefore remains largely unresolved.</p>
+                    <p>Building on these findings, we outline a research agenda for educational vision systems that reason under uncertainty, adapt to learners over time, and remain accountable to educators and learners. Ultimately, we envision computer vision as a means of making the development of human understanding more visible, helping educators refine their instruction and empowering learners to monitor, evaluate, and direct their own learning.</p>
+                </div>
                 <!-- build:related --><!-- /build -->
             </section>
 
@@ -152,35 +233,123 @@
                     <div><h3>Visual information</h3><p>What does the system see or produce? For example, gaze, handwriting, body movement, or a generated diagram.</p></div>
                     <div><h3>Educational function</h3><p>What is the system for? It may observe, interpret, assess, give feedback, work with content, or support institutional decisions.</p></div>
                 </div>
-                <p class="scope" id="map-note">Number of studies by primary context and primary function. Each of the 308 studies is counted once.</p>
+                <p class="scope" id="map-note">Number of studies by primary context and primary function. Each of the 308 studies is counted once. Select a number to list the papers.</p>
                 <div class="table-wrap" tabindex="0" role="region" aria-labelledby="map-note">
                     <table class="map" aria-labelledby="map-note">
                         <thead><tr><th scope="col">Educational context</th><th scope="col">Perception</th><th scope="col">Interpretation</th><th scope="col">Assessment</th><th scope="col">Feedback</th><th scope="col">Content understanding</th><th scope="col">Content generation</th><th scope="col">Governance</th><th scope="col">All</th></tr></thead>
                         <tbody>
-                        <tr><th scope="row">Classroom learning and teaching</th><td class="l4" data-tip="Classroom learning and teaching × Perception: 33 studies">33</td><td class="l4" data-tip="Classroom learning and teaching × Interpretation: 44 studies">44</td><td class="l1" data-tip="Classroom learning and teaching × Assessment: 4 studies">4</td><td class="l1" data-tip="Classroom learning and teaching × Feedback and interaction: 3 studies">3</td><td class="l0" data-tip="Classroom learning and teaching × Content understanding: 0 studies">0</td><td class="l0" data-tip="Classroom learning and teaching × Content generation: 0 studies">0</td><td class="l0" data-tip="Classroom learning and teaching × Institutional decisions and governance: 0 studies">0</td><td class="sum">84</td></tr>
-                        <tr><th scope="row">Student work</th><td class="l1" data-tip="Student work × Perception: 3 studies">3</td><td class="l0" data-tip="Student work × Interpretation: 0 studies">0</td><td class="l4" data-tip="Student work × Assessment: 43 studies">43</td><td class="l1" data-tip="Student work × Feedback and interaction: 4 studies">4</td><td class="l0" data-tip="Student work × Content understanding: 0 studies">0</td><td class="l0" data-tip="Student work × Content generation: 0 studies">0</td><td class="l0" data-tip="Student work × Institutional decisions and governance: 0 studies">0</td><td class="sum">50</td></tr>
-                        <tr><th scope="row">Embodied and procedural skills</th><td class="l2" data-tip="Embodied and procedural skills × Perception: 11 studies">11</td><td class="l1" data-tip="Embodied and procedural skills × Interpretation: 1 study">1</td><td class="l4" data-tip="Embodied and procedural skills × Assessment: 45 studies">45</td><td class="l3" data-tip="Embodied and procedural skills × Feedback and interaction: 21 studies">21</td><td class="l0" data-tip="Embodied and procedural skills × Content understanding: 0 studies">0</td><td class="l0" data-tip="Embodied and procedural skills × Content generation: 0 studies">0</td><td class="l0" data-tip="Embodied and procedural skills × Institutional decisions and governance: 0 studies">0</td><td class="sum">78</td></tr>
-                        <tr><th scope="row">Accessibility and inclusive learning</th><td class="l1" data-tip="Accessibility and inclusive learning × Perception: 4 studies">4</td><td class="l1" data-tip="Accessibility and inclusive learning × Interpretation: 4 studies">4</td><td class="l0" data-tip="Accessibility and inclusive learning × Assessment: 0 studies">0</td><td class="l2" data-tip="Accessibility and inclusive learning × Feedback and interaction: 7 studies">7</td><td class="l0" data-tip="Accessibility and inclusive learning × Content understanding: 0 studies">0</td><td class="l2" data-tip="Accessibility and inclusive learning × Content generation: 6 studies">6</td><td class="l0" data-tip="Accessibility and inclusive learning × Institutional decisions and governance: 0 studies">0</td><td class="sum">21</td></tr>
-                        <tr><th scope="row">Educational content</th><td class="l0" data-tip="Educational content × Perception: 0 studies">0</td><td class="l0" data-tip="Educational content × Interpretation: 0 studies">0</td><td class="l0" data-tip="Educational content × Assessment: 0 studies">0</td><td class="l1" data-tip="Educational content × Feedback and interaction: 3 studies">3</td><td class="l3" data-tip="Educational content × Content understanding: 22 studies">22</td><td class="l3" data-tip="Educational content × Content generation: 24 studies">24</td><td class="l0" data-tip="Educational content × Institutional decisions and governance: 0 studies">0</td><td class="sum">49</td></tr>
-                        <tr><th scope="row">Informal learning</th><td class="l1" data-tip="Informal learning × Perception: 4 studies">4</td><td class="l1" data-tip="Informal learning × Interpretation: 1 study">1</td><td class="l0" data-tip="Informal learning × Assessment: 0 studies">0</td><td class="l1" data-tip="Informal learning × Feedback and interaction: 4 studies">4</td><td class="l0" data-tip="Informal learning × Content understanding: 0 studies">0</td><td class="l1" data-tip="Informal learning × Content generation: 1 study">1</td><td class="l0" data-tip="Informal learning × Institutional decisions and governance: 0 studies">0</td><td class="sum">10</td></tr>
-                        <tr><th scope="row">Administration and governance</th><td class="l0" data-tip="Educational administration, safety, and governance × Perception: 0 studies">0</td><td class="l0" data-tip="Educational administration, safety, and governance × Interpretation: 0 studies">0</td><td class="l0" data-tip="Educational administration, safety, and governance × Assessment: 0 studies">0</td><td class="l0" data-tip="Educational administration, safety, and governance × Feedback and interaction: 0 studies">0</td><td class="l0" data-tip="Educational administration, safety, and governance × Content understanding: 0 studies">0</td><td class="l0" data-tip="Educational administration, safety, and governance × Content generation: 0 studies">0</td><td class="l3" data-tip="Educational administration, safety, and governance × Institutional decisions and governance: 16 studies">16</td><td class="sum">16</td></tr>
+                        <tr><th scope="row">Classroom learning and teaching</th><td class="l4"><button type="button" data-c="0" data-f="0" aria-label="Classroom learning and teaching, Perception: 33 studies">33</button></td><td class="l4"><button type="button" data-c="0" data-f="1" aria-label="Classroom learning and teaching, Interpretation: 44 studies">44</button></td><td class="l1"><button type="button" data-c="0" data-f="2" aria-label="Classroom learning and teaching, Assessment: 4 studies">4</button></td><td class="l1"><button type="button" data-c="0" data-f="3" aria-label="Classroom learning and teaching, Feedback and interaction: 3 studies">3</button></td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="sum"><button type="button" data-c="0" data-f="" aria-label="Classroom learning and teaching: 84 studies">84</button></td></tr>
+                        <tr><th scope="row">Student work</th><td class="l1"><button type="button" data-c="1" data-f="0" aria-label="Student work, Perception: 3 studies">3</button></td><td class="l0">0</td><td class="l4"><button type="button" data-c="1" data-f="2" aria-label="Student work, Assessment: 43 studies">43</button></td><td class="l1"><button type="button" data-c="1" data-f="3" aria-label="Student work, Feedback and interaction: 4 studies">4</button></td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="sum"><button type="button" data-c="1" data-f="" aria-label="Student work: 50 studies">50</button></td></tr>
+                        <tr><th scope="row">Embodied and procedural skills</th><td class="l2"><button type="button" data-c="2" data-f="0" aria-label="Embodied and procedural skills, Perception: 11 studies">11</button></td><td class="l1"><button type="button" data-c="2" data-f="1" aria-label="Embodied and procedural skills, Interpretation: 1 study">1</button></td><td class="l4"><button type="button" data-c="2" data-f="2" aria-label="Embodied and procedural skills, Assessment: 45 studies">45</button></td><td class="l3"><button type="button" data-c="2" data-f="3" aria-label="Embodied and procedural skills, Feedback and interaction: 21 studies">21</button></td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="sum"><button type="button" data-c="2" data-f="" aria-label="Embodied and procedural skills: 78 studies">78</button></td></tr>
+                        <tr><th scope="row">Accessibility and inclusive learning</th><td class="l1"><button type="button" data-c="3" data-f="0" aria-label="Accessibility and inclusive learning, Perception: 4 studies">4</button></td><td class="l1"><button type="button" data-c="3" data-f="1" aria-label="Accessibility and inclusive learning, Interpretation: 4 studies">4</button></td><td class="l0">0</td><td class="l2"><button type="button" data-c="3" data-f="3" aria-label="Accessibility and inclusive learning, Feedback and interaction: 7 studies">7</button></td><td class="l0">0</td><td class="l2"><button type="button" data-c="3" data-f="5" aria-label="Accessibility and inclusive learning, Content generation: 6 studies">6</button></td><td class="l0">0</td><td class="sum"><button type="button" data-c="3" data-f="" aria-label="Accessibility and inclusive learning: 21 studies">21</button></td></tr>
+                        <tr><th scope="row">Educational content</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l1"><button type="button" data-c="4" data-f="3" aria-label="Educational content, Feedback and interaction: 3 studies">3</button></td><td class="l3"><button type="button" data-c="4" data-f="4" aria-label="Educational content, Content understanding: 22 studies">22</button></td><td class="l3"><button type="button" data-c="4" data-f="5" aria-label="Educational content, Content generation: 24 studies">24</button></td><td class="l0">0</td><td class="sum"><button type="button" data-c="4" data-f="" aria-label="Educational content: 49 studies">49</button></td></tr>
+                        <tr><th scope="row">Informal learning</th><td class="l1"><button type="button" data-c="5" data-f="0" aria-label="Informal learning, Perception: 4 studies">4</button></td><td class="l1"><button type="button" data-c="5" data-f="1" aria-label="Informal learning, Interpretation: 1 study">1</button></td><td class="l0">0</td><td class="l1"><button type="button" data-c="5" data-f="3" aria-label="Informal learning, Feedback and interaction: 4 studies">4</button></td><td class="l0">0</td><td class="l1"><button type="button" data-c="5" data-f="5" aria-label="Informal learning, Content generation: 1 study">1</button></td><td class="l0">0</td><td class="sum"><button type="button" data-c="5" data-f="" aria-label="Informal learning: 10 studies">10</button></td></tr>
+                        <tr><th scope="row">Administration and governance</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l3"><button type="button" data-c="6" data-f="6" aria-label="Educational administration, safety, and governance, Institutional decisions and governance: 16 studies">16</button></td><td class="sum"><button type="button" data-c="6" data-f="" aria-label="Educational administration, safety, and governance: 16 studies">16</button></td></tr>
                         </tbody>
-                        <tfoot><tr><th scope="row">All</th><td class="sum">55</td><td class="sum">50</td><td class="sum">92</td><td class="sum">42</td><td class="sum">22</td><td class="sum">31</td><td class="sum">16</td><td class="sum">308</td></tr></tfoot>
+                        <tfoot><tr><th scope="row">All</th><td class="sum"><button type="button" data-c="" data-f="0" aria-label="Perception: 55 studies">55</button></td><td class="sum"><button type="button" data-c="" data-f="1" aria-label="Interpretation: 50 studies">50</button></td><td class="sum"><button type="button" data-c="" data-f="2" aria-label="Assessment: 92 studies">92</button></td><td class="sum"><button type="button" data-c="" data-f="3" aria-label="Feedback and interaction: 42 studies">42</button></td><td class="sum"><button type="button" data-c="" data-f="4" aria-label="Content understanding: 22 studies">22</button></td><td class="sum"><button type="button" data-c="" data-f="5" aria-label="Content generation: 31 studies">31</button></td><td class="sum"><button type="button" data-c="" data-f="6" aria-label="Institutional decisions and governance: 16 studies">16</button></td><td class="sum"><button type="button" data-c="" data-f="" aria-label="All studies: 308 studies">308</button></td></tr></tfoot>
                     </table>
                 </div>
                 <p class="key" aria-hidden="true"><span><i class="l1"></i>1–5 studies</span><span><i class="l2"></i>6–15</span><span><i class="l3"></i>16–30</span><span><i class="l4"></i>31–45</span></p>
+                <div id="papers" class="papers" hidden>
+                    <div class="papers-head"><h3 id="papers-title" tabindex="-1"></h3><button type="button" class="copy" id="papers-close">Close</button></div>
+                    <div class="filters">
+                        <input type="search" id="q" placeholder="Search titles" aria-label="Search titles">
+                        <select id="year" aria-label="Publication year"></select>
+                        <span id="papers-count" role="status"></span>
+                    </div>
+                    <ol id="papers-list" tabindex="0" aria-labelledby="papers-title"></ol>
+                </div>
+                <p class="more"><a href="https://github.com/VILab-Drexel/CV4Edu_Survey">Browse the full reading list on GitHub</a></p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-heading">When Better Performance Is Not Enough</h2>
+                <p class="lead">Four cases from the survey in which a strong result leaves the educational question open.</p>
+                <div class="grid">
+                    <figure class="case">
+                        <h3>Observation</h3>
+                        <a href="static/case-observation.webp"><img src="static/case-observation.webp" alt="Asked how many squares show the cups of red paint, a model answers 9. The erroneous student work shows 12 squares and the correct work shows 9." width="1100" height="470" loading="lazy"></a>
+                        <figcaption><strong>The model describes the expected solution, not the student’s work.</strong> The student drew 12 squares. The model reports 9, which is the answer for correct work on this problem, so the mistake a teacher needs to see is gone. <span class="src">Source: <a href="https://doi.org/10.18653/v1/2026.bea-1.5">Lucy et al., BEA 2026</a></span></figcaption>
+                    </figure>
+                    <figure class="case">
+                        <h3>Assessment</h3>
+                        <a href="static/case-assessment.webp"><img src="static/case-assessment.webp" alt="Two student drawings of particles in room-temperature and hot water. In response A arrows leave the particles and the model label is correct. In response B arrows point to the particles and the model label is incorrect." width="1100" height="462" loading="lazy"></a>
+                        <figcaption><strong>The same scientific idea gets two different scores.</strong> Researchers judged these two drawings equivalent. The model marks one correct and the other, where the arrows are drawn inverted, incorrect. <span class="src">Source: <a href="https://doi.org/10.1002/tea.21773">Zhai et al., JRST 2022</a></span></figcaption>
+                    </figure>
+                    <figure class="case">
+                        <h3>Feedback</h3>
+                        <a href="static/case-feedback.webp"><img src="static/case-feedback.webp" alt="A student asks how to proceed from a handwritten equation. The model response multiplies both sides by minus one and receives a full rubric score of 6 out of 6. The learner’s next step is marked not tested." width="1100" height="474" loading="lazy"></a>
+                        <figcaption><strong>A perfect rubric score does not show that anyone learned.</strong> A model judge gives this reply all six rubric points. Whether the student could take the next step alone was not tested. <span class="src">Source: <a href="https://doi.org/10.18653/v1/2026.acl-long.1068">Yang et al., ACL 2026</a></span></figcaption>
+                    </figure>
+                    <figure class="case">
+                        <h3>Content generation</h3>
+                        <a href="static/case-generation.webp"><img src="static/case-generation.webp" alt="Two generated diagrams of a book, before and after visual refinement, both show the normal force and weight acting on the book. A redrawn third-law pair shows the table pushing on the book and the book pushing on the table." width="1100" height="457" loading="lazy"></a>
+                        <figcaption><strong>A better-looking diagram can keep the same physics error.</strong> Refinement improves the image, but both forces still act on the book. In a true third-law pair, each force acts on a different object. <span class="src">Source: <a href="https://arxiv.org/abs/2604.09691">Kukreja et al., 2026</a></span></figcaption>
+                    </figure>
+                </div>
+                <p class="callout"><strong>29–35%</strong> of incorrect answers from four vision–language models, on selected questions describing erroneous student work, matched the reference answer for <em>correct</em> work on the same problem (<a href="https://doi.org/10.18653/v1/2026.bea-1.5">Lucy et al.</a>).</p>
+                <p class="scope">The cases are illustrations and do not show how often these problems occur. Images are adapted from the cited sources: the first three under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the generated diagrams under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The squares are schematic, the handwriting is redrawn, and the third-law drawing is ours.</p>
             </section>
 
             <section class="section">
                 <h2 class="section-heading">What the Evidence Shows</h2>
-                <p class="lead">A system can score a drawing accurately and still leave open what the score says about the student, or whether the feedback helps. The <strong>capability–validity gap</strong> is the difference between what technical performance suggests and what the evidence supports. To see what has been tested, we mapped 34 evaluations of educational validity and 14 of learning outcomes.</p>
+                <p class="lead">A system can score a drawing accurately and still leave open what the score says about the student, or whether the feedback helps. The <strong>capability–validity gap</strong> is the difference between what technical performance suggests and what the evidence supports. To see what has been tested, we mapped 48 evaluations from 42 studies: 34 of educational validity and 14 of learning outcomes.</p>
                 <div class="findings">
                     <div><strong>9 of 34</strong><p>validity evaluations support the claim they test. Another 12 are mixed, 9 challenge it, and 4 are inconclusive.</p></div>
                     <div><strong>8 of 11</strong><p>validity evaluations of multimodal foundation models rely on expert judgments of generated outputs.</p></div>
                     <div><strong>0 of 14</strong><p>learning evaluations test transfer, meaning whether learners can use what they learned in a new setting.</p></div>
-                    <div><strong>29–35%</strong><p>of wrong answers from four vision–language models, on selected questions about erroneous student work, matched the reference answer for <em>correct</em> work on the same problem.</p></div>
+                    <div><strong>1 experiment</strong><p>was designed to isolate what vision contributed, among the six learning evaluations whose procedures indicate that learners were tested without the system.</p></div>
                 </div>
-                <p class="scope">The map covers five of the seven contexts. Our search was not exhaustive and favored studies likely to report validity or learning evidence, so these counts describe the studies we found, not the whole literature. The last figure comes from a study of DrawEduMath discussed in the survey.</p>
+                <div class="grid charts">
+                    <div>
+                        <h3>Validity findings, 34 evaluations</h3>
+                        <div class="stack" role="img" aria-label="Supporting 9, Mixed 12, Challenging 9, Inconclusive 4"><span class="sup" style="flex:9">9</span><span class="mix" style="flex:12">12</span><span class="cha" style="flex:9">9</span><span class="inc" style="flex:4">4</span></div>
+                        <p class="key"><span><i class="sup"></i>Supporting</span><span><i class="mix"></i>Mixed</span><span><i class="cha"></i>Challenging</span><span><i class="inc"></i>Inconclusive</span></p>
+                    </div>
+                    <div>
+                        <h3>When learning was tested, 14 evaluations</h3>
+                        <table class="bars">
+                            <tr><th scope="row">Immediately</th><td><i style="width:100%"></i></td><td>12</td></tr>
+                            <tr><th scope="row">After a delay</th><td><i style="width:16.7%"></i></td><td>2</td></tr>
+                            <tr><th scope="row">In a new setting</th><td></td><td>0</td></tr>
+                        </table>
+                    </div>
+                </div>
+                <h3 class="sub">Where the evidence is</h3>
+                <div class="toggle" role="group" aria-label="Type of evidence" hidden><button type="button" aria-pressed="true" data-show="validity">Educational validity (34)</button><button type="button" aria-pressed="false" data-show="learning">Learning outcomes (14)</button></div>
+                <div id="validity" class="emap">
+                    <p class="scope" id="validity-note">Evaluations of educational validity, by context and by the function evaluated. Parentheses give the number with mixed or challenging findings. Darker cells hold more evaluations.</p>
+                    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="validity-note">
+                        <table class="map" aria-labelledby="validity-note">
+                            <thead><tr><th scope="col">Educational context</th><th scope="col">Perception</th><th scope="col">Interpretation</th><th scope="col">Assessment</th><th scope="col">Feedback</th><th scope="col">Content understanding</th><th scope="col">Content generation</th><th scope="col">All</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">Classroom learning and teaching</th><td class="l1">2</td><td class="l4">8 <small aria-label="4 mixed or challenging">(4)</small></td><td class="l0">0</td><td class="l1">1</td><td class="l0">0</td><td class="l0">0</td><td class="sum">11 <small aria-label="4 mixed or challenging">(4)</small></td></tr>
+                            <tr><th scope="row">Student work</th><td class="l1">2 <small aria-label="2 mixed or challenging">(2)</small></td><td class="l0">0</td><td class="l3">6 <small aria-label="5 mixed or challenging">(5)</small></td><td class="l1">2 <small aria-label="2 mixed or challenging">(2)</small></td><td class="l0">0</td><td class="l1">1 <small aria-label="1 mixed or challenging">(1)</small></td><td class="sum">11 <small aria-label="10 mixed or challenging">(10)</small></td></tr>
+                            <tr><th scope="row">Embodied and procedural skills</th><td class="l1">1 <small aria-label="1 mixed or challenging">(1)</small></td><td class="l0">0</td><td class="l2">3 <small aria-label="1 mixed or challenging">(1)</small></td><td class="l1">1</td><td class="l0">0</td><td class="l0">0</td><td class="sum">5 <small aria-label="2 mixed or challenging">(2)</small></td></tr>
+                            <tr><th scope="row">Accessibility and inclusive learning</th><td class="l1">1 <small aria-label="1 mixed or challenging">(1)</small></td><td class="l0">0</td><td class="l1">1 <small aria-label="1 mixed or challenging">(1)</small></td><td class="l0">0</td><td class="l0">0</td><td class="l2">3 <small aria-label="3 mixed or challenging">(3)</small></td><td class="sum">5 <small aria-label="5 mixed or challenging">(5)</small></td></tr>
+                            <tr><th scope="row">Educational content</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l1">2</td><td class="sum">2</td></tr>
+                            </tbody>
+                            <tfoot><tr><th scope="row">All</th><td class="sum">6 <small aria-label="4 mixed or challenging">(4)</small></td><td class="sum">8 <small aria-label="4 mixed or challenging">(4)</small></td><td class="sum">10 <small aria-label="7 mixed or challenging">(7)</small></td><td class="sum">4 <small aria-label="2 mixed or challenging">(2)</small></td><td class="sum">0</td><td class="sum">6 <small aria-label="4 mixed or challenging">(4)</small></td><td class="sum">34 <small aria-label="21 mixed or challenging">(21)</small></td></tr></tfoot>
+                        </table>
+                    </div>
+                </div>
+                <div id="learning" class="emap">
+                    <p class="scope" id="learning-note">Evaluations of learning outcomes. Parentheses give the number where it is unclear whether learners had the system’s help during the test. Darker cells hold more evaluations.</p>
+                    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="learning-note">
+                        <table class="map" aria-labelledby="learning-note">
+                            <thead><tr><th scope="col">Educational context</th><th scope="col">Perception</th><th scope="col">Interpretation</th><th scope="col">Assessment</th><th scope="col">Feedback</th><th scope="col">Content understanding</th><th scope="col">Content generation</th><th scope="col">All</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">Classroom learning and teaching</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l1">2</td><td class="l0">0</td><td class="l0">0</td><td class="sum">2</td></tr>
+                            <tr><th scope="row">Student work</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="sum">0</td></tr>
+                            <tr><th scope="row">Embodied and procedural skills</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l3">5 <small aria-label="3 unclear">(3)</small></td><td class="l0">0</td><td class="l0">0</td><td class="sum">5 <small aria-label="3 unclear">(3)</small></td></tr>
+                            <tr><th scope="row">Accessibility and inclusive learning</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l2">3 <small aria-label="1 unclear">(1)</small></td><td class="l0">0</td><td class="l0">0</td><td class="sum">3 <small aria-label="1 unclear">(1)</small></td></tr>
+                            <tr><th scope="row">Educational content</th><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l0">0</td><td class="l2">4 <small aria-label="4 unclear">(4)</small></td><td class="sum">4 <small aria-label="4 unclear">(4)</small></td></tr>
+                            </tbody>
+                            <tfoot><tr><th scope="row">All</th><td class="sum">0</td><td class="sum">0</td><td class="sum">0</td><td class="sum">10 <small aria-label="4 unclear">(4)</small></td><td class="sum">0</td><td class="sum">4 <small aria-label="4 unclear">(4)</small></td><td class="sum">14 <small aria-label="8 unclear">(8)</small></td></tr></tfoot>
+                        </table>
+                    </div>
+                </div>
+                <p class="scope">The map covers five of the seven contexts. Our search was not exhaustive and favored studies likely to report validity or learning evidence, so these counts describe the studies we found, not the whole literature. Appendix D of the paper lists every evaluation.</p>
             </section>
 
             <section class="section">
@@ -193,17 +362,60 @@
             </section>
 
             <section class="section">
-                <h2 class="section-heading">Where to Go Next</h2>
-                <ul>
-                    <li><strong>Evidence-grounded reasoning.</strong> Which observations separate competing explanations of the same visible error?</li>
-                    <li><strong>Valid, calibrated, and selective assessment.</strong> Does the grader apply the rubric, and which errors can human review prevent?</li>
-                    <li><strong>Closed-loop and longitudinal agents.</strong> When should a tutor offer help, and who decides whether to use it?</li>
-                    <li><strong>Controllable and equitable systems.</strong> Whose criteria does the system satisfy, and how does its output affect decisions?</li>
-                </ul>
+                <h2 class="section-heading">Research Agenda</h2>
+                <div class="grid agenda">
+                    <div>
+                        <h3><span>01</span> Evidence-grounded educational reasoning</h3>
+                        <p>A student’s arrow points the wrong way. Is it a misconception, a different convention, or a slip?</p>
+                        <details><summary>Gap, experiment, and measures</summary>
+                            <p><strong>Gap.</strong> Models sometimes describe the expected solution in place of the student’s work. None of the validity evaluations we mapped for foundation models used an independent educational measure to check what a reading says about the learner.</p>
+                            <p><strong>Proposed experiment.</strong> Keep the drawing and the question fixed, and vary the task context to favor opposite answers. Then correct the misread relations and see whether the judgment changes.</p>
+                            <p><strong>Measures.</strong> Recognition error, agreement with an independent criterion, and the cost of asking for another observation.</p>
+                        </details>
+                    </div>
+                    <div>
+                        <h3><span>02</span> Valid, calibrated, and selective assessment</h3>
+                        <p>Does the grader apply the rubric, and when should it hand the decision to an educator?</p>
+                        <details><summary>Gap, experiment, and measures</summary>
+                            <p><strong>Gap.</strong> Scores can shift with how an answer is presented. Automation rates can also mislead: in one course, 74% of homework parts qualified for automatic grading, but only 9 of 31 complete submissions did.</p>
+                            <p><strong>Proposed experiment.</strong> Edit one feature at a time, such as the direction of an arrow or the legibility of a label, and check that only the relevant score moves. Compare referral policies given the same reviewer time.</p>
+                            <p><strong>Measures.</strong> Sensitivity, stability, and calibration, plus final errors and delays for each group of learners.</p>
+                        </details>
+                    </div>
+                    <div>
+                        <h3><span>03</span> Closed-loop and longitudinal agents</h3>
+                        <p>When should a tutor step in, and can the learner succeed once the help ends?</p>
+                        <details><summary>Gap, experiment, and measures</summary>
+                            <p><strong>Gap.</strong> Only one mapped experiment with indications of unassisted testing was designed to isolate vision, and it concerned the timing of gaze-based prompts. No mapped evaluation tested transfer.</p>
+                            <p><strong>Proposed experiment.</strong> Randomize when the same prompts appear: adapted to this learner with vision, adapted without vision, or copied from another learner’s schedule.</p>
+                            <p><strong>Measures.</strong> Offers, requests, and uptake of help, then retention and transfer without hints.</p>
+                        </details>
+                    </div>
+                    <div>
+                        <h3><span>04</span> Controllable and equitable systems</h3>
+                        <p>Whose criteria does a system satisfy, and can teachers and learners check and contest its output?</p>
+                        <details><summary>Gap, experiment, and measures</summary>
+                            <p><strong>Gap.</strong> In one study of diagram descriptions, sighted educators and blind or low-vision educators ranked the same two models in opposite orders.</p>
+                            <p><strong>Proposed experiment.</strong> Recover the relations in a generated diagram and compare them with an educator’s specification. In proctoring, randomize whether reviewers see the system’s markers.</p>
+                            <p><strong>Measures.</strong> Missing and spurious relations, how much a series of hints gives away, and ratings by criterion and audience.</p>
+                        </details>
+                    </div>
+                </div>
             </section>
 
-            <section class="section bibtex">
-                <button class="copy" type="button" hidden>Copy</button>
+            <section class="section">
+                <h2 class="section-heading">Explore CV4Edu</h2>
+                <p class="lead">The reading list behind the survey is on GitHub. It starts from the 308 reviewed studies and will grow beyond them. Suggestions for papers we missed are welcome.</p>
+                <div class="axes links">
+                    <a href="https://github.com/VILab-Drexel/CV4Edu_Survey#paper-map"><h3>Research papers</h3><p>Browse by educational context or by function.</p></a>
+                    <a href="https://github.com/VILab-Drexel/CV4Edu_Survey#reading-paths"><h3>Reading paths</h3><p>Short sequences of papers for getting into a topic.</p></a>
+                    <a href="https://github.com/VILab-Drexel/CV4Edu_Survey#datasets-and-benchmarks"><h3>Datasets and benchmarks</h3><p>Starting points, each with a question to ask of it.</p></a>
+                </div>
+                <p><a href="https://github.com/VILab-Drexel/CV4Edu_Survey" class="btn"><i class="fab fa-github" aria-hidden="true"></i> Explore on GitHub</a></p>
+            </section>
+
+            <section class="section bibtex" id="citation">
+                <button class="copy" id="copy" type="button" hidden>Copy</button>
                 <h2 class="section-heading">BibTeX</h2>
                 <!-- build:citation-note --><!-- /build -->
                 <pre><!-- build:bibtex --><!-- /build --></pre>
@@ -214,26 +426,72 @@
     <footer>
         &copy; <a href="https://vilab-group.com/">Visual Intelligence Lab</a> @ Drexel University
     </footer>
-    <div id="tip" role="status" hidden></div>
     <script>
-        const tip = document.getElementById('tip');
-        document.querySelectorAll('.map [data-tip]').forEach(cell => {
-            cell.addEventListener('pointerenter', () => {
-                const r = cell.getBoundingClientRect();
-                tip.textContent = cell.dataset.tip;
-                tip.hidden = false;
-                tip.style.left = Math.max(8, Math.min(r.left, innerWidth - tip.offsetWidth - 8)) + 'px';
-                tip.style.top = r.top - tip.offsetHeight - 6 + 'px';
-            });
-            cell.addEventListener('pointerleave', () => { tip.hidden = true; });
+        const $ = id => document.getElementById(id);
+
+        // Paper list for a cell, row, or column of the study map
+        const cells = [...document.querySelectorAll('.map button[data-c]')];
+        let data, chosen = [];
+        const row = ([title, year, url, c, f], showC, showF) => {
+            const li = document.createElement('li'), a = document.createElement('a'), small = document.createElement('small');
+            a.href = url;
+            a.textContent = title;
+            small.textContent = [year, showC && data.contexts[c], showF && data.functions[f]].filter(Boolean).join(' · ');
+            li.append(a, small);
+            return li;
+        };
+        const draw = () => {
+            const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+            const found = chosen.filter(p => (!$('year').value || p[1] == $('year').value) && words.every(w => p[0].toLowerCase().includes(w)));
+            const on = cells.find(b => b.getAttribute('aria-pressed') === 'true').dataset;
+            $('papers-list').replaceChildren(...found.map(p => row(p, on.c === '', on.f === '')));
+            $('papers-list').scrollTop = 0;
+            $('papers-count').textContent = found.length === chosen.length ? `${found.length} papers` : `${found.length} of ${chosen.length} papers`;
+        };
+        const open = async cell => {
+            try {
+                data ??= await fetch('static/papers.json').then(r => { if (!r.ok) throw r; return r.json(); });
+            } catch {
+                $('papers-title').textContent = 'The paper list could not be loaded. Please try again.';
+                $('papers').hidden = false;
+                return;
+            }
+            cells.forEach(b => b.setAttribute('aria-pressed', b === cell));
+            const { c, f } = cell.dataset;
+            chosen = data.papers.filter(p => (c === '' || p[3] == c) && (f === '' || p[4] == f));
+            $('papers-title').textContent = [c && data.contexts[c], f && data.functions[f]].filter(Boolean).join(' × ') || 'All studies';
+            $('q').value = '';
+            $('year').replaceChildren(new Option('All years', ''), ...[...new Set(chosen.map(p => p[1]))].map(y => new Option(y, y)));
+            draw();
+            $('papers').hidden = false;
+            $('papers-title').focus({ preventScroll: true });
+            $('papers').scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        };
+        cells.forEach(b => b.addEventListener('click', () => open(b)));
+        $('q').addEventListener('input', draw);
+        $('year').addEventListener('change', draw);
+        $('papers-close').addEventListener('click', () => {
+            const cell = cells.find(b => b.getAttribute('aria-pressed') === 'true');
+            cells.forEach(b => b.setAttribute('aria-pressed', false));
+            $('papers').hidden = true;
+            cell?.focus();
         });
-        addEventListener('scroll', () => { tip.hidden = true; }, true);
-        const copy = document.querySelector('.copy');
-        copy.hidden = !navigator.clipboard;
-        copy.addEventListener('click', async () => {
+
+        // Evidence map: one table at a time. Without JavaScript both are shown.
+        const tabs = [...document.querySelectorAll('.toggle button')];
+        const show = name => tabs.forEach(t => {
+            t.setAttribute('aria-pressed', t.dataset.show === name);
+            $(t.dataset.show).hidden = t.dataset.show !== name;
+        });
+        tabs.forEach(t => t.addEventListener('click', () => show(t.dataset.show)));
+        document.querySelector('.toggle').hidden = false;
+        show('validity');
+
+        $('copy').hidden = !navigator.clipboard;
+        $('copy').addEventListener('click', async () => {
             await navigator.clipboard.writeText(document.querySelector('.bibtex pre').textContent);
-            copy.textContent = 'Copied';
-            setTimeout(() => { copy.textContent = 'Copy'; }, 2000);
+            $('copy').textContent = 'Copied';
+            setTimeout(() => { $('copy').textContent = 'Copy'; }, 2000);
         });
     </script>
 </body>
