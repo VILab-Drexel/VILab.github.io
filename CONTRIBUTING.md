@@ -79,6 +79,7 @@ To update the lab information, news, team members, or publications, edit the `in
 - `pdf`: a PDF file that anyone can open
 - `arxiv`: the arXiv abstract page
 - `code`: a public code repository
+- `data`: a dataset page or DOI
 
 **A paper with a page on this site** also needs a record:
 
