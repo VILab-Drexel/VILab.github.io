@@ -68,8 +68,10 @@
         }
         footer { border-top: 1px solid #eee; padding: 24px 0; text-align: center; color: #666; font-size: 13px; }
         .container { max-width: 980px; }
-        .affil { color: #555; font-size: 14px; margin-bottom: 20px; }
-        .affil span { display: inline-block; margin: 0 8px; }
+        .affil { list-style: none; color: #555; font-size: 15px; line-height: 1.45; margin: 10px 0 20px; }
+        .affil li + li { margin-top: 3px; }
+        .affil sup { line-height: 0; margin-right: 4px; }
+        .authors sup { line-height: 0; margin-left: 1px; }
         figure { margin: 20px 0; }
         figure img { display: block; width: 100%; height: auto; border: 1px solid #e6e9ee; border-radius: 8px; }
         figcaption { color: #555; font-size: 14px; margin-top: 10px; }
@@ -98,7 +100,6 @@
         .scope { font-size: 14px; color: #555; }
         .copy { float: right; font: inherit; font-size: 13px; color: #07294d; background: #fff; border: 1px solid #b8c2cf; border-radius: 999px; padding: 4px 14px; cursor: pointer; }
         .authors { font-size: 19px; line-height: 1.6; }
-        .affil { font-size: 15px; }
         h3 { font-size: 16px; line-height: 1.4; color: #07294d; }
         .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin-bottom: 36px; text-align: center; }
         .stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 4px 12px; }
@@ -163,6 +164,9 @@
             .stats { grid-template-columns: 1fr 1fr; gap: 20px 0; }
             .stats div:nth-child(3) { border-left: 0; }
             .stats dd { font-size: 32px; }
+            .affil { display: inline-block; text-align: left; }
+            .affil li { position: relative; padding-left: 14px; }
+            .affil sup { position: absolute; left: 0; top: 0; line-height: 1.3; }
             .authors { font-size: 17px; }
         }
         @media (max-width: 720px) {
@@ -184,7 +188,13 @@
         <div class="container">
             <h1 class="title"><!-- build:title --><!-- /build --></h1>
             <p class="authors"><a href="https://www.yixuanshen.com/">Yixuan Shen</a><sup>1</sup>, <a href="https://ceshs.wsu.edu/ceshs-directory/wsu-profile/peng.he/">Peng He</a><sup>2</sup>, <a href="https://tianlong-chen.github.io/">Tianlong Chen</a><sup>3</sup>, <a href="https://kaidixu.com/">Kaidi Xu</a><sup>4</sup>, Bodong Chen<sup>5</sup>, <a href="https://liufeng2915.github.io/">Feng Liu</a><sup>1</sup></p>
-            <p class="affil"><span><sup>1</sup> Drexel University</span><span><sup>2</sup> Washington State University</span><span><sup>3</sup> University of North Carolina at Chapel Hill</span><span><sup>4</sup> City University of Hong Kong</span><span><sup>5</sup> University of Pennsylvania</span></p>
+            <ul class="affil">
+                <li><sup>1</sup>Department of Computer Science, Drexel University</li>
+                <li><sup>2</sup>Department of Teaching and Learning, Washington State University</li>
+                <li><sup>3</sup>Department of Computer Science, University of North Carolina at Chapel Hill</li>
+                <li><sup>4</sup>Department of Data Science, City University of Hong Kong</li>
+                <li><sup>5</sup>Graduate School of Education, University of Pennsylvania</li>
+            </ul>
             <p class="venue"><!-- build:status --><!-- /build --></p>
             <div class="action-buttons">
                 <!-- build:resources --><!-- /build -->
